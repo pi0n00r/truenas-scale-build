@@ -5,10 +5,14 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "ce2eb3a534e5571500ac771791e4a023108e98f1"
-commit = "ce2eb3a534e5571500ac771791e4a023108e98f1"
+branch = "3973a88a61a11aa0658ab89053a4556ffe428094"
+commit = "3973a88a61a11aa0658ab89053a4556ffe428094"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
+  "src/middlewared/middlewared/plugins/apps_images/images.py",
+  "src/freenas/usr/lib/netdata/python.d/third_party/lm_sensors.py",
+  "src/freenas/usr/lib/netdata/python.d/cputemp.chart.py",
+  "src/freenas/debian/control",
   "debian/debian/control",
   "debian/debian/postinst",
   "debian/debian/preinst",
@@ -159,6 +163,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/rdma/rdma.py",
   "src/middlewared/middlewared/plugins/reporting/netdata/graph_base.py",
   "src/middlewared/middlewared/plugins/rsync.py",
+  "src/middlewared/middlewared/plugins/rsync_/nextcloud_acl.py",
   "src/middlewared/middlewared/plugins/rsync_/utils.py",
   "src/middlewared/middlewared/plugins/security/info.py",
   "src/middlewared/middlewared/plugins/security/update.py",
@@ -208,20 +213,24 @@ modified_paths = [
   "src/middlewared/middlewared/utils/network.py",
   "src/middlewared/middlewared/utils/security.py",
   "src/middlewared_docs/requirements.txt",
+  "tests/unit/plugins/test_rsync_nextcloud_acl.py",
   "tests/unit/test_krb5.py",
   "tests/unit/test_memory_ecc_health.py",
   "tests/unit/test_passdb.py",
   "tests/unit/test_utmp.py",
   "tests/unit/test_webui_dashboard_supporter.py",
-  "tests/unit/test_wtmpdb_y2038.py",
+  "tests/unit/test_wtmpdb_y2038.py"
 ]
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "1228974f8d275201e81c51411ecc61c41776c343"
-commit = "1228974f8d275201e81c51411ecc61c41776c343"
+branch = "769bed2bfefc53a901d454417ba76c33aff139f4"
+commit = "769bed2bfefc53a901d454417ba76c33aff139f4"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
+  "src/app/pages/system/general-settings/email/email-form/email-form.component.ts",
+  "src/app/pages/system/general-settings/email/email-form/email-form.component.spec.ts",
+  "src/app/constants/genasis-edition.ts",
   "debian/control",
   "scripts/ui/environment.ts.template",
   "src/app/app.component.ts",
@@ -229,6 +238,7 @@ modified_paths = [
   "src/app/helpers/copyright-text.helper.ts",
   "src/app/helptext/about.ts",
   "src/app/helptext/system/general.ts",
+  "src/app/helptext/system/support.ts",
   "src/app/interfaces/api/api-call-directory.interface.ts",
   "src/app/interfaces/system-info.interface.ts",
   "src/app/modules/feedback/components/feedback-dialog/feedback-dialog.component.html",
@@ -248,6 +258,11 @@ modified_paths = [
   "src/app/pages/credentials/kmip/kmip.component.html",
   "src/app/pages/credentials/kmip/kmip.component.spec.ts",
   "src/app/pages/credentials/kmip/kmip.component.ts",
+  "src/app/pages/dashboard/widgets/backup/widget-backup/backup-task-actions/backup-task-actions.component.html",
+  "src/app/pages/dashboard/widgets/backup/widget-backup/backup-task-empty/backup-task-empty.component.html",
+  "src/app/pages/dashboard/widgets/backup/widget-backup/widget-backup.component.spec.ts",
+  "src/app/pages/dashboard/widgets/help/widget-help/widget-help.component.html",
+  "src/app/pages/dashboard/widgets/help/widget-help/widget-help.component.spec.ts",
   "src/app/pages/dashboard/widgets/system/common/widget-sys-info.scss",
   "src/app/pages/dashboard/widgets/system/common/widget-sys-info.utils.spec.ts",
   "src/app/pages/dashboard/widgets/system/common/widget-sys-info.utils.ts",
@@ -271,6 +286,7 @@ modified_paths = [
   "src/app/pages/sharing/nfs/nfs-form/nfs-form.component.ts",
   "src/app/pages/sharing/nfs/nfs-list/nfs-list.component.spec.ts",
   "src/app/pages/sharing/nfs/nfs-list/nfs-list.component.ts",
+  "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.html",
   "src/app/pages/storage/modules/devices/components/hardware-disk-encryption/hardware-disk-encryption.component.html",
   "src/app/pages/storage/modules/devices/components/hardware-disk-encryption/hardware-disk-encryption.component.spec.ts",
   "src/app/pages/storage/modules/devices/components/hardware-disk-encryption/hardware-disk-encryption.component.ts",
@@ -317,11 +333,12 @@ modified_paths = [
   "src/assets/icons/custom/truenas-logo-type-color.svg",
   "src/assets/icons/custom/truenas-logo-type.svg",
   "src/assets/icons/custom/truenas-logo.svg",
-  "src/assets/styles/mixins/loader.scss",
   "src/assets/images/genasis-planet-genesis.png",
   "src/assets/images/supporter-badge-genesis.svg",
+  "src/assets/i18n/fr.json",
+  "src/assets/styles/mixins/loader.scss",
   "src/environments/environment.interface.ts",
-  "src/environments/environment.prod.ts",
+  "src/environments/environment.prod.ts"
 ]
 
 [truenas_pyos]
@@ -340,19 +357,19 @@ modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"
-branch = "9f9bbb71583386f1e5c9f8872c6436ad7bc196ff"
-commit = "9f9bbb71583386f1e5c9f8872c6436ad7bc196ff"
+branch = "5c9721e4a211f3810a0fbd2897da3e432678aec8"
+commit = "5c9721e4a211f3810a0fbd2897da3e432678aec8"
 baseline_commit = "390ee5aa69096cd35cbb11420dbc7b448595ca03"
 modified_paths = [
   "LICENSES/AGPL-3.0.txt",
   "README.md",
   "debian/copyright",
+  "tests/test_profile.py",
   "truenas_installer/__main__.py",
   "truenas_installer/dialog.py",
   "truenas_installer/installer_menu.py",
   "truenas_installer/profile.py",
-  "truenas_installer/server/api/install.py",
-  "tests/test_profile.py",
+  "truenas_installer/server/api/install.py"
 ]
 
 [nfs4xdr_acl_tools]

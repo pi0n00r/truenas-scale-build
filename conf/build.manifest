@@ -597,7 +597,7 @@ sources:
   branch: bbf25266bf6ab5009b072444ebd18effeb49151a
 - name: truenas_installer
   repo: https://github.com/pi0n00r/truenas-installer
-  branch: 9f9bbb71583386f1e5c9f8872c6436ad7bc196ff
+  branch: 5c9721e4a211f3810a0fbd2897da3e432678aec8
 - name: ipmctl
   repo: https://github.com/kilobyte/ipmctl
   branch: 7f59ecdc77d358c675b01b832fed46870359e123
@@ -660,7 +660,7 @@ sources:
     - "yarn install --immutable --network-timeout 100000"
     - "tar cvzf node_files.tgz node_modules/"
     - "rm -rf node_modules"
-  branch: 1228974f8d275201e81c51411ecc61c41776c343
+  branch: 769bed2bfefc53a901d454417ba76c33aff139f4
 
 - name: sedutil
   repo: https://github.com/truenas/sedutil
@@ -710,7 +710,7 @@ sources:
   branch: 7cbf629fd078a930633176d408de36e4dd8afc59
 - name: truenas
   repo: https://github.com/pi0n00r/truenas-middleware
-  branch: ce2eb3a534e5571500ac771791e4a023108e98f1
+  branch: 3973a88a61a11aa0658ab89053a4556ffe428094
   subdir: debian
   subpackages:
     - name: middlewared
