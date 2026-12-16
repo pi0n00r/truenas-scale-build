@@ -1,8 +1,10 @@
 # AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=truenas-scale-build
 # AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
 
+import json
 import logging
 import os
 import shutil
@@ -34,8 +36,11 @@ def clean_packages():
 
 def unmount_build_mounts():
     root = os.path.abspath(TMP_DIR)
-    output = run(['findmnt', '-rn', '-o', 'TARGET'], log=False).stdout
-    for target in sorted(set(output.splitlines()), key=len, reverse=True):
+    if os.path.realpath(root) != root:
+        raise ValueError(f'Refusing symlinked build cleanup root: {root}')
+    output = run(['findmnt', '-J', '-l', '-o', 'TARGET'], log=False).stdout
+    mounts = json.loads(output)['filesystems']
+    for target in sorted({entry['target'] for entry in mounts}, key=len, reverse=True):
         if target == root or target.startswith(root + os.sep):
             run(['umount', '-f', target], log=False)
 

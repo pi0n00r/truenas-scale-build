@@ -1,4 +1,5 @@
 # AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=truenas-scale-build
 # AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
@@ -115,13 +116,18 @@ samba_recipe = next(
     source for source in yaml.safe_load(MANIFEST)['sources']
     if source['name'] == 'truenas_samba'
 )
-for anchor, dependency, recipe in (
-    ('               libtasn1-bin,\n', 'libtirpc-dev',
-     "sed -i '/^               libtasn1-bin,$/a\\               libtirpc-dev,' debian/control"),
-    ('               python3,\n', 'rpcsvc-proto',
-     "sed -i '/^               python3,$/a\\               rpcsvc-proto,' debian/control"),
+for anchor, dependency in (
+    ('               libtasn1-bin,\n', 'libtirpc-dev'),
+    ('               python3,\n', 'rpcsvc-proto'),
 ):
-    if samba_control.count(anchor) != 1 or dependency in samba_control or recipe not in samba_recipe['predepscmd']:
+    insertion = any(
+        'grep -Eq' in command
+        and 'sed -i' in command
+        and anchor.strip() in command
+        and f'{dependency},' in command
+        for command in samba_recipe['predepscmd']
+    )
+    if samba_control.count(anchor) != 1 or dependency in samba_control or not insertion:
         raise SystemExit(f'Trixie preflight: Samba {dependency} build dependency recipe has drifted')
 check_manifest('kernel')
 check_manifest('openzfs')

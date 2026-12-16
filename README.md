@@ -1,5 +1,6 @@
 <!--
 AI-NOTICE:Schema-Version=0.1
+AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 AI-NOTICE:License=GPL-3.0-only
 AI-NOTICE:Project=truenas-scale-build
 AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
@@ -102,8 +103,8 @@ sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv 
 ```
 
 Build on an isolated host with enough additional space for the source checkouts
-and package cache. The 26.1 candidate build version defaults to
-`26.1.0-GoldenGate.1`.
+and package cache. The current build version defaults to
+`26.2.0-GoldenGate`.
 
 ```sh
 make checkout

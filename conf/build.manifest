@@ -1,4 +1,5 @@
 # AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=truenas-scale-build
 # AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
@@ -558,8 +559,8 @@ sources:
   predepscmd:
     - "git show --format= c4500c3621d74222e5846b337e89ab8f63221656 | git apply"
     - "git show --format= 5f36b9b3c0ac253f790cc8ee20aa867c102c55d5 | git apply"
-    - 'sed -i ''/^               libtasn1-bin,$/a\               libtirpc-dev,'' debian/control'
-    - 'sed -i ''/^               python3,$/a\               rpcsvc-proto,'' debian/control'
+    - "grep -Eq '^[[:space:]]*libtasn1-bin,$' debian/control && sed -i '/^[[:space:]]*libtasn1-bin,$/a\\               libtirpc-dev,' debian/control"
+    - "grep -Eq '^[[:space:]]*python3,$' debian/control && sed -i '/^[[:space:]]*python3,$/a\\               rpcsvc-proto,' debian/control"
     - "sed -i -e 's/libnvpair3,/openzfs-libnvpair3,/' -e 's/libuutil3,/openzfs-libuutil3,/' -e 's/libzfs6,/openzfs-libzfs7,/' -e 's/libzfs6-devel,/openzfs-libzfs-dev,/' debian/control"
   explicit_deps:
     - openzfs
@@ -608,7 +609,7 @@ sources:
   branch: bbf25266bf6ab5009b072444ebd18effeb49151a
 - name: truenas_installer
   repo: https://github.com/pi0n00r/truenas-installer
-  branch: 502616cfe9273f0d7c0832c0992fb5a6895345c6
+  branch: dc9844034cc2b0335e1adb6e2571becb78b16b28
 - name: ipmctl
   repo: https://github.com/kilobyte/ipmctl
   branch: 7f59ecdc77d358c675b01b832fed46870359e123
@@ -672,7 +673,7 @@ sources:
     - "yarn install --frozen-lockfile --network-timeout 100000"
     - "tar cvzf node_files.tgz node_modules/"
     - "rm -rf node_modules"
-  branch: 782f2c1ca7d78407c1d018cdf2e1ae91dc46cdee
+  branch: 9f9ffe528edaf7b99264cc564f399a630938e96c
 
 - name: sedutil
   repo: https://github.com/truenas/sedutil
@@ -724,7 +725,7 @@ sources:
   branch: 7cbf629fd078a930633176d408de36e4dd8afc59
 - name: truenas
   repo: https://github.com/pi0n00r/truenas-middleware
-  branch: e8206772270b89cc2b8c317d2c658a205ea32668
+  branch: 2453169336d93b807da2cd5caedd64b7ebc330e5
   subdir: debian
   subpackages:
     - name: middlewared

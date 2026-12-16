@@ -1,4 +1,5 @@
 # AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=truenas-scale-build
 """A failed second boot-disk install must restore both loaders and modules."""

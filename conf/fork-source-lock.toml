@@ -1,14 +1,16 @@
 # AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=truenas-scale-build
 # AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "e8206772270b89cc2b8c317d2c658a205ea32668"
-commit = "e8206772270b89cc2b8c317d2c658a205ea32668"
+branch = "2453169336d93b807da2cd5caedd64b7ebc330e5"
+commit = "2453169336d93b807da2cd5caedd64b7ebc330e5"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
+  "src/middlewared/middlewared/plugins/apps_images/images.py",
   "debian/debian/control",
   "debian/debian/postinst",
   "debian/debian/preinst",
@@ -20,6 +22,7 @@ modified_paths = [
   "src/freenas/usr/lib/netdata/python.d/cputemp.chart.py",
   "src/freenas/usr/lib/netdata/python.d/smart_log.chart.py",
   "src/freenas/usr/lib/netdata/python.d/third_party/lm_sensors.py",
+  "src/freenas/usr/local/bin/truenas-grub.py",
   "src/freenas/usr/local/sbin/firmware_update.py",
   "src/freenas/usr/local/share/truenas/eula.html",
   "src/middlewared/debian/control",
@@ -67,6 +70,7 @@ modified_paths = [
   "src/middlewared/middlewared/api/v25_04_1/k8s_to_docker.py",
   "src/middlewared/middlewared/api/v25_04_2/__init__.py",
   "src/middlewared/middlewared/api/v25_04_2/docker.py",
+  "src/middlewared/middlewared/api/v25_04_2/enclosure_set_slot_status.py",
   "src/middlewared/middlewared/api/v25_04_2/failover_reboot.py",
   "src/middlewared/middlewared/api/v25_04_2/k8s_to_docker.py",
   "src/middlewared/middlewared/api/v25_04_2/nvmet_global.py",
@@ -89,8 +93,8 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/acme_protocol_/authenticators/ovh.py",
   "src/middlewared/middlewared/plugins/alert.py",
   "src/middlewared/middlewared/plugins/apps/ix_apps/query.py",
-  "src/middlewared/middlewared/plugins/apps/upgrade.py",
   "src/middlewared/middlewared/plugins/apps/schema_normalization.py",
+  "src/middlewared/middlewared/plugins/apps/upgrade.py",
   "src/middlewared/middlewared/plugins/audit/backend.py",
   "src/middlewared/middlewared/plugins/catalog/update.py",
   "src/middlewared/middlewared/plugins/catalog/utils.py",
@@ -105,8 +109,6 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/docker/migrate.py",
   "src/middlewared/middlewared/plugins/docker/state_utils.py",
   "src/middlewared/middlewared/plugins/docker/update.py",
-  "src/middlewared/middlewared/pytest/unit/plugins/config/test_external_kmip.py",
-  "src/middlewared/middlewared/pytest/unit/plugins/docker/test_migration.py",
   "src/middlewared/middlewared/plugins/enclosure2.py",
   "src/middlewared/middlewared/plugins/enclosure_/enclosure2.py",
   "src/middlewared/middlewared/plugins/enclosure_/enclosure_class.py",
@@ -193,6 +195,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/rdma/rdma.py",
   "src/middlewared/middlewared/plugins/replication.py",
   "src/middlewared/middlewared/plugins/rsync.py",
+  "src/middlewared/middlewared/plugins/rsync_/nextcloud_acl.py",
   "src/middlewared/middlewared/plugins/rsync_/utils.py",
   "src/middlewared/middlewared/plugins/security/info.py",
   "src/middlewared/middlewared/plugins/security/update.py",
@@ -216,6 +219,8 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/update_/profiles.py",
   "src/middlewared/middlewared/plugins/update_/trains.py",
   "src/middlewared/middlewared/plugins/update_/utils.py",
+  "src/middlewared/middlewared/plugins/usage.py",
+  "src/middlewared/middlewared/plugins/usage_/firstboot.py",
   "src/middlewared/middlewared/plugins/virt/license.py",
   "src/middlewared/middlewared/plugins/vm/info.py",
   "src/middlewared/middlewared/plugins/vm/supervisor/domain_xml.py",
@@ -229,14 +234,17 @@ modified_paths = [
   "src/middlewared/middlewared/pytest/unit/plugins/apps/test_normalize_gpu_options.py",
   "src/middlewared/middlewared/pytest/unit/plugins/audit/test_backend.py",
   "src/middlewared/middlewared/pytest/unit/plugins/catalog/test_preferred_trains.py",
+  "src/middlewared/middlewared/pytest/unit/plugins/config/test_external_kmip.py",
   "src/middlewared/middlewared/pytest/unit/plugins/docker/test_docker_license.py",
   "src/middlewared/middlewared/pytest/unit/plugins/docker/test_docker_workload_policy.py",
+  "src/middlewared/middlewared/pytest/unit/plugins/docker/test_migration.py",
   "src/middlewared/middlewared/pytest/unit/plugins/enclosure/test_element_types.py",
   "src/middlewared/middlewared/pytest/unit/plugins/enclosure/test_enclosure2_query.py",
   "src/middlewared/middlewared/pytest/unit/plugins/enclosure/test_generic_enclosure.py",
   "src/middlewared/middlewared/pytest/unit/plugins/test_genasis_supporter_status.py",
   "src/middlewared/middlewared/pytest/unit/plugins/test_ipmi_sensors_model.py",
   "src/middlewared/middlewared/pytest/unit/plugins/test_mail_envelope.py",
+  "src/middlewared/middlewared/pytest/unit/plugins/test_vendor_usage_disabled.py",
   "src/middlewared/middlewared/pytest/unit/plugins/test_vm.py",
   "src/middlewared/middlewared/pytest/unit/plugins/update/test_download_integrity.py",
   "src/middlewared/middlewared/pytest/unit/plugins/update/test_train_names.py",
@@ -257,23 +265,26 @@ modified_paths = [
   "tests/api2/test_fibre_channel.py",
   "tests/api2/test_nvmet_tcp.py",
   "tests/api2/test_smb_veeam_repo.py",
+  "tests/unit/plugins/test_rsync_nextcloud_acl.py",
   "tests/unit/test_docker_backup_to_pool.py",
-  "tests/unit/test_docker_migration.py",
   "tests/unit/test_memory_ecc_health.py",
   "tests/unit/test_nvmet_single_controller.py",
   "tests/unit/test_passdb.py",
   "tests/unit/test_smb_service.py",
   "tests/unit/test_utmp.py",
   "tests/unit/test_webui_dashboard_supporter.py",
-  "tests/unit/test_wtmpdb_y2038.py",
+  "tests/unit/test_wtmpdb_y2038.py"
 ]
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "782f2c1ca7d78407c1d018cdf2e1ae91dc46cdee"
-commit = "782f2c1ca7d78407c1d018cdf2e1ae91dc46cdee"
+branch = "9f9ffe528edaf7b99264cc564f399a630938e96c"
+commit = "9f9ffe528edaf7b99264cc564f399a630938e96c"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
+  "src/app/pages/system/general-settings/email/email-form/email-form.component.ts",
+  "src/app/pages/system/general-settings/email/email-form/email-form.component.spec.ts",
+  "src/app/constants/genasis-edition.ts",
   "debian/control",
   "scripts/ui/environment.ts.template",
   "src/app/app.component.ts",
@@ -282,6 +293,7 @@ modified_paths = [
   "src/app/enums/docker-config.interface.ts",
   "src/app/enums/docker-status.enum.ts",
   "src/app/enums/empty-type.enum.ts",
+  "src/app/enums/enclosure-model.enum.ts",
   "src/app/enums/nvme-of.enum.ts",
   "src/app/enums/role.enum.ts",
   "src/app/enums/service-name.enum.ts",
@@ -291,6 +303,7 @@ modified_paths = [
   "src/app/helptext/sharing/nvme-of/nvme-of.ts",
   "src/app/helptext/storage/volumes/volume-list.ts",
   "src/app/helptext/system/general.ts",
+  "src/app/helptext/system/support.ts",
   "src/app/interfaces/api/api-call-directory.interface.ts",
   "src/app/interfaces/nvme-of.interface.ts",
   "src/app/interfaces/system-info.interface.ts",
@@ -356,6 +369,11 @@ modified_paths = [
   "src/app/pages/credentials/kmip/kmip.component.html",
   "src/app/pages/credentials/kmip/kmip.component.spec.ts",
   "src/app/pages/credentials/kmip/kmip.component.ts",
+  "src/app/pages/dashboard/widgets/backup/widget-backup/backup-task-actions/backup-task-actions.component.html",
+  "src/app/pages/dashboard/widgets/backup/widget-backup/backup-task-empty/backup-task-empty.component.html",
+  "src/app/pages/dashboard/widgets/backup/widget-backup/widget-backup.component.spec.ts",
+  "src/app/pages/dashboard/widgets/help/widget-help/widget-help.component.html",
+  "src/app/pages/dashboard/widgets/help/widget-help/widget-help.component.spec.ts",
   "src/app/pages/dashboard/widgets/system/common/widget-sys-info.scss",
   "src/app/pages/dashboard/widgets/system/common/widget-sys-info.utils.spec.ts",
   "src/app/pages/dashboard/widgets/system/common/widget-sys-info.utils.ts",
@@ -502,6 +520,7 @@ modified_paths = [
   "src/app/pages/sharing/nvme-of/utils/router-utils.spec.ts",
   "src/app/pages/sharing/nvme-of/utils/router-utils.ts",
   "src/app/pages/sharing/sharing.routes.ts",
+  "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.html",
   "src/app/pages/storage/modules/devices/components/hardware-disk-encryption/hardware-disk-encryption.component.html",
   "src/app/pages/storage/modules/devices/components/hardware-disk-encryption/hardware-disk-encryption.component.spec.ts",
   "src/app/pages/storage/modules/devices/components/hardware-disk-encryption/hardware-disk-encryption.component.ts",
@@ -516,6 +535,7 @@ modified_paths = [
   "src/app/pages/system/advanced/advanced-settings.component.spec.ts",
   "src/app/pages/system/advanced/advanced-settings.component.ts",
   "src/app/pages/system/advanced/system-security/system-security-form/system-security-form.component.html",
+  "src/app/pages/system/enclosure/components/enclosure-side/not-supported-model/not-supported-model.component.ts",
   "src/app/pages/system/enclosure/components/jbof-list/jbof-list.component.html",
   "src/app/pages/system/enclosure/components/jbof-list/jbof-list.component.spec.ts",
   "src/app/pages/system/enclosure/components/jbof-list/jbof-list.component.ts",
@@ -530,7 +550,11 @@ modified_paths = [
   "src/app/pages/system/general-settings/localization/localization-form/localization-form.component.html",
   "src/app/pages/system/general-settings/localization/localization-form/localization-form.component.ts",
   "src/app/pages/system/general-settings/support/eula/eula.component.html",
+  "src/app/pages/system/general-settings/support/set-production-status-dialog/set-production-status-dialog.component.html",
+  "src/app/pages/system/general-settings/support/set-production-status-dialog/set-production-status-dialog.component.spec.ts",
+  "src/app/pages/system/general-settings/support/set-production-status-dialog/set-production-status-dialog.component.ts",
   "src/app/pages/system/general-settings/support/support-card/support-card.component.html",
+  "src/app/pages/system/general-settings/support/support-card/support-card.component.spec.ts",
   "src/app/pages/system/general-settings/support/support-card/support-card.component.ts",
   "src/app/pages/system/general-settings/support/supporter-receipt/supporter-receipt.component.html",
   "src/app/pages/system/general-settings/support/supporter-receipt/supporter-receipt.component.ts",
@@ -538,6 +562,7 @@ modified_paths = [
   "src/app/pages/system/update/components/train-card/train-card.component.html",
   "src/app/pages/system/update/components/train-card/train-card.component.spec.ts",
   "src/app/pages/system/update/components/train-card/train-card.component.ts",
+  "src/app/pages/system/update/services/train.service.ts",
   "src/app/services/error-handler.service.ts",
   "src/app/services/iscsi.service.ts",
   "src/app/services/navigation/navigation.service.spec.ts",
@@ -558,15 +583,21 @@ modified_paths = [
   "src/assets/icons/sprite-config.json",
   "src/assets/icons/sprite.svg",
   "src/assets/images/contributor-badge-planet-forbidden.svg",
+  "src/assets/images/genasis-planet-loader.png",
+  "src/assets/images/genasis-planet-loader.png.notice",
   "src/assets/images/genasis-planet-genesis.png",
   "src/assets/images/light-logo-text.svg",
   "src/assets/images/light-logo.svg",
   "src/assets/images/supporter-badge-genesis.svg",
+  "src/assets/i18n/fr.json",
   "src/assets/images/truenas_favicon.png",
   "src/assets/images/truenas_ondark_favicon.png",
   "src/assets/styles/mixins/loader.scss",
   "src/environments/environment.interface.ts",
   "src/environments/environment.prod.ts",
+  "src/app/modules/forms/validation-error-communication.service.spec.ts",
+  "src/app/pages/sharing/components/shares-dashboard/service-extra-actions/service-extra-actions.component.html",
+  "src/app/pages/sharing/components/shares-dashboard/service-extra-actions/service-extra-actions.component.ts",
 ]
 
 [truenas_pyos]
@@ -585,8 +616,8 @@ modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"
-branch = "502616cfe9273f0d7c0832c0992fb5a6895345c6"
-commit = "502616cfe9273f0d7c0832c0992fb5a6895345c6"
+branch = "dc9844034cc2b0335e1adb6e2571becb78b16b28"
+commit = "dc9844034cc2b0335e1adb6e2571becb78b16b28"
 baseline_commit = "390ee5aa69096cd35cbb11420dbc7b448595ca03"
 modified_paths = [
   "LICENSES/AGPL-3.0.txt",

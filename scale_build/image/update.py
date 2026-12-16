@@ -1,4 +1,5 @@
 # AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=truenas-scale-build
 # AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
@@ -219,8 +220,27 @@ def clean_rootfs():
         if f.startswith('ssh_host_') and (f.endswith('_key') or f.endswith('_key.pub') or f.endswith('key-cert.pub')):
             os.unlink(os.path.join(ssh_keys, f))
 
+    # Keep package copyright notices with the installed binary packages.
+    # The other documentation can still be pruned to keep the image compact.
+    doc_root = os.path.join(CHROOT_BASEDIR, 'usr/share/doc')
+    with tempfile.TemporaryDirectory() as retained_notices:
+        retained_count = 0
+        for package in os.scandir(doc_root):
+            if not package.is_dir():
+                continue
+            notice = os.path.join(package.path, 'copyright')
+            if not os.path.isfile(notice):
+                continue
+            target_dir = os.path.join(retained_notices, package.name)
+            os.makedirs(target_dir)
+            shutil.copy2(notice, os.path.join(target_dir, 'copyright'))
+            retained_count += 1
+        if retained_count == 0:
+            raise RuntimeError('No package copyright notices found in rootfs')
+        shutil.rmtree(doc_root)
+        shutil.copytree(retained_notices, doc_root)
+
     for path in (
-        os.path.join(CHROOT_BASEDIR, 'usr/share/doc'),
         os.path.join(CHROOT_BASEDIR, 'var/cache/apt'),
         os.path.join(CHROOT_BASEDIR, 'var/lib/apt/lists'),
         os.path.join(CHROOT_BASEDIR, 'var/trash'),
