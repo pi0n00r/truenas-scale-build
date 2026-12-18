@@ -7,7 +7,7 @@
 # Makefile for building: TrueNAS SCALE
 #############################################################################
 PYTHON?=/usr/bin/python3
-export TRUENAS_VERSION ?= 26.2.1-GoldenGate
+export TRUENAS_VERSION ?= 26.2.2-GoldenGate
 export TRUENAS_VENDOR ?= geNASis
 COMMIT_HASH=$(shell git rev-parse --short HEAD)
 PACKAGES?=""
@@ -38,23 +38,26 @@ verify_source_revisions: check
 	@./venv-${COMMIT_HASH}/bin/python3 scripts/check-source-revisions.py
 check_upstream_package_updates: check
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build check_upstream_package_updates
+check_vendor_payload:
+	@${PYTHON} scripts/check-vendor-payload.py
+
 check_middleware_notice_boundary:
 	@${PYTHON} scripts/check-middleware-notice-boundary.py
 check_25_04_surface_parity:
 	@${PYTHON} scripts/check-25-04-surface-parity.py
 
-iso: check_middleware_notice_boundary check_25_04_surface_parity check verify_source_revisions
+iso: check_vendor_payload check_middleware_notice_boundary check_25_04_surface_parity check verify_source_revisions
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build iso
 verify_fork_payload: check
 	@./venv-${COMMIT_HASH}/bin/python3 scripts/verify-fork-payload.py
 
-packages: check_middleware_notice_boundary check_25_04_surface_parity check verify_fork_payload verify_source_revisions
+packages: check_vendor_payload check_middleware_notice_boundary check_25_04_surface_parity check verify_fork_payload verify_source_revisions
 ifeq ($(PACKAGES),"")
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build packages
 else
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build packages --packages ${PACKAGES}
 endif
-update: check_middleware_notice_boundary check verify_source_revisions
+update: check_vendor_payload check_middleware_notice_boundary check verify_source_revisions
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build update
 validate_manifest: check
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build validate --no-validate-system_state
