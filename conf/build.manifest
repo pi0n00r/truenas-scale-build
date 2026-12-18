@@ -658,8 +658,8 @@ sources:
         - kernel
         - kernel-dbg
 - name: truenas_binaries
-  repo: https://github.com/truenas/binaries
-  branch: 663fce2a662678127fc61a7eff09c914dd37c9a9
+  repo: https://github.com/pi0n00r/genasis-binaries
+  branch: e25390b8fb06d7adca3f7a1c32c6f3a4e38e0b41
 - name: truenas_webui
   repo: https://github.com/pi0n00r/truenas-webui
   env:
