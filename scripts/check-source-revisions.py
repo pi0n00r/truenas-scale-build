@@ -22,6 +22,7 @@ OFFICIAL_SHA256 = '68465a48702b2af2cdfc69d8a49faff326535bda4efdb0aa8568c89d4359e
 LOCK = tomllib.loads((ROOT / 'conf/fork-source-lock.toml').read_text())
 FORK_UPSTREAM = {
     'truenas': 'https://github.com/truenas/middleware',
+    'truenas_binaries': 'https://github.com/truenas/binaries',
     'truenas_webui': 'https://github.com/truenas/webui',
     'truenas_installer': 'https://github.com/truenas/truenas-installer',
     'truenas_ipaclient': 'https://github.com/truenas/freeipa',
