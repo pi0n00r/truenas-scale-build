@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "bd5b9d997042774a87b60ecae4765ef861ef1abe"
-commit = "bd5b9d997042774a87b60ecae4765ef861ef1abe"
+branch = "948845a7d6c001b5e6f86f98716895a3c7bb1bef"
+commit = "948845a7d6c001b5e6f86f98716895a3c7bb1bef"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "debian/debian/control",
@@ -92,6 +92,7 @@ modified_paths = [
   "src/middlewared/middlewared/api/v25_04_2/rdma.py",
   "src/middlewared/middlewared/api/v25_04_2/vm.py",
   "src/middlewared/middlewared/api/v25_04_2/webui_main_dashboard.py",
+  "src/middlewared/middlewared/apps/webshell_app.py",
   "src/middlewared/middlewared/apps/websocket_app.py",
   "src/middlewared/middlewared/etc_files/docker/daemon.json.py",
   "src/middlewared/middlewared/etc_files/local/ssh/sshd_config.mako",
@@ -267,6 +268,7 @@ modified_paths = [
   "src/middlewared/middlewared/utils/enclosure_sysfs.py",
   "src/middlewared/middlewared/utils/genasis_supporter.py",
   "src/middlewared/middlewared/utils/network.py",
+  "src/middlewared/middlewared/utils/os.py",
   "src/middlewared/middlewared/utils/secrets.py",
   "src/middlewared/middlewared/utils/security.py",
   "src/middlewared_docs/requirements.txt",
@@ -274,6 +276,7 @@ modified_paths = [
   "tests/api2/test_audit_nvmet.py",
   "tests/api2/test_fibre_channel.py",
   "tests/api2/test_nvmet_tcp.py",
+  "tests/api2/test_webshell_io.py",
   "tests/api2/test_smb_veeam_repo.py",
   "tests/unit/plugins/test_rsync_nextcloud_acl.py",
   "tests/unit/test_docker_backup_to_pool.py",
