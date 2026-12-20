@@ -2735,6 +2735,591 @@
       "path": "^truenas/src/middlewared/middlewared/plugins/crypto_/default_certificate\\.py$",
       "line_text": "^LEGACY_DEFAULT_ORGANIZATION = 'iXsystems'$",
       "rationale": "Exact legacy subject identity retained only to renew existing locally generated localhost certificates after upgrade; new certificates use geNASis."
+    },
+    {
+      "id": "reviewed-interface-7645ac988a6ed78e",
+      "classification": "upstream_dependency",
+      "rationale": "dpkg diversion ownership retains the installed package identity for upgrade and rollback.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/postinst$",
+      "line_text": "^\\ \\ \\ \\ dpkg\\-divert\\ \\-\\-add\\ \\-\\-package\\ truenas\\ \\-\\-rename\\ \\-\\-divert\\ \"/var/trash/\\$\\(echo\\ \"\\$file\"\\ \\|\\ sed\\ \"s/\\\\//_/g\"\\)\"\\ \"\\$file\"$",
+      "sha256": "^9dfd76ab3e59f619352117df7ac4e6e42d813cb9f876abfe6c9b956a2dd9e493$"
+    },
+    {
+      "id": "reviewed-interface-47e88f8b5f9110e5",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package staging and systemd unit identity must match the existing installation.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/rules$",
+      "line_text": "^\\\tmkdir\\ debian/truenas$",
+      "sha256": "^dd0c30943fc72c828df5aad8f6fe13970089971905392db149d9547d6d46090f$"
+    },
+    {
+      "id": "reviewed-interface-d1aee58307a03f1d",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package staging and systemd unit identity must match the existing installation.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/rules$",
+      "line_text": "^\\\tcp\\ \\-aR\\ data\\ etc\\ debian/truenas/$",
+      "sha256": "^dd0c30943fc72c828df5aad8f6fe13970089971905392db149d9547d6d46090f$"
+    },
+    {
+      "id": "reviewed-interface-7bedf1eed29d42d6",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package staging and systemd unit identity must match the existing installation.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/rules$",
+      "line_text": "^\\\tdh_installsystemd\\ \\-\\-no\\-start\\ \\-r\\ \\-\\-no\\-restart\\-after\\-upgrade\\ \\-\\-name=truenas$",
+      "sha256": "^dd0c30943fc72c828df5aad8f6fe13970089971905392db149d9547d6d46090f$"
+    },
+    {
+      "id": "reviewed-interface-0d0a4b9755b208d9",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy CORE boot environment selector is an existing recovery contract.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/ix\\-boot\\-core\\.service$",
+      "line_text": "^ConditionEnvironment=_BOOT_TRUENAS_CORE=1$",
+      "sha256": "^09db4f165fe1ff3351804f80ee72b5c0e0c7221ae84de8fb9a4916063baeca93$"
+    },
+    {
+      "id": "reviewed-interface-6601c38678f49a50",
+      "classification": "upstream_dependency",
+      "rationale": "Netdata collector filenames and symlink targets retain existing chart identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/debian/truenas\\-files\\.links$",
+      "line_text": "^usr/lib/netdata/python\\.d/truenas_arcstats\\.chart\\.py\\ usr/libexec/netdata/python\\.d/truenas_arcstats\\.chart\\.py$",
+      "sha256": "^ef54cb86f1edd9301066a8b19140757b6667a350e158e11290022d42b0736d1c$"
+    },
+    {
+      "id": "reviewed-interface-10c7ce07b0533732",
+      "classification": "upstream_dependency",
+      "rationale": "Netdata collector filenames and symlink targets retain existing chart identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/debian/truenas\\-files\\.links$",
+      "line_text": "^usr/lib/netdata/python\\.d/truenas_cpu_usage\\.chart\\.py\\ usr/libexec/netdata/python\\.d/truenas_cpu_usage\\.chart\\.py$",
+      "sha256": "^ef54cb86f1edd9301066a8b19140757b6667a350e158e11290022d42b0736d1c$"
+    },
+    {
+      "id": "reviewed-interface-631d47319026233e",
+      "classification": "upstream_dependency",
+      "rationale": "Netdata collector filenames and symlink targets retain existing chart identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/debian/truenas\\-files\\.links$",
+      "line_text": "^usr/lib/netdata/python\\.d/truenas_disk_stats\\.chart\\.py\\ usr/libexec/netdata/python\\.d/truenas_disk_stats\\.chart\\.py$",
+      "sha256": "^ef54cb86f1edd9301066a8b19140757b6667a350e158e11290022d42b0736d1c$"
+    },
+    {
+      "id": "reviewed-interface-780a048c315ff5c7",
+      "classification": "upstream_dependency",
+      "rationale": "Netdata collector filenames and symlink targets retain existing chart identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/debian/truenas\\-files\\.links$",
+      "line_text": "^usr/lib/netdata/python\\.d/truenas_meminfo\\.chart\\.py\\ usr/libexec/netdata/python\\.d/truenas_meminfo\\.chart\\.py$",
+      "sha256": "^ef54cb86f1edd9301066a8b19140757b6667a350e158e11290022d42b0736d1c$"
+    },
+    {
+      "id": "reviewed-interface-6621f9f9cbf814dd",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream MIB organization and contact identify the owner of the existing OID namespace, not the appliance vendor.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/share/snmp/mibs/TRUENAS\\-MIB\\.txt$",
+      "line_text": "^\\ \\ \\ \\ ORGANIZATION\\ \"www\\.ixsystems\\.com\"$",
+      "sha256": "^1e1f2a21a886a762c243984574c841a71f574028443f2f363531dac0f67d800e$"
+    },
+    {
+      "id": "reviewed-interface-b746dd620e5d1bec",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream MIB organization and contact identify the owner of the existing OID namespace, not the appliance vendor.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/share/snmp/mibs/TRUENAS\\-MIB\\.txt$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ email:\\ \\ \\ \\ support@iXsystems\\.com\"$",
+      "sha256": "^1e1f2a21a886a762c243984574c841a71f574028443f2f363531dac0f67d800e$"
+    },
+    {
+      "id": "reviewed-interface-e53a231579b2e9dd",
+      "classification": "upstream_dependency",
+      "rationale": "Generated upstream MIB ownership metadata must agree with the retained OID definitions.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/share/pysnmp/mibs/TRUENAS\\-MIB\\.py$",
+      "line_text": "^if\\ mibBuilder\\.loadTexts:\\ trueNas\\.setOrganization\\(\"www\\.ixsystems\\.com\"\\)$",
+      "sha256": "^e525859f06c0b2c283f9f768fb539f0ec43f53dfcb346d13d1b3e70e2672e47f$"
+    },
+    {
+      "id": "reviewed-interface-c3b0bb729ff45b09",
+      "classification": "upstream_dependency",
+      "rationale": "Generated upstream MIB ownership metadata must agree with the retained OID definitions.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/share/pysnmp/mibs/TRUENAS\\-MIB\\.py$",
+      "line_text": "^if\\ mibBuilder\\.loadTexts:\\ trueNas\\.setContactInfo\\(\"postal:\\ \\ \\ 2490\\ Kruse\\ Dr\\\\nSan\\ Jose,\\ CA\\ 95131\\\\n\\\\nemail:\\ \\ \\ \\ support@iXsystems\\.com\"\\)$",
+      "sha256": "^e525859f06c0b2c283f9f768fb539f0ec43f53dfcb346d13d1b3e70e2672e47f$"
+    },
+    {
+      "id": "reviewed-interface-a021846c4dd87f79",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI model prefix and matching module configuration filename.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-nvdimm\\.py$",
+      "line_text": "^NVDIMM_CONF_FILE\\ =\\ '/etc/modprobe\\.d/truenas\\-nvdimm\\.conf'$",
+      "sha256": "^341ba3b793d7eb93e0404675bff50f45ae944b203e1d681bb1f08ff12afb2520$"
+    },
+    {
+      "id": "reviewed-interface-3ff8da7e33d05be7",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI model prefix and matching module configuration filename.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-nvdimm\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ lower_prod\\.startswith\\('truenas\\-m'\\),$",
+      "sha256": "^341ba3b793d7eb93e0404675bff50f45ae944b203e1d681bb1f08ff12afb2520$"
+    },
+    {
+      "id": "reviewed-interface-3f1291a2f02ce401",
+      "classification": "upstream_dependency",
+      "rationale": "Existing initramfs VFIO script paths must match installed boot scripts.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-initrd\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ 'etc/initramfs\\-tools/scripts/init\\-top/truenas_bind_vfio\\.sh',$",
+      "sha256": "^fe9b16cf64230a8d1b872fd0bb9f59a1b43ec61866b3d7d7289d4b61e8358aed$"
+    },
+    {
+      "id": "reviewed-interface-f772e8c051aba087",
+      "classification": "upstream_dependency",
+      "rationale": "Existing initramfs VFIO script paths must match installed boot scripts.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-initrd\\.py$",
+      "line_text": "^\\ \\ \\ \\ with\\ open\\(get_path\\(\"etc/initramfs\\-tools/scripts/init\\-top/truenas_bind_vfio\\.sh\"\\),\\ \"w\"\\)\\ as\\ f:$",
+      "sha256": "^fe9b16cf64230a8d1b872fd0bb9f59a1b43ec61866b3d7d7289d4b61e8358aed$"
+    },
+    {
+      "id": "reviewed-interface-f2bc341bc4aeb001",
+      "classification": "upstream_dependency",
+      "rationale": "Existing initramfs VFIO script paths must match installed boot scripts.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-initrd\\.py$",
+      "line_text": "^\\ \\ \\ \\ os\\.chmod\\(get_path\\(\"etc/initramfs\\-tools/scripts/init\\-top/truenas_bind_vfio\\.sh\"\\),\\ 0o755\\)$",
+      "sha256": "^fe9b16cf64230a8d1b872fd0bb9f59a1b43ec61866b3d7d7289d4b61e8358aed$"
+    },
+    {
+      "id": "reviewed-interface-7d38f74712363975",
+      "classification": "upstream_dependency",
+      "rationale": "Existing GRUB configuration filename consumed by the installed boot tooling.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-grub\\.py$",
+      "line_text": "^\\ \\ \\ \\ with\\ open\\(\"/etc/default/grub\\.d/truenas\\.cfg\",\\ \\ \"w\"\\)\\ as\\ f:$",
+      "sha256": "^46ccfb7deac0ecc835de00ffde74e9fe47d4e542d1316261eb242f3475ef6a56$"
+    },
+    {
+      "id": "reviewed-interface-211f68e78afa5de4",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP AgentX registration and MIB source identity preserve monitoring compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/snmp\\-agent\\.py$",
+      "line_text": "^\\ \\ \\ \\ AgentName=\"TrueNASAgent\",$",
+      "sha256": "^44ae4ded28cff9c1e48bb7b37d1d615da4466a6254ebf1148e005db1e935db36$"
+    },
+    {
+      "id": "reviewed-interface-eec9454cd4015c06",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP AgentX registration and MIB source identity preserve monitoring compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/bin/snmp\\-agent\\.py$",
+      "line_text": "^\\ \\ \\ \\ MIBFiles=\\[\"/usr/local/share/snmp/mibs/TRUENAS\\-MIB\\.txt\"\\],$",
+      "sha256": "^44ae4ded28cff9c1e48bb7b37d1d615da4466a6254ebf1148e005db1e935db36$"
+    },
+    {
+      "id": "reviewed-interface-308efb4e09ebac88",
+      "classification": "upstream_dependency",
+      "rationale": "Historical CORE ZFS boot property and exact diagnostic key preserve rollback discovery.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/bin/ix\\-boot\\-core\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\[\"zfs\",\\ \"list\",\\ \"\\-H\",\\ \"\\-o\",\\ \"name,truenas:12\",\\ \"\\-r\",\\ f\"\\{boot_pool\\}/ROOT\"\\],$",
+      "sha256": "^285cc5f2b11523c0bf9fd664d5a7390db50962d16d5dfce442da867484e2615a$"
+    },
+    {
+      "id": "reviewed-interface-c8158d41572b2d43",
+      "classification": "upstream_dependency",
+      "rationale": "Historical CORE ZFS boot property and exact diagnostic key preserve rollback discovery.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/bin/ix\\-boot\\-core\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ sys\\.stderr\\.write\\(f\"No\\ dataset\\ with\\ truenas:12=1\\ found\\ on\\ \\{boot_pool\\}\\\\n\"\\)$",
+      "sha256": "^285cc5f2b11523c0bf9fd664d5a7390db50962d16d5dfce442da867484e2615a$"
+    },
+    {
+      "id": "reviewed-interface-f47a15c983616096",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy boot property and shell variable identify existing FreeBSD boot environments.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/09_truenas_freebsd$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\[\"zfs\",\\ \"list\",\\ \"\\-H\",\\ \"\\-o\",\\ \"name,truenas:12\",\\ \"\\-r\",\\ f\"\\{boot_pool\\}/ROOT\"\\],$",
+      "sha256": "^219ee6f72af9a75986b66eb85bc1b212b11d2a0e58efe9849710ce3353d9c5eb$"
+    },
+    {
+      "id": "reviewed-interface-1b33672083ca2fd9",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy boot property and shell variable identify existing FreeBSD boot environments.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/09_truenas_freebsd$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ freebsd_root_dataset,\\ truenas_12\\ =\\ line\\.split\\(\"\\\\t\"\\)$",
+      "sha256": "^219ee6f72af9a75986b66eb85bc1b212b11d2a0e58efe9849710ce3353d9c5eb$"
+    },
+    {
+      "id": "reviewed-interface-ba28ff5d0d2b1c35",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy boot property and shell variable identify existing FreeBSD boot environments.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/09_truenas_freebsd$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ truenas_12\\ ==\\ \"1\":$",
+      "sha256": "^219ee6f72af9a75986b66eb85bc1b212b11d2a0e58efe9849710ce3353d9c5eb$"
+    },
+    {
+      "id": "reviewed-interface-95814bb895d95617",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^truenas_db=\"/data/freenas\\-v1\\.db\"$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-52a4b375d0534d4d",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ \\ \\ if\\ !\\ zfs\\ list\\ \\-H\\ \\-o\\ truenas:12\\ \\-r\\ \\$roots_dataset\\ \\|\\ grep\\ \\-v\\ \"\\-\"\\ >\\ /dev/null\\ ;\\ then$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-6ee67dd2c9a606ac",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ truenas_version=`echo\\ \"\\$dataset\"\\ \\|\\ sed\\ \"s\\|\\$roots_dataset/\\|\\|\"`$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-bfa5a74ad05e192b",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ kernel_version=`zfs\\ get\\ \\-H\\ \\-o\\ value\\ truenas:kernel_version\\ \"\\$dataset\"\\ 2>/dev/null`$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-8019a09c396ef8a6",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ debugkernel=`echo\\ \\$dk_query\\ \\|\\ sqlite3\\ \\$truenas_db\\ 2>/dev/null`$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-ee3a4ad0caf4a943",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ if\\ echo\\ \\$\\{kernel_version\\}\\ \\|\\ grep\\ \\-q\\ \"production\\+truenas\"\\ ;\\ then$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-e6aba1ae465b8e02",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ elif\\ echo\\ \\$\\{kernel_version\\}\\ \\|\\ grep\\ \\-q\\ \"debug\\+truenas\"\\ ;\\ then$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-3d7090f08f384313",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ OS=\"\\$OS_BASE\\ \\$truenas_version\"$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-671d4626ad45a772",
+      "classification": "upstream_dependency",
+      "rationale": "Existing boot property names, kernel ABI suffixes and boot selectors preserve installed environment discovery; displayed OS label is managed separately.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/etc/grub\\.d/10_truenas_linux$",
+      "line_text": "^\\ \\ \\ \\ \"\\$\\{GRUB_CMDLINE_LINUX\\}\\ \\$\\{GRUB_CMDLINE_LINUX_DEFAULT\\}\\ systemd\\.setenv=_BOOT_TRUENAS_CORE=1\"$",
+      "sha256": "^c9458208767b772b9cf230629a6297fc048347baeba80a254a8b8e24cff73983$"
+    },
+    {
+      "id": "reviewed-interface-b1e7419e0abb3c6c",
+      "classification": "upstream_dependency",
+      "rationale": "Existing external-service logger identity and log filename.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/logger\\.py$",
+      "line_text": "^TRUENAS_CONNECT_LOGFILE\\ =\\ '/var/log/truenas_connect\\.log'$",
+      "sha256": "^63ff775bff87c8a55a61873a4a4921c948a0d1a31fca374cdc837c655b024ad2$"
+    },
+    {
+      "id": "reviewed-interface-b14b52989f580ab6",
+      "classification": "upstream_dependency",
+      "rationale": "Existing external-service logger identity and log filename.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/logger\\.py$",
+      "line_text": "^TNLOG_TNC\\ =\\ TNLog\\('truenas_connect',\\ TRUENAS_CONNECT_LOGFILE\\)$",
+      "sha256": "^63ff775bff87c8a55a61873a4a4921c948a0d1a31fca374cdc837c655b024ad2$"
+    },
+    {
+      "id": "reviewed-interface-dfd03b7b6ad4e506",
+      "classification": "upstream_dependency",
+      "rationale": "Public role names and descriptions identify the retained external TrueCommand and TrueNAS Connect integrations.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/role\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\#\\ Truecommand\\ roles$",
+      "sha256": "^79f193b7f72a873f9a2d120da4528d3d2e36ada01957aa40cd01b1eb27822e23$"
+    },
+    {
+      "id": "reviewed-interface-8ff9bb62e0b53586",
+      "classification": "upstream_dependency",
+      "rationale": "Public role names and descriptions identify the retained external TrueCommand and TrueNAS Connect integrations.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/role\\.py$",
+      "line_text": "^\\ \\ \\ \\ 'TRUECOMMAND_READ':\\ Role\\(\\),$",
+      "sha256": "^79f193b7f72a873f9a2d120da4528d3d2e36ada01957aa40cd01b1eb27822e23$"
+    },
+    {
+      "id": "reviewed-interface-66c289c6e716d00c",
+      "classification": "upstream_dependency",
+      "rationale": "Public role names and descriptions identify the retained external TrueCommand and TrueNAS Connect integrations.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/role\\.py$",
+      "line_text": "^\\ \\ \\ \\ 'TRUECOMMAND_WRITE':\\ Role\\(includes=\\['TRUECOMMAND_READ'\\],\\ stig=None\\),$",
+      "sha256": "^79f193b7f72a873f9a2d120da4528d3d2e36ada01957aa40cd01b1eb27822e23$"
+    },
+    {
+      "id": "reviewed-interface-eae9025ee3fc13f9",
+      "classification": "upstream_dependency",
+      "rationale": "Public role names and descriptions identify the retained external TrueCommand and TrueNAS Connect integrations.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/role\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\#\\ Truenas\\ connect\\ roles$",
+      "sha256": "^79f193b7f72a873f9a2d120da4528d3d2e36ada01957aa40cd01b1eb27822e23$"
+    },
+    {
+      "id": "reviewed-interface-cc61d51c71387ca0",
+      "classification": "upstream_dependency",
+      "rationale": "Public role names and descriptions identify the retained external TrueCommand and TrueNAS Connect integrations.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/role\\.py$",
+      "line_text": "^\\ \\ \\ \\ 'TRUENAS_CONNECT_READ':\\ Role\\(\\),$",
+      "sha256": "^79f193b7f72a873f9a2d120da4528d3d2e36ada01957aa40cd01b1eb27822e23$"
+    },
+    {
+      "id": "reviewed-interface-592d3a0a4ec478b5",
+      "classification": "upstream_dependency",
+      "rationale": "Public role names and descriptions identify the retained external TrueCommand and TrueNAS Connect integrations.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/role\\.py$",
+      "line_text": "^\\ \\ \\ \\ 'TRUENAS_CONNECT_WRITE':\\ Role\\(includes=\\['TRUENAS_CONNECT_READ'\\],\\ stig=None\\),$",
+      "sha256": "^79f193b7f72a873f9a2d120da4528d3d2e36ada01957aa40cd01b1eb27822e23$"
+    },
+    {
+      "id": "reviewed-interface-083c559854fbd4d9",
+      "classification": "upstream_dependency",
+      "rationale": "Audit session protocol marker consumed by existing log readers.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/utils/audit\\.py$",
+      "line_text": "^NODE_SESSION\\ =\\ '\\.TRUENAS_NODE'$",
+      "sha256": "^fc32d816b22e5631c2764d7f4878c2822c9a7dd52619e56344be02e899bb224c$"
+    },
+    {
+      "id": "reviewed-interface-6bf81d12618b89ec",
+      "classification": "upstream_dependency",
+      "rationale": "Existing root dataset metadata and system extension paths preserve installed package compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/utils/rootfs\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ with\\ open\\(os\\.path\\.join\\(self\\.root,\\ \"conf/truenas_root_ds\\.json\"\\),\\ \"r\"\\)\\ as\\ f:$",
+      "sha256": "^c2113567b061b46736150b751d019241e0c7e7b82e167485fb0daab531df314f$"
+    },
+    {
+      "id": "reviewed-interface-1ca25c4e3cb93bc4",
+      "classification": "upstream_dependency",
+      "rationale": "Existing root dataset metadata and system extension paths preserve installed package compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/utils/rootfs\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ os\\.symlink\\(\"/usr/share/truenas/sysext\\-extensions/functioning\\-dpkg\\.raw\",\\ sysext_dst\\)$",
+      "sha256": "^c2113567b061b46736150b751d019241e0c7e7b82e167485fb0daab531df314f$"
+    },
+    {
+      "id": "reviewed-interface-ace8976c9253aa51",
+      "classification": "upstream_dependency",
+      "rationale": "Return schema names remain API-compatible; returned product values are separately branded.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/system/identity\\.py$",
+      "line_text": "^\\ \\ \\ \\ @returns\\(Str\\('truenas_version_shortname'\\)\\)$",
+      "sha256": "^d67fc6fd4aa892bb45da92e0ce026a8280836480f154c57e539f15a96170c7b3$"
+    },
+    {
+      "id": "reviewed-interface-35b224d56553ef41",
+      "classification": "upstream_dependency",
+      "rationale": "Return schema names remain API-compatible; returned product values are separately branded.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/system/identity\\.py$",
+      "line_text": "^\\ \\ \\ \\ @returns\\(Str\\('truenas_version'\\)\\)$",
+      "sha256": "^d67fc6fd4aa892bb45da92e0ce026a8280836480f154c57e539f15a96170c7b3$"
+    },
+    {
+      "id": "reviewed-interface-87227e4e485984da",
+      "classification": "upstream_dependency",
+      "rationale": "Return schema names remain API-compatible; returned product values are separately branded.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/system/identity\\.py$",
+      "line_text": "^\\ \\ \\ \\ @returns\\(Str\\('truenas_release_notes_url',\\ null=True\\)\\)$",
+      "sha256": "^d67fc6fd4aa892bb45da92e0ce026a8280836480f154c57e539f15a96170c7b3$"
+    },
+    {
+      "id": "reviewed-interface-90e0e8a5f6be9d96",
+      "classification": "upstream_dependency",
+      "rationale": "ZFS user-property namespace preserves existing pool metadata.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/zfs_/utils\\.py$",
+      "line_text": "^USERPROP_PREFIX\\ =\\ 'org\\.truenas'$",
+      "sha256": "^c0c584a15095cd3d70f90d3d0e0fac31376fe3e417a21a3e99583ebd478e5d4d$"
+    },
+    {
+      "id": "reviewed-interface-3772c2e133c4e73b",
+      "classification": "upstream_dependency",
+      "rationale": "Existing system extension path is shared with the NVIDIA package recipe.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/docker/update\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ os\\.symlink\\('/usr/share/truenas/sysext\\-extensions/nvidia\\.raw',\\ nvidia_sysext_path\\)$",
+      "sha256": "^f56bb0eeb9680ba08070b41fda00e64aa333c32e4846a8cd8adc991eaa137ca7$"
+    },
+    {
+      "id": "reviewed-interface-24de47899830ae5a",
+      "classification": "upstream_dependency",
+      "rationale": "Existing Apps catalog dataset name preserves deployed catalog data.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/docker/state_utils\\.py$",
+      "line_text": "^CATALOG_DATASET_NAME:\\ str\\ =\\ 'truenas_catalog'$",
+      "sha256": "^2e7bb5e5819b8b1b150710b891c5065ebf83a117f80c0a4ff3dcf32a7046f759$"
+    },
+    {
+      "id": "reviewed-interface-6f0cb6ea2e640b98",
+      "classification": "upstream_dependency",
+      "rationale": "Existing libvirt UNIX socket path shared with service configuration.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/vm/utils\\.py$",
+      "line_text": "^LIBVIRT_URI\\ =\\ 'qemu\\+unix:///system\\?socket=/run/truenas_libvirt/libvirt\\-sock'$",
+      "sha256": "^3ec7b404a5d3212b24ee2ec37cc2db30035ac2a62ebf70a74cf2b69e84cfd550$"
+    },
+    {
+      "id": "reviewed-interface-64c2cac1093543f3",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ mib_builder\\.loadModules\\(\"TRUENAS\\-MIB\"\\)$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-9c00d04b17c6281e",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.snmp_alert_level_type\\ =\\ mib_builder\\.importSymbols\\(\"TRUENAS\\-MIB\",\\ \"AlertLevelType\"\\)\\[0\\]$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-51953176e00b7c96",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.snmp_alert\\ =\\ pysnmp\\.hlapi\\.ObjectIdentity\\(\"TRUENAS\\-MIB\",\\ \"alert\"\\)\\.\\ \\\\$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-315e862c49a3b8f3",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.snmp_alert_id\\ =\\ pysnmp\\.hlapi\\.ObjectIdentity\\(\"TRUENAS\\-MIB\",\\ \"alertId\"\\)\\.\\ \\\\$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-cd5d5132b7b421f1",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.snmp_alert_level\\ =\\ pysnmp\\.hlapi\\.ObjectIdentity\\(\"TRUENAS\\-MIB\",\\ \"alertLevel\"\\)\\.\\ \\\\$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-2875ddf34cac24b7",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.snmp_alert_message\\ =\\ pysnmp\\.hlapi\\.ObjectIdentity\\(\"TRUENAS\\-MIB\",\\ \"alertMessage\"\\)\\.\\ \\\\$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-bf22de0ba4cd8332",
+      "classification": "upstream_dependency",
+      "rationale": "SNMP trap MIB namespace is a wire-level compatibility identifier.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/service/snmp_trap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.snmp_alert_cancellation\\ =\\ pysnmp\\.hlapi\\.ObjectIdentity\\(\"TRUENAS\\-MIB\",\\ \"alertCancellation\"\\)\\.\\ \\\\$",
+      "sha256": "^a2d77cf63e1113c2872b5dfc1e6a5ad9bd72e9d1415f8bc3470426132e8befd1$"
+    },
+    {
+      "id": "reviewed-interface-4d8c47306c77818f",
+      "classification": "upstream_dependency",
+      "rationale": "Existing libvirt UNIX socket directory shared with clients.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/libvirt\\.py$",
+      "line_text": "^\\ \\ \\ \\ os\\.makedirs\\('/run/truenas_libvirt',\\ exist_ok=True\\)$",
+      "sha256": "^d4d20aa57f92c2eec728957429ae48b5859f82ba3ad9d17c8507be31056d9bb4$"
+    },
+    {
+      "id": "reviewed-interface-3527026ad0c096ff",
+      "classification": "upstream_dependency",
+      "rationale": "Existing libvirt UNIX socket directory shared with clients.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/libvirt\\.py$",
+      "line_text": "^\\ \\ \\ \\ write_if_changed\\(LIBVIRTD_CONF_PATH,\\ 'unix_sock_dir\\ =\\ \"/run/truenas_libvirt\"'\\)$",
+      "sha256": "^d4d20aa57f92c2eec728957429ae48b5859f82ba3ad9d17c8507be31056d9bb4$"
+    },
+    {
+      "id": "reviewed-interface-558bb222dd489fd3",
+      "classification": "upstream_dependency",
+      "rationale": "PAM module option name and local variable are existing authentication interfaces.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/pam\\.d/middleware\\-api\\-key\\.mako$",
+      "line_text": "^\\ \\ \\ \\ truenas_admin_string\\ =\\ ''$",
+      "sha256": "^5ed4a94c5f565c0873ceac6885352659d8e421b82eba703420220a6fe30f2009$"
+    },
+    {
+      "id": "reviewed-interface-f54e80dccbdd11b0",
+      "classification": "upstream_dependency",
+      "rationale": "PAM module option name and local variable are existing authentication interfaces.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/pam\\.d/middleware\\-api\\-key\\.mako$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ truenas_admin_string\\ =\\ f'truenas_admin=\\{legacy_users\\[0\\]\\[\"username\"\\]\\}'$",
+      "sha256": "^5ed4a94c5f565c0873ceac6885352659d8e421b82eba703420220a6fe30f2009$"
+    },
+    {
+      "id": "reviewed-interface-4dbe4dd15aa4dfa6",
+      "classification": "upstream_dependency",
+      "rationale": "PAM module option name and local variable are existing authentication interfaces.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/pam\\.d/middleware\\-api\\-key\\.mako$",
+      "line_text": "^auth\\\t\\\t\\[success=1\\ default=die\\]\\\t\\\tpam_tdb\\.so\\ \\$\\{truenas_admin_string\\}$",
+      "sha256": "^5ed4a94c5f565c0873ceac6885352659d8e421b82eba703420220a6fe30f2009$"
     }
   ]
 }

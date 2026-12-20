@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "45a52797de8e1c925d776eb19c95585a4fdec7d8"
-commit = "45a52797de8e1c925d776eb19c95585a4fdec7d8"
+branch = "183c8fa41e90cb5c09aa32f93e63cf646e1fdbb0"
+commit = "183c8fa41e90cb5c09aa32f93e63cf646e1fdbb0"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -34,6 +34,7 @@ modified_paths = [
   "src/freenas/usr/lib/netdata/python.d/cputemp.chart.py",
   "src/freenas/usr/lib/netdata/python.d/smart_log.chart.py",
   "src/freenas/usr/lib/netdata/python.d/third_party/lm_sensors.py",
+  "src/freenas/usr/lib/systemd/system-preset/10-truenas.preset",
   "src/freenas/usr/local/bin/pkg_mgmt_disabled",
   "src/freenas/usr/local/bin/truenas-grub.py",
   "src/freenas/usr/local/libexec/ipa_ctl.py",
@@ -58,6 +59,7 @@ modified_paths = [
   "src/middlewared/middlewared/alembic/versions/26.2/2026-12-14_21-00_add_update_profile.py",
   "src/middlewared/middlewared/alert/source/auth.py",
   "src/middlewared/middlewared/alert/source/bond.py",
+  "src/middlewared/middlewared/alert/source/cores.py",
   "src/middlewared/middlewared/alert/source/enclosure_status.py",
   "src/middlewared/middlewared/alert/source/failover.py",
   "src/middlewared/middlewared/alert/source/failover_disks.py",
@@ -84,6 +86,7 @@ modified_paths = [
   "src/middlewared/middlewared/alert/source/truenas_verify.py",
   "src/middlewared/middlewared/alert/source/usb_block_health.py",
   "src/middlewared/middlewared/alert/source/usb_storage.py",
+  "src/middlewared/middlewared/api/base/decorator.py",
   "src/middlewared/middlewared/api/base/model.py",
   "src/middlewared/middlewared/api/base/server/ws_handler/rpc.py",
   "src/middlewared/middlewared/api/base/types/__init__.py",
@@ -127,12 +130,16 @@ modified_paths = [
   "src/middlewared/middlewared/apps/websocket_app.py",
   "src/middlewared/middlewared/auth.py",
   "src/middlewared/middlewared/etc_files/docker/daemon.json.py",
+  "src/middlewared/middlewared/etc_files/local/nginx/nginx.conf.mako",
   "src/middlewared/middlewared/etc_files/local/ssh/sshd_config.mako",
   "src/middlewared/middlewared/etc_files/motd.mako",
   "src/middlewared/middlewared/etc_files/netdata/netdata.conf.mako",
   "src/middlewared/middlewared/etc_files/nfs.conf.mako",
+  "src/middlewared/middlewared/etc_files/nscd.conf.mako",
   "src/middlewared/middlewared/etc_files/nvmet_kernel.py",
+  "src/middlewared/middlewared/etc_files/pam.d/common-password.mako",
   "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
+  "src/middlewared/middlewared/etc_files/syslog-ng/conf.d/tnfilters.conf.mako",
   "src/middlewared/middlewared/plugins/account.py",
   "src/middlewared/middlewared/plugins/account_/2fa.py",
   "src/middlewared/middlewared/plugins/account_/privilege.py",
@@ -259,6 +266,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/nvmet/utils.py",
   "src/middlewared/middlewared/plugins/pool_/dataset.py",
   "src/middlewared/middlewared/plugins/pool_/dataset_encryption_info.py",
+  "src/middlewared/middlewared/plugins/pool_/dataset_encryption_lock.py",
   "src/middlewared/middlewared/plugins/pool_/dataset_encryption_operations.py",
   "src/middlewared/middlewared/plugins/pool_/pool.py",
   "src/middlewared/middlewared/plugins/rdma/constants.py",
@@ -327,12 +335,17 @@ modified_paths = [
   "src/middlewared/middlewared/pytest/unit/plugins/update/test_train_names.py",
   "src/middlewared/middlewared/pytest/unit/plugins/virt/test_virt_license.py",
   "src/middlewared/middlewared/pytest/unit/utils/test_genasis_supporter.py",
+  "src/middlewared/middlewared/rclone/remote/google_drive.py",
   "src/middlewared/middlewared/restful.py",
   "src/middlewared/middlewared/role.py",
+  "src/middlewared/middlewared/schema/string_schema.py",
   "src/middlewared/middlewared/test/integration/assets/nvmet.py",
   "src/middlewared/middlewared/utils/__init__.py",
   "src/middlewared/middlewared/utils/account/utmp.py",
   "src/middlewared/middlewared/utils/account/wtmpdb.py",
+  "src/middlewared/middlewared/utils/auth.py",
+  "src/middlewared/middlewared/utils/directoryservices/ad.py",
+  "src/middlewared/middlewared/utils/directoryservices/ipa.py",
   "src/middlewared/middlewared/utils/enclosure_sysfs.py",
   "src/middlewared/middlewared/utils/genasis_supporter.py",
   "src/middlewared/middlewared/utils/network.py",
@@ -341,6 +354,7 @@ modified_paths = [
   "src/middlewared/middlewared/utils/security.py",
   "src/middlewared/middlewared/validators.py",
   "src/middlewared/setup.py",
+  "src/middlewared/setup_test.py",
   "src/middlewared_docs/debian/control",
   "src/middlewared_docs/docs/conf.py",
   "src/middlewared_docs/docs/jobs.rst",
