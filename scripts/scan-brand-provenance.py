@@ -4,7 +4,7 @@
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=genasis
 """Inventory case-insensitive inherited brands in names and bytes, including binary strings."""
-import argparse, json, os, re, sys
+import argparse, bisect, io, json, os, re, sys, tokenize
 from pathlib import Path
 RX = re.compile(rb"truenas|ixsystems|truecommand", re.I)
 NAME = re.compile(r"truenas|ixsystems|truecommand", re.I)
@@ -31,7 +31,22 @@ with open(a.out,"w") as out:
    except (OSError,PermissionError) as e:
     out.write(json.dumps({"path":rel,"kind":"error","error":str(e)})+"\n")
     counts["unreadable"]+=1;continue
+   identifiers=[]
+   if path.suffix==".py" and RX.search(data):
+    lines=data.splitlines(keepends=True); starts=[0]
+    for rawline in lines: starts.append(starts[-1]+len(rawline))
+    try:
+     for tok in tokenize.tokenize(io.BytesIO(data).readline):
+      if tok.type==tokenize.NAME and NAME.search(tok.string):
+       row,col=tok.start; endrow,endcol=tok.end
+       begin=starts[row-1]+len(lines[row-1].decode("utf-8").rstrip("\r\n")[:col].encode("utf-8"))
+       finish=starts[endrow-1]+len(lines[endrow-1].decode("utf-8").rstrip("\r\n")[:endcol].encode("utf-8"))
+       identifiers.append((begin,finish))
+    except (tokenize.TokenError,SyntaxError,UnicodeError,IndexError): identifiers=[]
+   identifier_starts=[span[0] for span in identifiers]
    for m in RX.finditer(data):
+    idx=bisect.bisect_right(identifier_starts,m.start())-1
+    syntax_kind="python_identifier" if idx>=0 and m.end()<=identifiers[idx][1] else "unclassified"
     before=data.rfind(b"\n",0,m.start())+1
     line=data.count(b"\n",0,m.start())+1
     after=data.find(b"\n",m.end())
@@ -43,7 +58,7 @@ with open(a.out,"w") as out:
     token=data[left:right].decode("ascii","replace")
     snippet=data[max(before,m.start()-72):m.end()+72]
     snippet=re.sub(rb"[\x00-\x08\x0b-\x1f\x7f]",b" ",snippet)
-    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"token":token,"line_text":line_text,"context":snippet.decode("utf-8","replace")})+"\n")
+    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"syntax_kind":syntax_kind,"token":token,"line_text":line_text,"context":snippet.decode("utf-8","replace")})+"\n")
     counts["content_hits"]+=1;found=True
    # UTF-16LE/BE, including binary strings where ASCII-byte search misses the mark.
    for encoding,marker in (("utf16le",b"t\x00r\x00u\x00e\x00n\x00a\x00s\x00"),("utf16be",b"\x00t\x00r\x00u\x00e\x00n\x00a\x00s")):

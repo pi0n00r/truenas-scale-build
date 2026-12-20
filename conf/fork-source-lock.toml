@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "048b28316969ffbe8109f8b9bcb0f3afefd142b7"
-commit = "048b28316969ffbe8109f8b9bcb0f3afefd142b7"
+branch = "08ada51e5383d4874abd0f2c784089dab003a46a"
+commit = "08ada51e5383d4874abd0f2c784089dab003a46a"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -52,6 +52,7 @@ modified_paths = [
   "src/middlewared/middlewared/alert/source/failover_remote_inaccessible.py",
   "src/middlewared/middlewared/alert/source/failover_sync.py",
   "src/middlewared/middlewared/alert/source/fips.py",
+  "src/middlewared/middlewared/alert/source/ipa.py",
   "src/middlewared/middlewared/alert/source/ipmi_sensor_health.py",
   "src/middlewared/middlewared/alert/source/jbof.py",
   "src/middlewared/middlewared/alert/source/kmip.py",
@@ -60,10 +61,13 @@ modified_paths = [
   "src/middlewared/middlewared/alert/source/memory_errors.py",
   "src/middlewared/middlewared/alert/source/mseries_nvdimm_and_bios.py",
   "src/middlewared/middlewared/alert/source/network_bond_health.py",
+  "src/middlewared/middlewared/alert/source/pools.py",
   "src/middlewared/middlewared/alert/source/proactive_support.py",
   "src/middlewared/middlewared/alert/source/sata_dom_wear.py",
   "src/middlewared/middlewared/alert/source/security.py",
   "src/middlewared/middlewared/alert/source/sensors.py",
+  "src/middlewared/middlewared/alert/source/smb.py",
+  "src/middlewared/middlewared/alert/source/truenas_verify.py",
   "src/middlewared/middlewared/alert/source/usb_block_health.py",
   "src/middlewared/middlewared/alert/source/usb_storage.py",
   "src/middlewared/middlewared/api/base/model.py",

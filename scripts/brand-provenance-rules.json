@@ -132,6 +132,37 @@
       "kind": "^path$",
       "path": "^truenas_spdk/debian/(?:python3-)?truenas-spdk\\.(?:install|dirs)$",
       "segment": "^truenas-spdk\\.(?:install|dirs)$"
+    },
+    {
+      "id": "python-lexical-identifiers",
+      "classification": "upstream_dependency",
+      "rationale": "Python NAME tokens are program identifiers, not string literals or comments. Their positions are established by the Python tokenizer; strings with the same spelling remain unclassified.",
+      "kind": "^content$",
+      "syntax_kind": "^python_identifier$",
+      "path": "\\.py$"
+    },
+    {
+      "id": "hardware-dmi-model-names",
+      "classification": "upstream_dependency",
+      "rationale": "Exact DMI model prefixes identify supported iXsystems hardware, including the Mini R. Rebranding those values would break appliance detection.",
+      "kind": "^content$",
+      "path": "^ixhardware/ixhardware/chassis\\.py$",
+      "token": "^TRUENAS(?:_(?:UNKNOWN)|-(?:[ZXMFHRV](?:10|50|60)?|MINI-X|UNKNOWN))$"
+    },
+    {
+      "id": "hardware-dmi-x10-vendor-string",
+      "classification": "upstream_dependency",
+      "rationale": "The X10 board manufacturer/model comparison must match the firmware string exactly.",
+      "kind": "^content$",
+      "path": "^ixhardware/ixhardware/chassis\\.py$",
+      "line_text": "^\\s*if dmi\\.baseboard_product_name == .iXsystems TrueNAS X10.:$"
+    },
+    {
+      "id": "external-connect-status-schema",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed enum defines the separate TrueNAS Connect service status and its messages, not the geNASis appliance identity.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/truenas-connect-status\\.enum\\.ts$"
     }
   ]
 }
