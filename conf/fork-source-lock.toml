@@ -295,8 +295,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "5d5fde00db578bcb59382ca1ec3092d710987d05"
-commit = "5d5fde00db578bcb59382ca1ec3092d710987d05"
+branch = "b2f877d2c3f40c0f908274aa040f461f94471219"
+commit = "b2f877d2c3f40c0f908274aa040f461f94471219"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -319,6 +319,7 @@ modified_paths = [
   "src/app/helpers/copyright-text.helper.spec.ts",
   "src/app/helpers/copyright-text.helper.ts",
   "src/app/helptext/about.ts",
+  "src/app/helptext/account/groups.ts",
   "src/app/helptext/account/user-form.ts",
   "src/app/helptext/apps/apps.ts",
   "src/app/helptext/data-protection/cloudsync/cloudsync.ts",
@@ -326,19 +327,25 @@ modified_paths = [
   "src/app/helptext/directory-service/active-directory.ts",
   "src/app/helptext/global-helptext.ts",
   "src/app/helptext/network/configuration/configuration.ts",
+  "src/app/helptext/network/interfaces/interfaces-form.ts",
+  "src/app/helptext/services/components/service-smb.ts",
   "src/app/helptext/sharing/iscsi/iscsi.ts",
   "src/app/helptext/sharing/nvme-of/nvme-of.ts",
   "src/app/helptext/sharing/smb/smb.ts",
+  "src/app/helptext/storage/disks/disks.ts",
   "src/app/helptext/storage/volumes/datasets/dataset-acl.ts",
   "src/app/helptext/storage/volumes/datasets/dataset-form.ts",
   "src/app/helptext/storage/volumes/manager/manager.ts",
   "src/app/helptext/storage/volumes/volume-list.ts",
   "src/app/helptext/system/failover.ts",
   "src/app/helptext/system/general.ts",
+  "src/app/helptext/system/init-shutdown.ts",
+  "src/app/helptext/system/ssh-connections.ts",
   "src/app/helptext/system/support.ts",
   "src/app/helptext/system/update.ts",
   "src/app/helptext/topbar.ts",
   "src/app/helptext/vm/devices/device-add-edit.ts",
+  "src/app/helptext/vm/vm-wizard/vm-wizard.ts",
   "src/app/interfaces/api/api-call-directory.interface.ts",
   "src/app/interfaces/nvme-of.interface.ts",
   "src/app/interfaces/system-info.interface.ts",
@@ -363,6 +370,7 @@ modified_paths = [
   "src/app/modules/feedback/components/feedback-dialog/feedback-dialog.component.spec.ts",
   "src/app/modules/feedback/components/file-ticket-licensed/file-ticket-licensed.component.html",
   "src/app/modules/feedback/components/file-ticket-licensed/file-ticket-licensed.component.spec.ts",
+  "src/app/modules/feedback/components/file-ticket-licensed/file-ticket-licensed.component.ts",
   "src/app/modules/feedback/services/feedback.service.spec.ts",
   "src/app/modules/feedback/services/feedback.service.ts",
   "src/app/modules/forms/editable/editable-save-on-enter/editable-save-on-enter.directive.spec.ts",
@@ -381,6 +389,10 @@ modified_paths = [
   "src/app/modules/forms/ix-forms/components/ix-select/ix-select.component.ts",
   "src/app/modules/forms/validation-error-communication.service.spec.ts",
   "src/app/modules/forms/validation-error-communication.service.ts",
+  "src/app/modules/global-search/components/global-search-results/global-search-results.component.spec.ts",
+  "src/app/modules/global-search/components/global-search/global-search.component.spec.ts",
+  "src/app/modules/global-search/services/global-search-sections.service.spec.ts",
+  "src/app/modules/global-search/services/global-search-sections.service.ts",
   "src/app/modules/ix-table/classes/array-data-provider/array-data-provider.ts",
   "src/app/modules/ix-table/components/ix-empty-row/ix-empty-row.component.ts",
   "src/app/modules/ix-table/components/ix-table-body/cells/ix-cell-actions-with-menu/ix-cell-actions-with-menu.component.html",
@@ -399,6 +411,7 @@ modified_paths = [
   "src/app/modules/layout/topbar/truenas-logo/truenas-logo.component.spec.ts",
   "src/app/modules/layout/topbar/truenas-logo/truenas-logo.component.ts",
   "src/app/modules/layout/topbar/user-menu/user-menu.component.html",
+  "src/app/modules/layout/topbar/user-menu/user-menu.component.spec.ts",
   "src/app/modules/theme/theme.constants.ts",
   "src/app/modules/translate/translate.helper.ts",
   "src/app/modules/truecommand/components/truecommand-status-modal/truecommand-status-modal.component.html",
