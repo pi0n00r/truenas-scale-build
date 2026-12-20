@@ -293,8 +293,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "24ad96a38c6d261230ddbeb02aaa149a61cff264"
-commit = "24ad96a38c6d261230ddbeb02aaa149a61cff264"
+branch = "8cada6aefd59a651cfe9455c5ed04ad36dba7c7d"
+commit = "8cada6aefd59a651cfe9455c5ed04ad36dba7c7d"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -303,6 +303,7 @@ modified_paths = [
   "src/app/constants/basic-root-nodes.constant.ts",
   "src/app/constants/empty-configs.ts",
   "src/app/constants/genasis-edition.ts",
+  "src/app/constants/server-series.constant.ts",
   "src/app/enums/docker-config.interface.ts",
   "src/app/enums/docker-status.enum.ts",
   "src/app/enums/empty-type.enum.ts",
@@ -651,6 +652,10 @@ modified_paths = [
   "src/assets/icons/sprite-config.json",
   "src/assets/icons/sprite.svg",
   "src/assets/images/contributor-badge-planet-forbidden.svg",
+  "src/assets/images/freenas_mini_cropped.png",
+  "src/assets/images/freenas_mini_x_cropped.png",
+  "src/assets/images/freenas_mini_xl_cropped.png",
+  "src/assets/images/freenas_mini_xl_cropped2.png",
   "src/assets/images/genasis-planet-genesis.png",
   "src/assets/images/genasis-planet-loader.png",
   "src/assets/images/genasis-planet-loader.png.notice",
@@ -659,6 +664,27 @@ modified_paths = [
   "src/assets/images/ix-original.svg",
   "src/assets/images/light-logo-text.svg",
   "src/assets/images/light-logo.svg",
+  "src/assets/images/servers/F100.png",
+  "src/assets/images/servers/F60.png",
+  "src/assets/images/servers/H10.png",
+  "src/assets/images/servers/H20.png",
+  "src/assets/images/servers/H30.png",
+  "src/assets/images/servers/M30.png",
+  "src/assets/images/servers/M40.png",
+  "src/assets/images/servers/M50.png",
+  "src/assets/images/servers/M60.png",
+  "src/assets/images/servers/MINI-R.png",
+  "src/assets/images/servers/R10.png",
+  "src/assets/images/servers/R20.png",
+  "src/assets/images/servers/R30.png",
+  "src/assets/images/servers/R40.png",
+  "src/assets/images/servers/R50.png",
+  "src/assets/images/servers/X10.png",
+  "src/assets/images/servers/X20.png",
+  "src/assets/images/servers/Z20.png",
+  "src/assets/images/servers/Z30.png",
+  "src/assets/images/servers/Z35.png",
+  "src/assets/images/servers/Z50.png",
   "src/assets/images/supporter-badge-genesis.svg",
   "src/assets/images/truenas_favicon.png",
   "src/assets/images/truenas_ondark_favicon.png",
