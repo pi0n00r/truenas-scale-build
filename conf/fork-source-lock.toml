@@ -295,8 +295,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "cceeaf33a7a437446e9a90d0f526dad969bcff60"
-commit = "cceeaf33a7a437446e9a90d0f526dad969bcff60"
+branch = "a1e147b1d3f733e13211beea89a20ae31e87905c"
+commit = "a1e147b1d3f733e13211beea89a20ae31e87905c"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -670,6 +670,8 @@ modified_paths = [
   "src/assets/images/light-logo.svg",
   "src/assets/images/new-hardware/es102/es102-top.svg",
   "src/assets/images/new-hardware/minis/mini-r-front.svg",
+  "src/assets/images/new-hardware/r10/r10-front.svg",
+  "src/assets/images/new-hardware/r30/r30-front.svg",
   "src/assets/images/servers/F100.png",
   "src/assets/images/servers/F60.png",
   "src/assets/images/servers/H10.png",
