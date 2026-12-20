@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "51cdc918e8061ff04953a26fda67e825f9a7595e"
-commit = "51cdc918e8061ff04953a26fda67e825f9a7595e"
+branch = "d35a9f065b88d400ef182d0bd96b0ec110bb7731"
+commit = "d35a9f065b88d400ef182d0bd96b0ec110bb7731"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -29,6 +29,7 @@ modified_paths = [
   "src/freenas/debian/control",
   "src/freenas/debian/copyright",
   "src/freenas/debian/truenas-files.links",
+  "src/freenas/etc/systemd/system/auditd.service.d/override.conf",
   "src/freenas/etc/tmpfiles.d/login-accounting.conf",
   "src/freenas/etc/tmpfiles.d/rpc-pipefs.conf",
   "src/freenas/usr/lib/netdata/python.d/cputemp.chart.py",
@@ -37,6 +38,7 @@ modified_paths = [
   "src/freenas/usr/lib/systemd/system-preset/10-truenas.preset",
   "src/freenas/usr/local/bin/pkg_mgmt_disabled",
   "src/freenas/usr/local/bin/truenas-grub.py",
+  "src/freenas/usr/local/libexec/disable-rootfs-protection",
   "src/freenas/usr/local/libexec/ipa_ctl.py",
   "src/freenas/usr/local/sbin/firmware_update.py",
   "src/freenas/usr/local/share/truenas/eula.html",
@@ -129,6 +131,7 @@ modified_paths = [
   "src/middlewared/middlewared/apps/webshell_app.py",
   "src/middlewared/middlewared/apps/websocket_app.py",
   "src/middlewared/middlewared/auth.py",
+  "src/middlewared/middlewared/etc_files/cron.d/middlewared.mako",
   "src/middlewared/middlewared/etc_files/docker/daemon.json.py",
   "src/middlewared/middlewared/etc_files/local/nginx/nginx.conf.mako",
   "src/middlewared/middlewared/etc_files/local/ssh/sshd_config.mako",
@@ -140,6 +143,7 @@ modified_paths = [
   "src/middlewared/middlewared/etc_files/pam.d/common-password.mako",
   "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
   "src/middlewared/middlewared/etc_files/syslog-ng/conf.d/tnfilters.conf.mako",
+  "src/middlewared/middlewared/main.py",
   "src/middlewared/middlewared/plugins/account.py",
   "src/middlewared/middlewared/plugins/account_/2fa.py",
   "src/middlewared/middlewared/plugins/account_/privilege.py",
@@ -161,6 +165,8 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/catalog/update.py",
   "src/middlewared/middlewared/plugins/catalog/utils.py",
   "src/middlewared/middlewared/plugins/config.py",
+  "src/middlewared/middlewared/plugins/crypto_/certificate_authorities.py",
+  "src/middlewared/middlewared/plugins/crypto_/certificates.py",
   "src/middlewared/middlewared/plugins/crypto_/default_certificate.py",
   "src/middlewared/middlewared/plugins/crypto_/generate_self_signed.py",
   "src/middlewared/middlewared/plugins/crypto_/renew_certs.py",
@@ -229,6 +235,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/iscsi_/iscsi_global.py",
   "src/middlewared/middlewared/plugins/iscsi_/targets.py",
   "src/middlewared/middlewared/plugins/jbof/crud.py",
+  "src/middlewared/middlewared/plugins/keychain.py",
   "src/middlewared/middlewared/plugins/kmip/__init__.py",
   "src/middlewared/middlewared/plugins/kmip/attachment.py",
   "src/middlewared/middlewared/plugins/kmip/connection.py",
@@ -250,6 +257,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/mail.py",
   "src/middlewared/middlewared/plugins/mail_envelope.py",
   "src/middlewared/middlewared/plugins/network.py",
+  "src/middlewared/middlewared/plugins/network_/global_config.py",
   "src/middlewared/middlewared/plugins/nfs.py",
   "src/middlewared/middlewared/plugins/nvmet/__init__.py",
   "src/middlewared/middlewared/plugins/nvmet/constants.py",
@@ -287,6 +295,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/smb_/util_passdb.py",
   "src/middlewared/middlewared/plugins/smb_/util_sd.py",
   "src/middlewared/middlewared/plugins/smb_/util_smbconf.py",
+  "src/middlewared/middlewared/plugins/support.py",
   "src/middlewared/middlewared/plugins/supporter.py",
   "src/middlewared/middlewared/plugins/system/globalid.py",
   "src/middlewared/middlewared/plugins/system/identity.py",
@@ -348,7 +357,9 @@ modified_paths = [
   "src/middlewared/middlewared/utils/directoryservices/ipa.py",
   "src/middlewared/middlewared/utils/enclosure_sysfs.py",
   "src/middlewared/middlewared/utils/genasis_supporter.py",
+  "src/middlewared/middlewared/utils/itertools.py",
   "src/middlewared/middlewared/utils/network.py",
+  "src/middlewared/middlewared/utils/origin.py",
   "src/middlewared/middlewared/utils/os.py",
   "src/middlewared/middlewared/utils/secrets.py",
   "src/middlewared/middlewared/utils/security.py",
