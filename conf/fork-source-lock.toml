@@ -295,8 +295,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "d0bbca6c6fedee5309e68e710a56befb43b1f4e9"
-commit = "d0bbca6c6fedee5309e68e710a56befb43b1f4e9"
+branch = "5d5fde00db578bcb59382ca1ec3092d710987d05"
+commit = "5d5fde00db578bcb59382ca1ec3092d710987d05"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -304,6 +304,7 @@ modified_paths = [
   "src/app/app.component.ts",
   "src/app/constants/basic-root-nodes.constant.ts",
   "src/app/constants/empty-configs.ts",
+  "src/app/constants/explore-nas-enterprise-link.constant.ts",
   "src/app/constants/genasis-edition.ts",
   "src/app/constants/server-series.constant.ts",
   "src/app/enums/docker-config.interface.ts",
@@ -314,6 +315,7 @@ modified_paths = [
   "src/app/enums/nvme-of.enum.ts",
   "src/app/enums/role.enum.ts",
   "src/app/enums/service-name.enum.ts",
+  "src/app/enums/smb-encryption.enum.ts",
   "src/app/helpers/copyright-text.helper.spec.ts",
   "src/app/helpers/copyright-text.helper.ts",
   "src/app/helptext/about.ts",
@@ -416,6 +418,9 @@ modified_paths = [
   "src/app/pages/apps/components/select-pool-dialog/select-pool-dialog.component.spec.ts",
   "src/app/pages/apps/components/select-pool-dialog/select-pool-dialog.component.ts",
   "src/app/pages/apps/store/docker.store.ts",
+  "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.html",
+  "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.spec.ts",
+  "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.ts",
   "src/app/pages/credentials/groups/privilege/privilege-form/privilege-form.component.html",
   "src/app/pages/credentials/groups/privilege/privilege-form/privilege-form.component.spec.ts",
   "src/app/pages/credentials/groups/privilege/privilege-form/privilege-form.component.ts",
@@ -454,6 +459,7 @@ modified_paths = [
   "src/app/pages/services/components/service-nfs/service-nfs.component.html",
   "src/app/pages/services/components/service-nfs/service-nfs.component.spec.ts",
   "src/app/pages/services/components/service-nfs/service-nfs.component.ts",
+  "src/app/pages/services/components/service-smb/service-smb.component.spec.ts",
   "src/app/pages/sharing/components/shares-dashboard/nvme-of-card/nvme-of-card.component.html",
   "src/app/pages/sharing/components/shares-dashboard/nvme-of-card/nvme-of-card.component.scss",
   "src/app/pages/sharing/components/shares-dashboard/nvme-of-card/nvme-of-card.component.spec.ts",
@@ -644,6 +650,8 @@ modified_paths = [
   "src/app/pages/system/update/components/train-info-card/train-info-card.component.html",
   "src/app/pages/system/update/services/train.service.ts",
   "src/app/services/error-handler.service.ts",
+  "src/app/services/failover-validation.service.spec.ts",
+  "src/app/services/failover-validation.service.ts",
   "src/app/services/iscsi.service.ts",
   "src/app/services/navigation/navigation.service.spec.ts",
   "src/app/services/navigation/navigation.service.ts",
