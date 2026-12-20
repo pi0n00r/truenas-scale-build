@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "7e591c7fe79bfa96a8432e5f6917d18c72194949"
-commit = "7e591c7fe79bfa96a8432e5f6917d18c72194949"
+branch = "c1f0c5465a921482eefe37a343094f2371b676d4"
+commit = "c1f0c5465a921482eefe37a343094f2371b676d4"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -33,7 +33,9 @@ modified_paths = [
   "src/freenas/usr/lib/netdata/python.d/cputemp.chart.py",
   "src/freenas/usr/lib/netdata/python.d/smart_log.chart.py",
   "src/freenas/usr/lib/netdata/python.d/third_party/lm_sensors.py",
+  "src/freenas/usr/local/bin/pkg_mgmt_disabled",
   "src/freenas/usr/local/bin/truenas-grub.py",
+  "src/freenas/usr/local/libexec/ipa_ctl.py",
   "src/freenas/usr/local/sbin/firmware_update.py",
   "src/freenas/usr/local/share/truenas/eula.html",
   "src/freenas/usr/local/share/vpds/t580_cr_qsa_variable_2133_vpd.bin",
@@ -280,10 +282,12 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/update_/utils.py",
   "src/middlewared/middlewared/plugins/usage.py",
   "src/middlewared/middlewared/plugins/usage_/firstboot.py",
+  "src/middlewared/middlewared/plugins/virt/global.py",
   "src/middlewared/middlewared/plugins/virt/license.py",
   "src/middlewared/middlewared/plugins/vm/info.py",
   "src/middlewared/middlewared/plugins/vm/supervisor/domain_xml.py",
   "src/middlewared/middlewared/plugins/vm/vms.py",
+  "src/middlewared/middlewared/plugins/vmware.py",
   "src/middlewared/middlewared/plugins/webui/main_dashboard.py",
   "src/middlewared/middlewared/plugins/zettarepl.py",
   "src/middlewared/middlewared/plugins/zfs_/dataset_encryption.py",
@@ -313,6 +317,7 @@ modified_paths = [
   "src/middlewared/middlewared/restful.py",
   "src/middlewared/middlewared/role.py",
   "src/middlewared/middlewared/test/integration/assets/nvmet.py",
+  "src/middlewared/middlewared/utils/__init__.py",
   "src/middlewared/middlewared/utils/account/utmp.py",
   "src/middlewared/middlewared/utils/account/wtmpdb.py",
   "src/middlewared/middlewared/utils/enclosure_sysfs.py",
@@ -345,13 +350,17 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "f81fa0ccfce881a279fd7b44a5edcc6e0dc074da"
-commit = "f81fa0ccfce881a279fd7b44a5edcc6e0dc074da"
+branch = "19f5e33e5c4d4d86b2ec4180a8ef80e2d2289b1a"
+commit = "19f5e33e5c4d4d86b2ec4180a8ef80e2d2289b1a"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "README.md",
   "debian/control",
+  "debian/rules",
+  "docker/start.sh",
+  "package.json",
   "scripts/ui/environment.ts.template",
+  "scripts/ui/ui.ts",
   "src/app/app.component.ts",
   "src/app/constants/basic-root-nodes.constant.ts",
   "src/app/constants/empty-configs.ts",
@@ -910,19 +919,22 @@ modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"
-branch = "dc9844034cc2b0335e1adb6e2571becb78b16b28"
-commit = "dc9844034cc2b0335e1adb6e2571becb78b16b28"
+branch = "507f609fb1fa2771195c5b89feceb976fb438c71"
+commit = "507f609fb1fa2771195c5b89feceb976fb438c71"
 baseline_commit = "390ee5aa69096cd35cbb11420dbc7b448595ca03"
 modified_paths = [
   "LICENSES/AGPL-3.0.txt",
   "README.md",
+  "debian/control",
   "debian/copyright",
+  "debian/truenas-installer.service",
+  "setup.py",
+  "tests/test_profile.py",
   "truenas_installer/__main__.py",
   "truenas_installer/dialog.py",
   "truenas_installer/installer_menu.py",
   "truenas_installer/profile.py",
   "truenas_installer/server/api/install.py",
-  "tests/test_profile.py",
 ]
 
 [nfs4xdr_acl_tools]

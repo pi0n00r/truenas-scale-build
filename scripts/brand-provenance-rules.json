@@ -423,6 +423,37 @@
       "kind": "^content$",
       "path": "^truenas_webui/README\\.md$",
       "sha256": "^6bc0a7b0d302737dac6fcbc84507f657b797892731a7ba990ed4d34522a8d960$"
+    },
+    {
+      "id": "external-integration-module-paths",
+      "classification": "upstream_dependency",
+      "rationale": "Source module paths identify retained TrueCommand/Connect integrations and their API namespaces. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^(?:truenas_webui/src/app/modules/(?:truecommand|truenas-connect)/|truenas/src/middlewared/middlewared/plugins/(?:truecommand|truenas_connect)/)"
+    },
+    {
+      "id": "topbar-import-identities",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed brand matches are TypeScript imports and class names for external service integrations and the internal logo component. Content changes invalidate this exception.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/topbar\\.component\\.ts$",
+      "sha256": "^5473c8968fefc8d8ef472ff18c68933a409693575fbb64f266206624e25e6082$"
+    },
+    {
+      "id": "logo-component-identities",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed matches are selector, template and SVG symbol identifiers. The referenced local wordmark SVGs render geNASis and the Genesis planet. Content changes invalidate this exception.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.ts$",
+      "sha256": "^74fdc0d7501a9c35c8aadea559c7b6715fb4908371aee4ddb7ec3f66b312e6cc$"
+    },
+    {
+      "id": "replication-key-location-contract",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed matches are the persisted replication key-location option and its TypeScript references. The existing $TrueNAS wire sentinel is required by the replication engine. Content changes invalidate this exception.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-form/sections/target\\-section/target\\-section\\.component\\.ts$",
+      "sha256": "^54064bfcb97fd4ea639f247c3863b74fb0156435d58299a94b66a47c0bd59bb5$"
     }
   ]
 }
