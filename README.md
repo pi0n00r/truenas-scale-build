@@ -14,23 +14,14 @@ identify the upstream source. Any inherited TrueNAS or iXsystems branding in
 the source, installer, or interface is temporary and pending removal; it does
 not indicate an association with either organization.
 
-Golden Gate 26.0.2 is the first published installer. It combines the shipped
-25.04.2.6 source base with a pinned Linux 6.12.113 kernel, OpenZFS 2.3.9, and
-the open NVIDIA kernel module build path. Read [GOLDEN-GATE.md](GOLDEN-GATE.md)
-for the released source lock, feature scope, pool compatibility policy, and
-qualification results. The 26.1 branch moves the build base to Debian 13 and
-is under development; it is not a release.
+Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
+13, with Linux 6.12.113 and OpenZFS 2.4.5 selected for Planet Forbidden.
+Read [GOLDEN-GATE.md](GOLDEN-GATE.md) for the source and pool-compatibility
+policy. The build uses Debian and selected upstream package repositories.
 
-The long term project goal is an independently buildable and maintained storage
-appliance. The build still uses TrueNAS-hosted package repositories and other
-upstream source repositories. A successful 26.0.2 installer test does not
-qualify the Debian 13 candidate or physical appliance hardware.
-
-The 26.1 NVIDIA extension expects `GENASIS_NVIDIA_INPUT_DIR` to name a local
-directory containing the 580.173.02 installer, the four 1.20.2-1 NVIDIA
-container packages, and `SHA256SUMS`. It verifies every NVIDIA artifact before
-installation and does not download those artifacts during the build. Debian
-package dependencies still use the configured APT sources.
+This manifest excludes the NVIDIA proprietary driver extension from the image.
+The optional extension build code requires separately supplied, checksum-verified
+inputs when selected in another manifest.
 
 ## Nextcloud integration
 
@@ -42,10 +33,10 @@ changing the series, and check a complete folder or board.
 - **[Bridgette App](https://apps.nextcloud.com/apps/bridgette)** suits most
   people who already use Nextcloud Assistant. It runs inside Nextcloud, so a
   separate MCP server is usually more than they need.
-- **[Bridgette 1.12.x](https://github.com/pi0n00r/nextcloud-mcp-server/releases/tag/v1.12.20)**
+- **[Bridgette 1.12.x](https://github.com/pi0n00r/nextcloud-mcp-server/releases)**
   is the stable standalone line for an assistant connecting from outside
   Nextcloud.
-- **[Bridgette 2.x](https://github.com/pi0n00r/nextcloud-mcp-server/releases/tag/v2.13.0)**
+- **[Bridgette 2.x](https://github.com/pi0n00r/nextcloud-mcp-server/releases/latest)**
   is the current standalone line with newer capabilities.
 
 The standalone lines offer **Personal Edition (PE)** for one person's account
@@ -80,7 +71,7 @@ update, and ISO creation. For example:
 
 ```sh
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo env GENASIS_CPU_PROFILE=x86-64-v3 make update
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
 ```
 
@@ -89,13 +80,12 @@ and refuses to mix cached packages from different profiles. Use a separate
 clean build directory per profile and install an optimized image only on a
 target whose CPU supports that level. These flags apply to fork-built Debian
 packages that honor `dpkg-buildflags`; prebuilt Debian packages and build
-paths with their own compiler settings retain their own flags. No optimized
-profile is yet qualified as a release image.
+paths with their own compiler settings retain their own flags.
 
 ## Build environment
 
 The build framework specifies a Debian 13 host with at least 20 GB RAM and
-15 GB free disk, with these prerequisites:
+100 GB free disk, with these prerequisites:
 
 ```sh
 sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv \
@@ -111,7 +101,7 @@ make checkout
 make verify_fork_payload
 make verify_source_revisions
 sudo env PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo make update
 sudo make iso
 ```
 
@@ -122,4 +112,3 @@ prerequisites of the package build.
 Package, update, and ISO targets require root; the pinned fork URLs are accepted
 only when they match `conf/fork-source-lock.toml`. The single-package setting
 limits memory use on a 20 GB builder.
-The source and build checks do not establish a bootable or safe-to-deploy ISO.
