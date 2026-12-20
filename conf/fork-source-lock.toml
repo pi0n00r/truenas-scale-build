@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "948845a7d6c001b5e6f86f98716895a3c7bb1bef"
-commit = "948845a7d6c001b5e6f86f98716895a3c7bb1bef"
+branch = "8322ec619917c6135abeea04c9765ca529177707"
+commit = "8322ec619917c6135abeea04c9765ca529177707"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "debian/debian/control",
@@ -96,6 +96,7 @@ modified_paths = [
   "src/middlewared/middlewared/apps/websocket_app.py",
   "src/middlewared/middlewared/etc_files/docker/daemon.json.py",
   "src/middlewared/middlewared/etc_files/local/ssh/sshd_config.mako",
+  "src/middlewared/middlewared/etc_files/motd.mako",
   "src/middlewared/middlewared/etc_files/netdata/netdata.conf.mako",
   "src/middlewared/middlewared/etc_files/nfs.conf.mako",
   "src/middlewared/middlewared/etc_files/nvmet_kernel.py",
