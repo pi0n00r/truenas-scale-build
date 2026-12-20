@@ -9,7 +9,7 @@ debian_release: "trixie"
 identity_file_path_default: "~/.ssh/id_rsa"
 #
 # List of apt repositories that are used and setup inside the build environment
-# for TrueNAS SCALE. These are used to pull additional packages or depend packages
+# for geNASis. These are used to pull additional packages or depend packages
 # into the build chroots, or the final system images.
 ############################################################################
 apt-repos:
@@ -40,7 +40,7 @@ apt-repos:
     key: keys/docker.gpg
 
 #
-# Packages which are installed into the base TrueNAS SCALE System by default
+# Packages which are installed into the base geNASis system by default
 # NOTE: Installed in the order listed
 ############################################################################
 base-packages:
@@ -208,7 +208,7 @@ base-packages:
   install_recommends: false
 
 #
-# Packages which are removed from the base TrueNAS SCALE System by default
+# Packages which are removed from the base geNASis system by default
 # since sometimes optional packages are added as depends, which cause bloat
 # NOTE: Removed in the order listed
 ############################################################################
@@ -276,7 +276,7 @@ apt_preferences:
   Pin: "release n=trixie-security"
   Pin-Priority: 1000
 #
-# List of additional packages installed into TrueNAS SCALE, along with link
+# List of additional packages installed into geNASis, along with link
 # to the ticket specifying the reason for requesting
 # NOTE: Installed in the order listed
 ############################################################################
@@ -349,7 +349,7 @@ additional-packages:
   install_recommends: false
 
 #
-# List of additional packages installed into TrueNAS SCALE ISO file
+# List of additional packages installed into geNASis ISO file
 # NOTE: Installed in the order listed
 ############################################################################
 iso-packages:
@@ -634,7 +634,7 @@ sources:
   buildcmd:
     - "make 2perf"
     - "make scst-dist-gzip"
-    - "make dpkg DEBEMAIL=no-reply@ixsystems.com DEBFULLNAME=TrueNAS"
+    - "make dpkg DEBEMAIL=no-reply@transcendspectrum.com DEBFULLNAME='Transcend Spectrum Inc.'"
   explicit_deps:
     - kernel
     - kernel-dbg
@@ -655,7 +655,7 @@ sources:
       buildcmd:
         - "make 2debug"
         - "make scst-dist-gzip"
-        - "make dpkg DEBEMAIL=no-reply@ixsystems.com DEBFULLNAME=TrueNAS"
+        - "make dpkg DEBEMAIL=no-reply@transcendspectrum.com DEBFULLNAME='Transcend Spectrum Inc.'"
       explicit_deps:
         - kernel
         - kernel-dbg

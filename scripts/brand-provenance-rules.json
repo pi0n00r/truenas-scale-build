@@ -6236,6 +6236,12 @@
       "path": "^zettarepl/zettarepl/transport/encryption_context\\.py$",
       "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.replication_process\\.encryption\\.key_location\\ ==\\ \"\\$TrueNAS\"\\ and$",
       "sha256": "^57bf9a499067a9e60bb1c057e3f89cb809315103e07d72ae12b45ab7f6c3907f$"
+    },
+    {
+      "id": "recipe-audit-policy-literals",
+      "path": "^recipe/scripts/brand-provenance-rules\\.json$",
+      "classification": "upstream_dependency",
+      "rationale": "Release audit policy records inherited names and exact reviewed contexts; this policy is build tooling, not appliance branding. Its own contents cannot be self-hash-bound."
     }
   ]
 }

@@ -14,17 +14,30 @@ P.add_argument("--out", required=True)
 P.add_argument("--exclude-git", action="store_true")
 a=P.parse_args()
 root=Path(a.root)
-counts={"files":0,"hit_files":0,"content_hits":0,"name_hits":0,"unreadable":0}
+counts={"files":0,"hit_files":0,"content_hits":0,"name_hits":0,"unreadable":0,"symlinks":0}
 with open(a.out,"w") as out:
  for base, dirs, files in os.walk(root,followlinks=False):
   if a.exclude_git: dirs[:]=[d for d in dirs if d!=".git"]
-  for name in files:
+  links=[d for d in dirs if (Path(base)/d).is_symlink()]
+  for name in files+links:
    path=Path(base)/name
-   if path.is_symlink() or not path.is_file(): continue
+   is_link=path.is_symlink()
+   if not is_link and not path.is_file(): continue
    rel=str(path.relative_to(root)); counts["files"]+=1; found=False
    for nm in NAME.finditer(rel):
     out.write(json.dumps({"path":rel,"kind":"path","match":nm.group(),"offset":nm.start(),"segment":rel[nm.start():].split("/",1)[0]})+"\n")
     counts["name_hits"]+=1;found=True
+   if is_link:
+    counts["symlinks"]+=1
+    try: target=os.readlink(path)
+    except OSError as e:
+     out.write(json.dumps({"path":rel,"kind":"error","error":str(e)})+"\n")
+     counts["unreadable"]+=1;continue
+    for m in NAME.finditer(target):
+     out.write(json.dumps({"path":rel,"kind":"symlink_target","match":m.group(),"context":target,"sha256":hashlib.sha256(os.fsencode(target)).hexdigest()})+"\n")
+     counts["content_hits"]+=1;found=True
+    if found: counts["hit_files"]+=1
+    continue
    try:
     with path.open("rb") as f:
      data=f.read()
