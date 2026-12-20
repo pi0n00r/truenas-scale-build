@@ -381,8 +381,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "3e969b4d2c7439c8d29536c0155bcf6b90cb9311"
-commit = "3e969b4d2c7439c8d29536c0155bcf6b90cb9311"
+branch = "e08e35dcd75c29bb48263ef8bf7434c52e00ed84"
+commit = "e08e35dcd75c29bb48263ef8bf7434c52e00ed84"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
@@ -429,6 +429,7 @@ modified_paths = [
   "src/app/helptext/storage/disks/disks.ts",
   "src/app/helptext/storage/volumes/datasets/dataset-acl.ts",
   "src/app/helptext/storage/volumes/datasets/dataset-form.ts",
+  "src/app/helptext/storage/volumes/download-key.ts",
   "src/app/helptext/storage/volumes/manager/manager.ts",
   "src/app/helptext/storage/volumes/volume-list.ts",
   "src/app/helptext/system/failover.ts",

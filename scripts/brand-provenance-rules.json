@@ -3320,6 +3320,1653 @@
       "path": "^truenas/src/middlewared/middlewared/etc_files/pam\\.d/middleware\\-api\\-key\\.mako$",
       "line_text": "^auth\\\t\\\t\\[success=1\\ default=die\\]\\\t\\\tpam_tdb\\.so\\ \\$\\{truenas_admin_string\\}$",
       "sha256": "^5ed4a94c5f565c0873ceac6885352659d8e421b82eba703420220a6fe30f2009$"
+    },
+    {
+      "id": "reviewed-ui-interface-7941e66f8433402b",
+      "classification": "upstream_dependency",
+      "rationale": "Angular project/build target and TypeScript source filename preserve internal build wiring.",
+      "kind": "^content$",
+      "path": "^truenas_webui/angular\\.json$",
+      "line_text": "^\\ \\ \\ \\ \"truenas\\-scale\\-ui\":\\ \\{$",
+      "sha256": "^8cc4321f14b1d3004e8d626a5ff7c6c5911c6d59b503f97ecce0eaaeec4943f5$"
+    },
+    {
+      "id": "reviewed-ui-interface-40196bd308211275",
+      "classification": "upstream_dependency",
+      "rationale": "Angular project/build target and TypeScript source filename preserve internal build wiring.",
+      "kind": "^content$",
+      "path": "^truenas_webui/angular\\.json$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"buildTarget\":\\ \"truenas\\-scale\\-ui:build\"$",
+      "sha256": "^8cc4321f14b1d3004e8d626a5ff7c6c5911c6d59b503f97ecce0eaaeec4943f5$"
+    },
+    {
+      "id": "reviewed-ui-interface-2085be9e34e0c74e",
+      "classification": "upstream_dependency",
+      "rationale": "Angular project/build target and TypeScript source filename preserve internal build wiring.",
+      "kind": "^content$",
+      "path": "^truenas_webui/angular\\.json$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"buildTarget\":\\ \"truenas\\-scale\\-ui:build:production\"$",
+      "sha256": "^8cc4321f14b1d3004e8d626a5ff7c6c5911c6d59b503f97ecce0eaaeec4943f5$"
+    },
+    {
+      "id": "reviewed-ui-interface-6532395a4303fd99",
+      "classification": "upstream_dependency",
+      "rationale": "Angular project/build target and TypeScript source filename preserve internal build wiring.",
+      "kind": "^content$",
+      "path": "^truenas_webui/tsconfig\\.strictNullChecks\\.json$",
+      "line_text": "^\\ \\ \\ \\ \"\\./src/app/constants/truenas\\-db\\-key\\-location\\.constant\\.ts\",$",
+      "sha256": "^0e2210a3bca65d8f3352775a33cc51baca7bd35d0f8134cdc90eb39dc689dee0$"
+    },
+    {
+      "id": "reviewed-ui-interface-d1744937cde399eb",
+      "classification": "upstream_dependency",
+      "rationale": "Actual fork repository URL retains its existing GitHub name.",
+      "kind": "^content$",
+      "path": "^truenas_webui/package\\.json$",
+      "line_text": "^\\ \\ \\ \\ \"url\":\\ \"https://github\\.com/pi0n00r/truenas\\-webui\\.git\"$",
+      "sha256": "^047ce7b22032f25546a9b562962aa42d792761781519eb08c5a7f07a86db4c13$"
+    },
+    {
+      "id": "reviewed-ui-interface-a420fb24be32eef2",
+      "classification": "mandatory_attribution",
+      "rationale": "Retained upstream package authorship and historical Debian version record.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/control$",
+      "line_text": "^Maintainer:\\ Kris\\ Moore\\ <kris@ixsystems\\.com>$",
+      "sha256": "^ca4759e005662013ca68815634bd33dd814e20d52c50352c4d3e068eac96d59a$"
+    },
+    {
+      "id": "reviewed-ui-interface-1ebc3637fb64d9f5",
+      "classification": "upstream_dependency",
+      "rationale": "Retained upstream package authorship and historical Debian version record.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/changelog$",
+      "line_text": "^truenas\\-webui\\ \\(1\\.0\\.0\\~truenas\\+1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^b9a1685cec4ac625653c93caa03c6d8ceaf95adf8757d798b2a89bf735ed6762$"
+    },
+    {
+      "id": "reviewed-ui-interface-61ac2b4851e76e3d",
+      "classification": "mandatory_attribution",
+      "rationale": "Retained upstream package authorship and historical Debian version record.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/changelog$",
+      "line_text": "^\\ \\-\\-\\ Kris\\ Moore\\ <kris@ixsystems\\.com>\\ \\ Fri,\\ 26\\ Jul\\ 2019\\ 18:31:15\\ \\-0400$",
+      "sha256": "^b9a1685cec4ac625653c93caa03c6d8ceaf95adf8757d798b2a89bf735ed6762$"
+    },
+    {
+      "id": "reviewed-ui-interface-f3bcf05e80a7bd06",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package and installed UI paths retain the existing package layout.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/truenas\\-webui\\.lintian\\-overrides$",
+      "line_text": "^truenas\\-webui:\\ duplicate\\-font\\-file\\ usr/share/truenas/webui/assets/fonts/Roboto/\\*$",
+      "sha256": "^86594437f89dcb387836aa67383f5caca571ce6b4f3c91f76d1b233c9d6f13ed$"
+    },
+    {
+      "id": "reviewed-ui-interface-297bb50855744a68",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package and installed UI paths retain the existing package layout.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/truenas\\-webui\\.lintian\\-overrides$",
+      "line_text": "^truenas\\-webui:\\ duplicate\\-font\\-file\\ usr/share/truenas/webui/assets/iconfont/mdi/fonts/\\*$",
+      "sha256": "^86594437f89dcb387836aa67383f5caca571ce6b4f3c91f76d1b233c9d6f13ed$"
+    },
+    {
+      "id": "reviewed-ui-interface-14dce94f3c087f58",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package and installed UI paths retain the existing package layout.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/rules$",
+      "line_text": "^\\\tmkdir\\ \\-p\\ debian/truenas\\-webui/usr/share/truenas/webui$",
+      "sha256": "^da4c4a50381fa2a4529273525d005f468cd386e86c6f227609b460c08670c56e$"
+    },
+    {
+      "id": "reviewed-ui-interface-83d5004d8ff23afe",
+      "classification": "upstream_dependency",
+      "rationale": "Debian package and installed UI paths retain the existing package layout.",
+      "kind": "^content$",
+      "path": "^truenas_webui/debian/rules$",
+      "line_text": "^\\\tcp\\ \\-r\\ dist/\\*\\ debian/truenas\\-webui/usr/share/truenas/webui$",
+      "sha256": "^da4c4a50381fa2a4529273525d005f468cd386e86c6f227609b460c08670c56e$"
+    },
+    {
+      "id": "reviewed-ui-interface-37ab2e7b12f29a1b",
+      "classification": "upstream_dependency",
+      "rationale": "Names the retained optional external TrueCommand service rather than claiming appliance branding.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/assets/ui\\-searchable\\-elements\\.json$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \"Status\\ of\\ TrueCommand\"$",
+      "sha256": "^e08d51e38f4ca8de4981c3d1513a0e89b43de36b41791c76a6ff1a447ad455c6$"
+    },
+    {
+      "id": "reviewed-ui-interface-3aec9e54b19005fd",
+      "classification": "upstream_dependency",
+      "rationale": "Names the retained optional external TrueCommand service rather than claiming appliance branding.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/assets/ui\\-searchable\\-elements\\.json$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \"TrueCommand\"$",
+      "sha256": "^e08d51e38f4ca8de4981c3d1513a0e89b43de36b41791c76a6ff1a447ad455c6$"
+    },
+    {
+      "id": "reviewed-ui-interface-dd25ff8be46d5f1f",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy component/icon/CSS identifier resolves to independently branded geNASis planet artwork; source assets are verified separately.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/assets/styles/other/_fn\\-styles\\.scss$",
+      "line_text": "^\\ \\ \\ \\ ix\\-truenas\\-logo\\ \\{$",
+      "sha256": "^7fc399be541859e5bd9b3b32f8916badd2c573d67e8102924aabbf20a6d4742a$"
+    },
+    {
+      "id": "reviewed-ui-interface-f9a6c592879be177",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/utils/mock\\-window\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ href:\\ 'http://truenas\\.com',$",
+      "sha256": "^0c2eab7c1bec29ad0b8e28b515d39b8a87bb95da76378c8098ec6fe037300bd5$"
+    },
+    {
+      "id": "reviewed-ui-interface-045e47f43b02c1e7",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/mock\\-enclosure\\-generator\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ platform:\\ `TRUENAS\\-\\$\\{this\\.config\\.controllerModel\\}`,$",
+      "sha256": "^9f4c3127a81b40a7adfa4ce148f9544a7a52684e6950333dc8f5318e5d0ff4c4$"
+    },
+    {
+      "id": "reviewed-ui-interface-cb886ec38836efc5",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/mock\\-enclosure\\-generator\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ system_product:\\ `TRUENAS\\-\\$\\{this\\.config\\.controllerModel\\}`,$",
+      "sha256": "^9f4c3127a81b40a7adfa4ce148f9544a7a52684e6950333dc8f5318e5d0ff4c4$"
+    },
+    {
+      "id": "reviewed-ui-interface-ef0d8fa5b56dd477",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/mock\\-enclosure\\-generator\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ system_manufacturer:\\ 'iXsystems',$",
+      "sha256": "^9f4c3127a81b40a7adfa4ce148f9544a7a52684e6950333dc8f5318e5d0ff4c4$"
+    },
+    {
+      "id": "reviewed-ui-interface-b17733c1963a165d",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/mock\\-enclosure\\-generator\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ platform:\\ `TRUENAS\\-\\$\\{this\\.config\\.controllerModel\\}`,$",
+      "sha256": "^9f4c3127a81b40a7adfa4ce148f9544a7a52684e6950333dc8f5318e5d0ff4c4$"
+    },
+    {
+      "id": "reviewed-ui-interface-b7a7d637e394be06",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/mock\\-enclosure\\-generator\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ system_product:\\ `TRUENAS\\-\\$\\{this\\.config\\.controllerModel\\}`,$",
+      "sha256": "^9f4c3127a81b40a7adfa4ce148f9544a7a52684e6950333dc8f5318e5d0ff4c4$"
+    },
+    {
+      "id": "reviewed-ui-interface-ce4d1ef88ea15d95",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/mock\\-enclosure\\-api\\.service\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ case\\ 'truenas\\.is_ix_hardware':$",
+      "sha256": "^877e68a755e55c292164e1d31abd9f626846531fac49cf06513916e0b28aa4e3$"
+    },
+    {
+      "id": "reviewed-ui-interface-1309ddbec21c2b8f",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/core/testing/mock\\-enclosure/enclosure\\-templates/utils/make\\-enclosure\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ dmi:\\ `TRUENAS\\-\\$\\{settings\\.model\\}`,$",
+      "sha256": "^be5e4b328715ef00ac3991bee60b55bd82e7cd0cf2c36eb25996dd1040734214$"
+    },
+    {
+      "id": "reviewed-ui-interface-32c1653daa52d59f",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/apps/components/docker\\-images/test/fake\\-docker\\-images\\.ts$",
+      "line_text": "^\\ \\ \\ \\ 'truenas/webui:3\\.1',$",
+      "sha256": "^be912e8634ed12baa4e9f3d1cfbc29a4f19b73d561c6ad95b06d9a5efebf03b6$"
+    },
+    {
+      "id": "reviewed-ui-interface-a56ff01712f2d726",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/apps/components/docker\\-images/test/fake\\-docker\\-images\\.ts$",
+      "line_text": "^\\ \\ \\ \\ 'truenas/middleware:0\\.1\\.2',$",
+      "sha256": "^be912e8634ed12baa4e9f3d1cfbc29a4f19b73d561c6ad95b06d9a5efebf03b6$"
+    },
+    {
+      "id": "reviewed-ui-interface-34e6a98fc5fa0f51",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy-version parsing replaces an upstream version prefix when displaying migrated configuration.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/dashboard/widgets/system/common/widget\\-sys\\-info\\.utils\\.ts$",
+      "line_text": "^\\ \\ \\ \\ return\\ version\\.replace\\('TrueNAS\\-COMMUNITY_EDITION',\\ codename\\);$",
+      "sha256": "^79dab8f642e42f733e8e964d8a214b1e273d593bd28cf5ae35c32657bedf9434$"
+    },
+    {
+      "id": "reviewed-ui-interface-664fa23b106ecac2",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy component/icon/CSS identifier resolves to independently branded geNASis planet artwork; source assets are verified separately.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/dashboard/widgets/system/common/product\\-image/product\\-image\\.component\\.ts$",
+      "line_text": "^\\ \\ @HostBinding\\('class\\.truenas'\\)$",
+      "sha256": "^595fba4f47472e1feebcdc0f74d7c7cd8648be7fce64482ddbb135323d0b154b$"
+    },
+    {
+      "id": "reviewed-ui-interface-294cd4fd69fdb60a",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/system/general\\-settings/support/eula/eula\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ this\\.api\\.call\\('truenas\\.get_eula'\\)$",
+      "sha256": "^b4ba7d8e070c6471142c65e2b82149a8099d5ce264442fa7c322d33bf457fd9d$"
+    },
+    {
+      "id": "reviewed-ui-interface-4c9e12f9d1f9e9ba",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/system/general\\-settings/support/support\\-card/support\\-card\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ this\\.api\\.call\\('truenas\\.is_production'\\)$",
+      "sha256": "^7462cbb7f7e4ad046eda685594dbfb7033db9cc4fba7bc4274c476c24e252679$"
+    },
+    {
+      "id": "reviewed-ui-interface-ca43537b20c47791",
+      "classification": "upstream_dependency",
+      "rationale": "External TrueCommand integration is named accurately; neutral service icon replaces its vendor logo.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/signin\\.component\\.ts$",
+      "line_text": "^import\\ \\{\\ TrueCommandStatusComponent\\ \\}\\ from\\ 'app/pages/signin/true\\-command\\-status/true\\-command\\-status\\.component';$",
+      "sha256": "^c35318e4e3fe5c5e961473a055a03daa2e1eee5ed5978af828ac80cf449d7cb9$"
+    },
+    {
+      "id": "reviewed-ui-interface-ea4ba54d321d26d3",
+      "classification": "upstream_dependency",
+      "rationale": "External TrueCommand integration is named accurately; neutral service icon replaces its vendor logo.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/signin\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ TrueCommandStatusComponent,$",
+      "sha256": "^c35318e4e3fe5c5e961473a055a03daa2e1eee5ed5978af828ac80cf449d7cb9$"
+    },
+    {
+      "id": "reviewed-ui-interface-570aff918768b67f",
+      "classification": "upstream_dependency",
+      "rationale": "External TrueCommand integration is named accurately; neutral service icon replaces its vendor logo.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/true\\-command\\-status/true\\-command\\-status\\.component\\.html$",
+      "line_text": "^@if\\ \\(isManagedByTruecommand\\$\\ \\|\\ async\\)\\ \\{$",
+      "sha256": "^64cdbc13f2e36eaafdccc03daae056be75e8f925dffac72563108c47094e4856$"
+    },
+    {
+      "id": "reviewed-ui-interface-6d8aa1a6fe10e9c5",
+      "classification": "upstream_dependency",
+      "rationale": "External TrueCommand integration is named accurately; neutral service icon replaces its vendor logo.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/true\\-command\\-status/true\\-command\\-status\\.component\\.html$",
+      "line_text": "^\\ \\ <span\\ class=\"truecommand\\-text\">\\{\\{\\ 'Managed\\ by\\ TrueCommand'\\ \\|\\ translate\\ \\}\\}</span>$",
+      "sha256": "^64cdbc13f2e36eaafdccc03daae056be75e8f925dffac72563108c47094e4856$"
+    },
+    {
+      "id": "reviewed-ui-interface-fd653102cd0ea486",
+      "classification": "upstream_dependency",
+      "rationale": "External TrueCommand integration is named accurately; neutral service icon replaces its vendor logo.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/true\\-command\\-status/true\\-command\\-status\\.component\\.scss$",
+      "line_text": "^\\ \\ \\.truecommand\\-text\\ \\{$",
+      "sha256": "^7d46e04fb6422f485a92dd08c0f6c9d6efb555966338710a08032725aaf003e5$"
+    },
+    {
+      "id": "reviewed-ui-interface-faf0b5a84b8d9c55",
+      "classification": "upstream_dependency",
+      "rationale": "External TrueCommand integration is named accurately; neutral service icon replaces its vendor logo.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/true\\-command\\-status/true\\-command\\-status\\.component\\.ts$",
+      "line_text": "^export\\ class\\ TrueCommandStatusComponent\\ \\{$",
+      "sha256": "^e3f6daf49579ba59f88694352dc353d479107804433f4a16741d9be9e4d19345$"
+    },
+    {
+      "id": "reviewed-ui-interface-95c64dea9c388ea2",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/signin/true\\-command\\-status/true\\-command\\-status\\.component\\.ts$",
+      "line_text": "^\\ \\ protected\\ isManagedByTruecommand\\$\\ =\\ this\\.api\\.call\\('truenas\\.managed_by_truecommand'\\);$",
+      "sha256": "^e3f6daf49579ba59f88694352dc353d479107804433f4a16741d9be9e4d19345$"
+    },
+    {
+      "id": "reviewed-ui-interface-eeac0ce572a5c616",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/replication\\-wizard\\.component\\.ts$",
+      "line_text": "^import\\ \\{\\ truenasDbKeyLocation\\ \\}\\ from\\ 'app/constants/truenas\\-db\\-key\\-location\\.constant';$",
+      "sha256": "^8b3b7135d4758951bd0c43a444bae9bdb0692fdf641a5391c4e72471ece5c5a1$"
+    },
+    {
+      "id": "reviewed-ui-interface-784dccbd5da437a3",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/replication\\-wizard\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ payload\\.encryption_key_location\\ =\\ data\\.encryption_key_location_truenasdb$",
+      "sha256": "^8b3b7135d4758951bd0c43a444bae9bdb0692fdf641a5391c4e72471ece5c5a1$"
+    },
+    {
+      "id": "reviewed-ui-interface-7a313b0b87149cba",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/replication\\-wizard\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\?\\ truenasDbKeyLocation$",
+      "sha256": "^8b3b7135d4758951bd0c43a444bae9bdb0692fdf641a5391c4e72471ece5c5a1$"
+    },
+    {
+      "id": "reviewed-ui-interface-dafcf6da8adf32f2",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/replication\\-wizard\\-data\\.interface\\.ts$",
+      "line_text": "^\\ \\ encryption_key_location_truenasdb:\\ string;$",
+      "sha256": "^958349af0ac068311a01871531b51698bc654179adb258735ac6fd0a727fa60d$"
+    },
+    {
+      "id": "reviewed-ui-interface-a940a1db0d926dfc",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ @if\\ \\(form\\.controls\\.encryption_key_location_truenasdb\\.enabled\\)\\ \\{$",
+      "sha256": "^e37adfd7fbc920f0330382baee7925e5711adff34aa9e45c58ad0ae2f4d157c3$"
+    },
+    {
+      "id": "reviewed-ui-interface-551ea2c2dd8006e9",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ formControlName=\"encryption_key_location_truenasdb\"$",
+      "sha256": "^e37adfd7fbc920f0330382baee7925e5711adff34aa9e45c58ad0ae2f4d157c3$"
+    },
+    {
+      "id": "reviewed-ui-interface-e2e130c371de2430",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\[label\\]=\"helptext\\.encryption_key_location_truenasdb_placeholder\\ \\|\\ translate\"$",
+      "sha256": "^e37adfd7fbc920f0330382baee7925e5711adff34aa9e45c58ad0ae2f4d157c3$"
+    },
+    {
+      "id": "reviewed-ui-interface-6dbe402b07b39a85",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\[tooltip\\]=\"helptext\\.encryption_key_location_truenasdb_tooltip\\ \\|\\ translate\"$",
+      "sha256": "^e37adfd7fbc920f0330382baee7925e5711adff34aa9e45c58ad0ae2f4d157c3$"
+    },
+    {
+      "id": "reviewed-ui-interface-6e15f4a3a4902d77",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ encryption_key_location_truenasdb:\\ \\[true\\],$",
+      "sha256": "^fcc6a99547086a4aa1fb7b1ebc0be63832f168550b7bd00c02f4fb0f06038b9c$"
+    },
+    {
+      "id": "reviewed-ui-interface-a571ac238500f6ed",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ this\\.form\\.controls\\.encryption_key_location_truenasdb\\.valueChanges\\.pipe\\(untilDestroyed\\(this\\)\\)\\.subscribe\\(\\(value\\)\\ =>\\ \\{$",
+      "sha256": "^fcc6a99547086a4aa1fb7b1ebc0be63832f168550b7bd00c02f4fb0f06038b9c$"
+    },
+    {
+      "id": "reviewed-ui-interface-86c80554d3582219",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ if\\ \\(this\\.form\\.controls\\.encryption_key_location_truenasdb\\.enabled\\)\\ \\{$",
+      "sha256": "^fcc6a99547086a4aa1fb7b1ebc0be63832f168550b7bd00c02f4fb0f06038b9c$"
+    },
+    {
+      "id": "reviewed-ui-interface-325abd735a6bc6af",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ encryption_key_location_truenasdb:\\ true,$",
+      "sha256": "^fcc6a99547086a4aa1fb7b1ebc0be63832f168550b7bd00c02f4fb0f06038b9c$"
+    },
+    {
+      "id": "reviewed-ui-interface-56e1ca33897cb560",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ this\\.form\\.controls\\.encryption_key_location_truenasdb\\.disable\\(\\);$",
+      "sha256": "^fcc6a99547086a4aa1fb7b1ebc0be63832f168550b7bd00c02f4fb0f06038b9c$"
+    },
+    {
+      "id": "reviewed-ui-interface-21626b173bd46f10",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-wizard/steps/replication\\-what\\-and\\-where/replication\\-what\\-and\\-where\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ this\\.form\\.controls\\.encryption_key_location_truenasdb\\.enable\\(\\);$",
+      "sha256": "^fcc6a99547086a4aa1fb7b1ebc0be63832f168550b7bd00c02f4fb0f06038b9c$"
+    },
+    {
+      "id": "reviewed-ui-interface-a01e92b218e5ca71",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-form/sections/target\\-section/target\\-section\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ formControlName=\"encryption_key_location_truenasdb\"$",
+      "sha256": "^22d1513294703f9302b629c819313c0fb7ce0b250f74ccf25076344144caaf4a$"
+    },
+    {
+      "id": "reviewed-ui-interface-7a936c42ce146b54",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-form/sections/target\\-section/target\\-section\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\[tooltip\\]=\"helptext\\.encryption_key_location_truenasdb_tooltip\\ \\|\\ translate\"$",
+      "sha256": "^22d1513294703f9302b629c819313c0fb7ce0b250f74ccf25076344144caaf4a$"
+    },
+    {
+      "id": "reviewed-ui-interface-abb4a4263b92d070",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-form/sections/target\\-section/target\\-section\\.component\\.html$",
+      "line_text": "^\\ \\ \\ \\ @if\\ \\(!form\\.value\\.encryption_key_location_truenasdb\\)\\ \\{$",
+      "sha256": "^22d1513294703f9302b629c819313c0fb7ce0b250f74ccf25076344144caaf4a$"
+    },
+    {
+      "id": "reviewed-ui-interface-2d51d63bcec58a21",
+      "classification": "upstream_dependency",
+      "rationale": "Test-only fixture retains API, hardware or upstream container identifiers; not production UI copy.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/pages/datasets/modules/snapshots/testing/snapshot\\-fake\\-datasource\\.ts$",
+      "line_text": "^\\ \\ \\ \\ truenas:\\ 1,$",
+      "sha256": "^381289d4398339c8e23ed50ad51fd3a6a6cb6aa6204defa289be9c19e1a0587c$"
+    },
+    {
+      "id": "reviewed-ui-interface-f675d77a695dd87e",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI identifiers are required for hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/server\\-series\\.constant\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ 'TRUENAS\\-MINI\\-3\\.0\\-E',$",
+      "sha256": "^4edac382ae4886b6044c36f3633ca206d26f4564af3365dd78e94e0d0168bb0b$"
+    },
+    {
+      "id": "reviewed-ui-interface-b31b52ad77885926",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI identifiers are required for hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/server\\-series\\.constant\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ 'TRUENAS\\-MINI\\-3\\.0\\-E\\+',$",
+      "sha256": "^4edac382ae4886b6044c36f3633ca206d26f4564af3365dd78e94e0d0168bb0b$"
+    },
+    {
+      "id": "reviewed-ui-interface-31db548221c46383",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI identifiers are required for hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/server\\-series\\.constant\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ 'TRUENAS\\-MINI\\-3\\.0\\-X',$",
+      "sha256": "^4edac382ae4886b6044c36f3633ca206d26f4564af3365dd78e94e0d0168bb0b$"
+    },
+    {
+      "id": "reviewed-ui-interface-2b3703eb7027d4bc",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI identifiers are required for hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/server\\-series\\.constant\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ 'TRUENAS\\-MINI\\-3\\.0\\-X\\+',$",
+      "sha256": "^4edac382ae4886b6044c36f3633ca206d26f4564af3365dd78e94e0d0168bb0b$"
+    },
+    {
+      "id": "reviewed-ui-interface-863d60ba0cc3cb22",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI identifiers are required for hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/server\\-series\\.constant\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ 'TRUENAS\\-MINI\\-3\\.0\\-XL\\+',$",
+      "sha256": "^4edac382ae4886b6044c36f3633ca206d26f4564af3365dd78e94e0d0168bb0b$"
+    },
+    {
+      "id": "reviewed-ui-interface-1a36ee2f77dab63f",
+      "classification": "upstream_dependency",
+      "rationale": "Real appliance DMI identifiers are required for hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/server\\-series\\.constant\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ 'TRUENAS\\-MINI\\-R',$",
+      "sha256": "^4edac382ae4886b6044c36f3633ca206d26f4564af3365dd78e94e0d0168bb0b$"
+    },
+    {
+      "id": "reviewed-ui-interface-d15eefe25da070ed",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/constants/truenas\\-db\\-key\\-location\\.constant\\.ts$",
+      "line_text": "^export\\ const\\ truenasDbKeyLocation\\ =\\ '\\$TrueNAS';$",
+      "sha256": "^935096b126eb10b92a45836c4d43cc1738f02be674f94ad2bee32791d2235531$"
+    },
+    {
+      "id": "reviewed-ui-interface-4ad4d5c0019586f6",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/true\\-command\\-status\\.enum\\.ts$",
+      "line_text": "^export\\ enum\\ TrueCommandStatus\\ \\{$",
+      "sha256": "^0d9508e0e690eeeefb108518d7a73ffb6d30a6f3b297468d6841a3d9fce5c5e2$"
+    },
+    {
+      "id": "reviewed-ui-interface-cfa436fa02e34b8f",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "line_text": "^\\ \\ TrueNasVersionsMismatch\\ =\\ 'TrueNASVersionsMismatch',$",
+      "sha256": "^ef1affd3f9af7773942c04f3c32bf95079a231c60eca1a40dc0259ffe1e74cf5$"
+    },
+    {
+      "id": "reviewed-ui-interface-62fed3ece50917dd",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "line_text": "^\\ \\ TruecommandConnectionPending\\ =\\ 'TruecommandConnectionPending',$",
+      "sha256": "^ef1affd3f9af7773942c04f3c32bf95079a231c60eca1a40dc0259ffe1e74cf5$"
+    },
+    {
+      "id": "reviewed-ui-interface-1a9065827d27d08d",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "line_text": "^\\ \\ TruecommandConnectionDisabled\\ =\\ 'TruecommandConnectionDisabled',$",
+      "sha256": "^ef1affd3f9af7773942c04f3c32bf95079a231c60eca1a40dc0259ffe1e74cf5$"
+    },
+    {
+      "id": "reviewed-ui-interface-9ad139303c7fa731",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "line_text": "^\\ \\ TruecommandContainerHealth\\ =\\ 'TruecommandContainerHealth',$",
+      "sha256": "^ef1affd3f9af7773942c04f3c32bf95079a231c60eca1a40dc0259ffe1e74cf5$"
+    },
+    {
+      "id": "reviewed-ui-interface-0d90ac577cde4168",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "line_text": "^\\ \\ TruecommandConnectionHealth\\ =\\ 'TruecommandConnectionHealth',$",
+      "sha256": "^ef1affd3f9af7773942c04f3c32bf95079a231c60eca1a40dc0259ffe1e74cf5$"
+    },
+    {
+      "id": "reviewed-ui-interface-2cf1090414e5587e",
+      "classification": "upstream_dependency",
+      "rationale": "Names the retained optional external TrueCommand service rather than claiming appliance branding.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/global\\-helptext\\.ts$",
+      "line_text": "^\\ \\ sysUpdateMessage:\\ T\\('A\\ system\\ update\\ is\\ in\\ progress\\.\\ It\\ might\\ have\\ been\\ launched\\ in\\ another\\ window\\ or\\ by\\ an\\ external\\ source\\ like\\ TrueCommand\\.'\\),$",
+      "sha256": "^4b3af952e3073bd3f279b9970a87c54947708efa166c2e516304255dea510a40$"
+    },
+    {
+      "id": "reviewed-ui-interface-a1de93c0af062d9f",
+      "classification": "mandatory_attribution",
+      "rationale": "Explicit non-affiliation statement identifies the upstream vendor without asserting endorsement.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/about\\.ts$",
+      "line_text": "^\\ \\ opensource:\\ T\\('geNASis\\ is\\ an\\ independent\\ open\\-source\\ project\\.\\ It\\ is\\ not\\ affiliated\\ with\\ or\\ endorsed\\ by\\ iXsystems\\.'\\),$",
+      "sha256": "^e4f10e506a0ea182724b08378ccc5254c9e425d70a9034f13f1fb839f224d1f3$"
+    },
+    {
+      "id": "reviewed-ui-interface-25efd3bb584646a5",
+      "classification": "upstream_dependency",
+      "rationale": "Explicit compatibility reference to remote or older TrueNAS systems.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/system/ssh\\-connections\\.ts$",
+      "line_text": "^\\ with\\ a\\ remote\\ geNASis\\ or\\ TrueNAS\\ system\\.\\ This\\ method\\ uses\\ the\\ URL\\ and\\ login\\ \\\\$",
+      "sha256": "^d1e4395dd0f4488710b377a8aac04850e07d74a6ec062305138032ba32cc03dd$"
+    },
+    {
+      "id": "reviewed-ui-interface-41a8473f42eef647",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/data\\-protection/replication/replication\\.ts$",
+      "line_text": "^\\ \\ encryption_key_location_truenasdb_tooltip:\\ helptextReplicationWizard\\.encryption_key_location_truenasdb_tooltip,$",
+      "sha256": "^c1186bfecd6774c63eab3263f1e06e8a3c59d926bbc98147e3d5ba3edcfe2eea$"
+    },
+    {
+      "id": "reviewed-ui-interface-2cfbd5c01a416c1f",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/data\\-protection/replication/replication\\-wizard\\.ts$",
+      "line_text": "^\\ \\ encryption_key_location_truenasdb_placeholder:\\ T\\('Store\\ Encryption\\ key\\ in\\ Sending\\ geNASis\\ database'\\),$",
+      "sha256": "^a53c6070f9c4d4149b2a757891711ba3048cc178fc6377fa1d585f9b3bbd244e$"
+    },
+    {
+      "id": "reviewed-ui-interface-0fc2c1b56a4ff7f5",
+      "classification": "upstream_dependency",
+      "rationale": "Replication form field and database key-location protocol identifier; rendered labels use geNASis.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/data\\-protection/replication/replication\\-wizard\\.ts$",
+      "line_text": "^\\ \\ encryption_key_location_truenasdb_tooltip:\\ T\\('Set\\ to\\ store\\ the\\ encryption\\ key\\ in\\ the\\ geNASis\\ database\\.'\\),$",
+      "sha256": "^a53c6070f9c4d4149b2a757891711ba3048cc178fc6377fa1d585f9b3bbd244e$"
+    },
+    {
+      "id": "reviewed-ui-interface-4389100ea8ccda91",
+      "classification": "upstream_dependency",
+      "rationale": "Historical release reference describes existing snapshot compatibility.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/data\\-protection/snapshot/snapshot\\-form\\.ts$",
+      "line_text": "^\\ replications\\ created\\ in\\ TrueNAS\\ 11\\.2\\ and\\ earlier\\.<br><br>\\ For\\ example,\\ \\\\$",
+      "sha256": "^f6de6fa02a14270b7701177fa983ebb3d911fbb343f5eb9faf840d563899ae8b$"
+    },
+    {
+      "id": "reviewed-ui-interface-778d2f604a0b94bf",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/store/eula/eula\\.effects\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ return\\ this\\.api\\.call\\('truenas\\.is_eula_accepted'\\)\\.pipe\\($",
+      "sha256": "^f509e881bf8e9a1866e71e6c68593e6a9c2feae8ee7e7316a440b3561d0e9224$"
+    },
+    {
+      "id": "reviewed-ui-interface-2f6a691e9043c560",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/store/eula/eula\\.effects\\.ts$",
+      "line_text": "^\\ \\ \\ \\ return\\ this\\.api\\.call\\('truenas\\.get_eula'\\)\\.pipe\\($",
+      "sha256": "^f509e881bf8e9a1866e71e6c68593e6a9c2feae8ee7e7316a440b3561d0e9224$"
+    },
+    {
+      "id": "reviewed-ui-interface-89ccac93ff04816b",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/store/eula/eula\\.effects\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ switchMap\\(\\(\\)\\ =>\\ this\\.api\\.call\\('truenas\\.accept_eula'\\)\\),$",
+      "sha256": "^f509e881bf8e9a1866e71e6c68593e6a9c2feae8ee7e7316a440b3561d0e9224$"
+    },
+    {
+      "id": "reviewed-ui-interface-27c1a62a2f7e7fe3",
+      "classification": "upstream_dependency",
+      "rationale": "Existing middleware method name retained as a wire API contract.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/store/system\\-info/system\\-info\\.effects\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ return\\ this\\.api\\.call\\('truenas\\.is_ix_hardware'\\)\\.pipe\\($",
+      "sha256": "^2e9eee1dfdeffd84e18a5a4a4a2fd4bbc1c85bd3fc7d5f3156de856a040e241c$"
+    },
+    {
+      "id": "reviewed-ui-interface-bf015f50cd94f745",
+      "classification": "upstream_dependency",
+      "rationale": "Existing snapshot hold-tag field matches persisted ZFS metadata.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/zfs\\-snapshot\\.interface\\.ts$",
+      "line_text": "^\\ \\ \\ \\ truenas\\?:\\ number;$",
+      "sha256": "^9feb315284ff51a09d425da884d001cf0495c2c21222575a90c93225f0c4b12a$"
+    },
+    {
+      "id": "reviewed-ui-interface-e3e4328ba73fc791",
+      "classification": "upstream_dependency",
+      "rationale": "Source documentation links the upstream query protocol specification.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/query\\-api\\.interface\\.ts$",
+      "line_text": "^\\ \\*\\ https://github\\.com/truenas/middleware/blob/master/src/middlewared/middlewared/apidocs/templates/websocket/query\\.md$",
+      "sha256": "^074807438622bac349822c8bfda47eb7f7d227f8a6c8ee0737591fb14e47efc7$"
+    },
+    {
+      "id": "reviewed-ui-interface-c64249822afff1a2",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-event\\-directory\\.interface\\.ts$",
+      "line_text": "^import\\ \\{\\ TrueCommandConfig\\ \\}\\ from\\ 'app/interfaces/true\\-command\\-config\\.interface';$",
+      "sha256": "^19733307a09b7d2bb354fb2b7a999d84b24c01778379c843b96dce33085640c7$"
+    },
+    {
+      "id": "reviewed-ui-interface-ee9c9fde4066cf0d",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-event\\-directory\\.interface\\.ts$",
+      "line_text": "^import\\ \\{\\ TruenasConnectConfig\\ \\}\\ from\\ 'app/interfaces/truenas\\-connect\\-config\\.interface';$",
+      "sha256": "^19733307a09b7d2bb354fb2b7a999d84b24c01778379c843b96dce33085640c7$"
+    },
+    {
+      "id": "reviewed-ui-interface-cde4df9d6612cc96",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-event\\-directory\\.interface\\.ts$",
+      "line_text": "^\\ \\ 'tn_connect\\.config':\\ \\{\\ response:\\ TruenasConnectConfig\\ \\};$",
+      "sha256": "^19733307a09b7d2bb354fb2b7a999d84b24c01778379c843b96dce33085640c7$"
+    },
+    {
+      "id": "reviewed-ui-interface-c9420cf7c354ea4f",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-event\\-directory\\.interface\\.ts$",
+      "line_text": "^\\ \\ 'truecommand\\.config':\\ \\{\\ response:\\ TrueCommandConfig\\ \\};$",
+      "sha256": "^19733307a09b7d2bb354fb2b7a999d84b24c01778379c843b96dce33085640c7$"
+    },
+    {
+      "id": "reviewed-ui-interface-f0964ad0d639b905",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-job\\-directory\\.interface\\.ts$",
+      "line_text": "^\\ \\ //\\ TrueNAS$",
+      "sha256": "^29ad6d668dd2e2cc93b37d8040ec53f23172fa44a2f9e421dcad06f20e2f5049$"
+    },
+    {
+      "id": "reviewed-ui-interface-d1b87eddad82b442",
+      "classification": "upstream_dependency",
+      "rationale": "Typed API method, event, class and alert identifiers preserve middleware interoperability.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-job\\-directory\\.interface\\.ts$",
+      "line_text": "^\\ \\ 'truenas\\.set_production':\\ \\{$",
+      "sha256": "^29ad6d668dd2e2cc93b37d8040ec53f23172fa44a2f9e421dcad06f20e2f5049$"
+    },
+    {
+      "id": "reviewed-ui-interface-dd64689437903415",
+      "classification": "upstream_dependency",
+      "rationale": "Source comment references original upstream bug provenance.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/sidenav\\.service\\.ts$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ //\\ TODO:\\ This\\ is\\ hack\\ to\\ resolve\\ issue\\ described\\ here:\\ https://ixsystems\\.atlassian\\.net/browse/NAS\\-110404$",
+      "sha256": "^8e323668fc77dd284ce9876d86df6cef9ec81ab7c5ce4d5d0f87d9b3be99f87a$"
+    },
+    {
+      "id": "reviewed-ui-interface-e94acc016d49a42f",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy component/icon/CSS identifier resolves to independently branded geNASis planet artwork; source assets are verified separately.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/about\\-dialog/about\\-dialog\\.component\\.ts$",
+      "line_text": "^import\\ \\{\\ TruenasLogoComponent\\ \\}\\ from\\ 'app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component';$",
+      "sha256": "^d9941f787b64b064cb5b496537dd498af1cd7fb760ed7ccfe8d5e39868476d79$"
+    },
+    {
+      "id": "reviewed-ui-interface-fdaffaa80bab75c8",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy component/icon/CSS identifier resolves to independently branded geNASis planet artwork; source assets are verified separately.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/about\\-dialog/about\\-dialog\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ TruenasLogoComponent,$",
+      "sha256": "^d9941f787b64b064cb5b496537dd498af1cd7fb760ed7ccfe8d5e39868476d79$"
+    },
+    {
+      "id": "reviewed-ui-interface-6d26cceb6092b46f",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy component/icon/CSS identifier resolves to independently branded geNASis planet artwork; source assets are verified separately.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/admin\\-layout/admin\\-layout\\.component\\.ts$",
+      "line_text": "^import\\ \\{\\ TruenasLogoComponent\\ \\}\\ from\\ 'app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component';$",
+      "sha256": "^e7fde16cf2169d560fae6f1b470906af30fcbfc27ddb26569ce66e5ebd99ec39$"
+    },
+    {
+      "id": "reviewed-ui-interface-dc0c4487d730ff72",
+      "classification": "upstream_dependency",
+      "rationale": "Legacy component/icon/CSS identifier resolves to independently branded geNASis planet artwork; source assets are verified separately.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/admin\\-layout/admin\\-layout\\.component\\.ts$",
+      "line_text": "^\\ \\ \\ \\ TruenasLogoComponent,$",
+      "sha256": "^e7fde16cf2169d560fae6f1b470906af30fcbfc27ddb26569ce66e5ebd99ec39$"
+    },
+    {
+      "id": "reviewed-ui-interface-9b1ae3039ae8b2b1",
+      "classification": "mandatory_attribution",
+      "rationale": "Required upstream copyright attribution is preserved alongside fork authorship.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/layout/copyright\\-line/copyright\\-line\\.component\\.html$",
+      "line_text": "^Portions\\ of\\ this\\ software\\ \u00a9\\ iXsystems,\\ Inc\\.$",
+      "sha256": "^a6a7619849973db9863efc959cd861fd18153bffb8bf077832251ed44c4fff65$"
+    },
+    {
+      "id": "reviewed-ui-interface-6bc9a9e565090bcc",
+      "classification": "upstream_dependency",
+      "rationale": "Source comment references original upstream bug provenance.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/charts/view\\-chart\\-area/view\\-chart\\-area\\.component\\.ts$",
+      "line_text": "^//\\ Register\\ all\\ necessary\\ components\\ \\(Fixed\\ https://ixsystems\\.atlassian\\.net/browse/NAS\\-130717\\)$",
+      "sha256": "^028c49add2cfe574e45b43ba66a42fc424742ea671fa28a5b40e0a337a3dfe0d$"
+    },
+    {
+      "id": "reviewed-runtime-interface-03b5dc82336e4392",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/control$",
+      "line_text": "^Source:\\ truenas$",
+      "sha256": "^2fec0411187d9e6994d6dc0caa88db0a87c02b24f858689cc2566ca7e78da9e1$"
+    },
+    {
+      "id": "reviewed-runtime-interface-1c7e780978edeeb6",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/control$",
+      "line_text": "^Package:\\ truenas$",
+      "sha256": "^2fec0411187d9e6994d6dc0caa88db0a87c02b24f858689cc2566ca7e78da9e1$"
+    },
+    {
+      "id": "reviewed-runtime-interface-66fa1910a48687b9",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-samba,$",
+      "sha256": "^2fec0411187d9e6994d6dc0caa88db0a87c02b24f858689cc2566ca7e78da9e1$"
+    },
+    {
+      "id": "reviewed-runtime-interface-f2d81d95d8215a6d",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-sssd,$",
+      "sha256": "^2fec0411187d9e6994d6dc0caa88db0a87c02b24f858689cc2566ca7e78da9e1$"
+    },
+    {
+      "id": "reviewed-runtime-interface-ff7bf2d8e270b98b",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-binaries,$",
+      "sha256": "^2fec0411187d9e6994d6dc0caa88db0a87c02b24f858689cc2566ca7e78da9e1$"
+    },
+    {
+      "id": "reviewed-runtime-interface-653f9a8bfcbbee02",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/debian/debian/changelog$",
+      "line_text": "^truenas\\ \\(13\\.0\\-1\\)\\ unstable;\\ urgency=medium$",
+      "sha256": "^6e0d94ef822164fbb75e04b7cbb8de470bc8ae1c74338a9f5fdd03852dda29ca$"
+    },
+    {
+      "id": "reviewed-runtime-interface-7cfae482657dd74d",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ python3\\-truenas\\-api\\-client,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-26906fb540ab38e1",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ python3\\-truenas\\-verify,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-c1bdddd865d91be6",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-samba,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-2371368697533513",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-sssd,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-95a9f5786248d643",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ python3\\-truenas\\-api\\-client,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d10680889b763abd",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ python3\\-truenas\\-verify,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-10e00e1c18637dd5",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-samba,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-9588f72ccbeeac86",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/control$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ truenas\\-sssd,$",
+      "sha256": "^14cfe6b313ceca2a1479fdec591ecca15e26b488c1f3111abe9ed6747fdb91fe$"
+    },
+    {
+      "id": "reviewed-runtime-interface-124272e1198c0b63",
+      "classification": "upstream_dependency",
+      "rationale": "Existing package names, build paths and dependency identities preserve upgrade compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/debian/changelog$",
+      "line_text": "^middlewared\\ \\(0\\.0\\+git201911201644\\.d1a1876\\-1\\~truenas\\+1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^9458db3557368606544d7ac3a5b89182f2f7d5a15e4a75c45790001889c9b7c9$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d20de78d41f0a7c3",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^\\\tCONSTRAINT\\ uq_truenas_enclosurelabel_encid\\ UNIQUE\\ \\(encid\\)$",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-bf246d4f22df4d42",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^INSERT\\ INTO\\ \"services_catalog\"\\ VALUES\\('TRUENAS','\\[\"stable\"\\]'\\);$",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-3679ba6df531c289",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^CREATE\\ TABLE\\ system_truecommand\\ \\($",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-0370528860ae36c4",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^CREATE\\ TABLE\\ truenas_connect\\ \\($",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-b27eab5967c4621e",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^\\\tcertificate_id\\ INTEGER,\\ account_service_base_url\\ VARCHAR\\(255\\)\\ DEFAULT\\ 'https://account\\-service\\.dev\\.ixsystems\\.net/'\\ NOT\\ NULL,\\ leca_service_base_url\\ VARCHAR\\(255\\)\\ DEFAULT\\ 'https://leca\\-server\\.dev\\.ixsystems\\.net/'\\ NOT\\ NULL,\\ tnc_base_url\\ VARCHAR\\(255\\)\\ DEFAULT\\ 'https://truenas\\.connect\\.dev\\.ixsystems\\.net/'\\ NOT\\ NULL,\\ heartbeat_url\\ VARCHAR\\(255\\)\\ DEFAULT\\ 'https://heartbeat\\-service\\.staging\\.truenasconnect\\.net/'\\ NOT\\ NULL,\\ last_heartbeat_failure_datetime\\ VARCHAR\\(255\\),$",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-6245b8e20ac56ece",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^\\\tCONSTRAINT\\ fk_truenas_connect_certificate_id_system_certificate\\ FOREIGN\\ KEY\\(certificate_id\\)\\ REFERENCES\\ system_certificate\\ \\(id\\)$",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-b126956fbf317b35",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^CREATE\\ INDEX\\ ix_truenas_connect_certificate_id\\ ON\\ truenas_connect\\ \\(certificate_id\\);$",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-b0b14e4dfbaac630",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/initial\\.sql$",
+      "line_text": "^INSERT\\ INTO\\ \"sqlite_sequence\"\\ VALUES\\('system_truecommand',0\\);$",
+      "sha256": "^a02eb8b0b8e79a97dc14f78617df5a2e124d07d4c2d66c83a027fde0dddcac81$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d8d5964237e1e994",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/22\\.02/2021\\-05\\-10_13\\-52_fix_unique\\.py$",
+      "line_text": "^\\ \\ \\ \\ ensure_unique_string\\(conn,\\ 'truenas_enclosurelabel',\\ 'encid'\\)$",
+      "sha256": "^e13764c3d13e5b350e1240a4f36deac4317f1aa5a7b251761b69cdf18ec823a4$"
+    },
+    {
+      "id": "reviewed-runtime-interface-de554907cad220de",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/22\\.02/2021\\-05\\-10_13\\-52_fix_unique\\.py$",
+      "line_text": "^\\ \\ \\ \\ with\\ op\\.batch_alter_table\\('truenas_enclosurelabel',\\ schema=None\\)\\ as\\ batch_op:$",
+      "sha256": "^e13764c3d13e5b350e1240a4f36deac4317f1aa5a7b251761b69cdf18ec823a4$"
+    },
+    {
+      "id": "reviewed-runtime-interface-7d34b6cc6e90dbbe",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/22\\.02/2021\\-05\\-10_13\\-52_fix_unique\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ batch_op\\.create_unique_constraint\\(batch_op\\.f\\('uq_truenas_enclosurelabel_encid'\\),\\ \\['encid'\\]\\)$",
+      "sha256": "^e13764c3d13e5b350e1240a4f36deac4317f1aa5a7b251761b69cdf18ec823a4$"
+    },
+    {
+      "id": "reviewed-runtime-interface-419d69dfd4c2851b",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/22\\.02/2021\\-05\\-10_13\\-52_fix_unique\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ batch_op\\.drop_constraint\\(batch_op\\.f\\('uq_truenas_enclosurelabel_encid'\\),\\ type_='unique'\\)$",
+      "sha256": "^e13764c3d13e5b350e1240a4f36deac4317f1aa5a7b251761b69cdf18ec823a4$"
+    },
+    {
+      "id": "reviewed-runtime-interface-b5ae09a2be849a6d",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-14_15\\-17_tnc_configurable_endpoints\\.py$",
+      "line_text": "^\\ \\ \\ \\ with\\ op\\.batch_alter_table\\('truenas_connect',\\ schema=None\\)\\ as\\ batch_op:$",
+      "sha256": "^0b11439e58802b8138eca848f442b43d15996d11bdc29845be631955d544dea6$"
+    },
+    {
+      "id": "reviewed-runtime-interface-973932d16f208a3f",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-14_15\\-17_tnc_configurable_endpoints\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ server_default='https://account\\-service\\.dev\\.ixsystems\\.net/'$",
+      "sha256": "^0b11439e58802b8138eca848f442b43d15996d11bdc29845be631955d544dea6$"
+    },
+    {
+      "id": "reviewed-runtime-interface-c82ff2855ff918a5",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-14_15\\-17_tnc_configurable_endpoints\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ server_default='https://leca\\-server\\.dev\\.ixsystems\\.net/'$",
+      "sha256": "^0b11439e58802b8138eca848f442b43d15996d11bdc29845be631955d544dea6$"
+    },
+    {
+      "id": "reviewed-runtime-interface-fc576c05cf7142f5",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-14_15\\-17_tnc_configurable_endpoints\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ server_default='https://truenas\\.connect\\.dev\\.ixsystems\\.net/'$",
+      "sha256": "^0b11439e58802b8138eca848f442b43d15996d11bdc29845be631955d544dea6$"
+    },
+    {
+      "id": "reviewed-runtime-interface-853cd327af5e59ec",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-07_12\\-30_tnc_support\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ 'truenas_connect',$",
+      "sha256": "^2cd9426fc1d7a249d4711b6852853bdd1e9ac769d0883354e8e49b6fe3b4c8b7$"
+    },
+    {
+      "id": "reviewed-runtime-interface-e2f1974b8672a81f",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-07_12\\-30_tnc_support\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ sa\\.PrimaryKeyConstraint\\('id',\\ name=op\\.f\\('pk_truenas_connect'\\)\\),$",
+      "sha256": "^2cd9426fc1d7a249d4711b6852853bdd1e9ac769d0883354e8e49b6fe3b4c8b7$"
+    },
+    {
+      "id": "reviewed-runtime-interface-ca4558f937993895",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-07_12\\-30_tnc_support\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ name=op\\.f\\('fk_truenas_connect_certificate_id_system_certificate'\\)$",
+      "sha256": "^2cd9426fc1d7a249d4711b6852853bdd1e9ac769d0883354e8e49b6fe3b4c8b7$"
+    },
+    {
+      "id": "reviewed-runtime-interface-f3e60c73f45984ac",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-07_12\\-30_tnc_support\\.py$",
+      "line_text": "^\\ \\ \\ \\ with\\ op\\.batch_alter_table\\('truenas_connect',\\ schema=None\\)\\ as\\ batch_op:$",
+      "sha256": "^2cd9426fc1d7a249d4711b6852853bdd1e9ac769d0883354e8e49b6fe3b4c8b7$"
+    },
+    {
+      "id": "reviewed-runtime-interface-5087035debe2144a",
+      "classification": "upstream_dependency",
+      "rationale": "Database tables, indexes, migration identifiers and external-service defaults retain the existing schema; changing them would corrupt migration compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2025\\-01\\-07_12\\-30_tnc_support\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ batch_op\\.create_index\\(batch_op\\.f\\('ix_truenas_connect_certificate_id'\\),\\ \\['certificate_id'\\],\\ unique=False\\)$",
+      "sha256": "^2cd9426fc1d7a249d4711b6852853bdd1e9ac769d0883354e8e49b6fe3b4c8b7$"
+    },
+    {
+      "id": "reviewed-runtime-interface-e9ce2b99b36c492a",
+      "classification": "upstream_dependency",
+      "rationale": "Authentication helper filename and legacy authorized-key migration sentinel are compatibility interfaces.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/account\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ await\\ run\\('truenas\\-set\\-authentication\\-method\\.py',\\ check=True,\\ encoding='utf\\-8',\\ errors='ignore',$",
+      "sha256": "^d37771b6fb203183e5fbb9b4e19fa2566654d92b9fd02d226d8034b7653fbf2b$"
+    },
+    {
+      "id": "reviewed-runtime-interface-a02b5cccfdd3cc0f",
+      "classification": "upstream_dependency",
+      "rationale": "Authentication helper filename and legacy authorized-key migration sentinel are compatibility interfaces.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/config\\.py$",
+      "line_text": "^TRUENAS_ADMIN_KEYS_UPLOADED\\ =\\ '/data/truenas_admin_authorized_keys_uploaded'$",
+      "sha256": "^6f5ad4eca8fbc8c9fddc805c3bcbbf7c91715e5b78e518b8087809f12891ab61$"
+    },
+    {
+      "id": "reviewed-runtime-interface-4e12d20093f6af47",
+      "classification": "upstream_dependency",
+      "rationale": "Reserved udev rule namespace prevents overwriting shipped device rules.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/tunables\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ data\\['type'\\]\\ ==\\ 'UDEV'\\ and\\ 'truenas'\\ in\\ data\\['var'\\]:$",
+      "sha256": "^5a9f7b9a6cd1aaea5d27378243baa71c102a910f050d7ecc416d5847b322f9e8$"
+    },
+    {
+      "id": "reviewed-runtime-interface-ffd9b377ed7e8114",
+      "classification": "upstream_dependency",
+      "rationale": "Reserved udev rule namespace prevents overwriting shipped device rules.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/tunables\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ 'Udev\\ rules\\ with\\ `truenas`\\ in\\ their\\ name\\ are\\ not\\ allowed\\.',$",
+      "sha256": "^5a9f7b9a6cd1aaea5d27378243baa71c102a910f050d7ecc416d5847b322f9e8$"
+    },
+    {
+      "id": "reviewed-runtime-interface-6a89f9f912add0ef",
+      "classification": "upstream_dependency",
+      "rationale": "Persisted ZFS boot/user-property/hold tags and API diagnostics retain the exact existing metadata names.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/boot_/environments\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ zget\\ \\+=\\ \"\\ truenas:kernel_version,zectl:keep,used,creation\"$",
+      "sha256": "^0c03a8dfce7cff837eac1b37f234a1e6d3cc6f748ccfda4aa25825fd1cc4ec8f$"
+    },
+    {
+      "id": "reviewed-runtime-interface-82fba8c8c65c3710",
+      "classification": "upstream_dependency",
+      "rationale": "Persisted ZFS boot/user-property/hold tags and API diagnostics retain the exact existing metadata names.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/boot_/environments\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"can_activate\":\\ props\\[\"truenas:kernel_version\"\\]\\[\"value\"\\]\\ !=\\ \"\\-\",$",
+      "sha256": "^0c03a8dfce7cff837eac1b37f234a1e6d3cc6f748ccfda4aa25825fd1cc4ec8f$"
+    },
+    {
+      "id": "reviewed-runtime-interface-6cb107d15ef6f845",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/disk_/smartctl\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ hardware\\ =\\ await\\ self\\.middleware\\.call\\(\"truenas\\.is_ix_hardware\"\\)$",
+      "sha256": "^3486e7f90024b92ccc73f122cffdad08bb80e14c7a546e751656b62e1f468be2$"
+    },
+    {
+      "id": "reviewed-runtime-interface-5c91671cdbad18ed",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/disk_/smartctl\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ hardware\\ =\\ await\\ self\\.middleware\\.call\\('truenas\\.is_ix_hardware'\\)$",
+      "sha256": "^3486e7f90024b92ccc73f122cffdad08bb80e14c7a546e751656b62e1f468be2$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d390bc175f79ce9d",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/ipmi_/sensors\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\#\\ The\\ Mini\\ family\\ also\\ starts\\ with\\ TRUENAS\\-M\\ but\\ has\\ no\\ HA\\ peer$",
+      "sha256": "^0d7d0841c712c105a909fd5d84595408ee22df672855bb8ccfee1ca8ba37df80$"
+    },
+    {
+      "id": "reviewed-runtime-interface-4a746c9fbde7a298",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/ipmi_/sensors\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ mseries\\ =\\ product\\.startswith\\('TRUENAS\\-M'\\)\\ and\\ not\\ product\\.startswith\\('TRUENAS\\-MINI'\\)$",
+      "sha256": "^0d7d0841c712c105a909fd5d84595408ee22df672855bb8ccfee1ca8ba37df80$"
+    },
+    {
+      "id": "reviewed-runtime-interface-3b3638bd41259545",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/ipmi_/lan\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ if\\ self\\.middleware\\.call_sync\\('truenas\\.get_chassis_hardware'\\)\\.startswith\\('TRUENAS\\-F'\\):$",
+      "sha256": "^4bebdfedbe9f3c8bd6565a1e2afebbaadca8dc88552f0ce8c248c332e36b1399$"
+    },
+    {
+      "id": "reviewed-runtime-interface-6f1806cefb680fe5",
+      "classification": "upstream_dependency",
+      "rationale": "Persisted ZFS boot/user-property/hold tags and API diagnostics retain the exact existing metadata names.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/snapshot_/removal_date\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ return\\ f\"org\\.truenas:destroy_at_\\{host_id\\[:8\\]\\}\"$",
+      "sha256": "^7f65512418c107c546c573ccd9abc14ea7398df291ed5a2c1b825dd5bf849c88$"
+    },
+    {
+      "id": "reviewed-runtime-interface-30c6bb037b309206",
+      "classification": "upstream_dependency",
+      "rationale": "Installed update module name and exact parser diagnostic identify the retained installer entry point.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/update_/install\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\[\"python3\",\\ \"\\-m\",\\ \"truenas_install\"\\],\\ cwd=cwd,\\ stdin=subprocess\\.PIPE,$",
+      "sha256": "^3679842abbc1f55f79c8cfb2a2b4bb3ceb2261961327a55ba9d175dd312c08a9$"
+    },
+    {
+      "id": "reviewed-runtime-interface-877c74f7d1920043",
+      "classification": "upstream_dependency",
+      "rationale": "Installed update module name and exact parser diagnostic identify the retained installer entry point.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/update_/install\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ raise\\ ValueError\\(f\"Invalid\\ truenas_install\\ JSON:\\ \\{data!r\\}\"\\)$",
+      "sha256": "^3679842abbc1f55f79c8cfb2a2b4bb3ceb2261961327a55ba9d175dd312c08a9$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d434e89497180383",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/webui/enclosure\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"dmi\":\\ \"TRUENAS\\-M40\\-HA\",$",
+      "sha256": "^5ca0c4745d89b0f4a48dbfa301326421eacf605dd6ebcfe69c26d789df09ee82$"
+    },
+    {
+      "id": "reviewed-runtime-interface-7429f6dfe0295538",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/webui/main_dashboard\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ dmi\\['system\\-product\\-name'\\]\\.startswith\\(\\('FREENAS\\-',\\ 'TRUENAS\\-'\\)\\):$",
+      "sha256": "^dba8bda343f341e2160939e48789159b99cb0f3cbbcb63b96607b57a465fa8f3$"
+    },
+    {
+      "id": "reviewed-runtime-interface-10f40b9d50fae742",
+      "classification": "upstream_dependency",
+      "rationale": "Catalog label, repository and synchronization description identify the upstream Apps catalog that the fork continues to use.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/catalog/utils\\.py$",
+      "line_text": "^OFFICIAL_LABEL\\ =\\ 'TRUENAS'$",
+      "sha256": "^578715bb3783474e66f017cf4a94297f004a7830ef05ccc5faee1149e57c6aeb$"
+    },
+    {
+      "id": "reviewed-runtime-interface-b4f0bf1f391b3048",
+      "classification": "upstream_dependency",
+      "rationale": "Catalog label, repository and synchronization description identify the upstream Apps catalog that the fork continues to use.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/catalog/utils\\.py$",
+      "line_text": "^OFFICIAL_CATALOG_REPO\\ =\\ 'https://github\\.com/truenas/apps'$",
+      "sha256": "^578715bb3783474e66f017cf4a94297f004a7830ef05ccc5faee1149e57c6aeb$"
+    },
+    {
+      "id": "reviewed-runtime-interface-5ef2369cdb8191bf",
+      "classification": "upstream_dependency",
+      "rationale": "Catalog label, repository and synchronization description identify the upstream Apps catalog that the fork continues to use.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/catalog/sync\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ Sync\\ truenas\\ catalog\\ to\\ retrieve\\ latest\\ changes\\ from\\ upstream\\.$",
+      "sha256": "^461de5b5caf2d50990c5a89939c66405705f5f6535d94a4def4b35ab583d6eec$"
+    },
+    {
+      "id": "reviewed-runtime-interface-fe51cd05683a6119",
+      "classification": "upstream_dependency",
+      "rationale": "Existing certificate record name preserves lookup and renewal of installed default certificates.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/crypto_/utils\\.py$",
+      "line_text": "^DEFAULT_CERT_NAME\\ =\\ 'truenas_default'$",
+      "sha256": "^db2ce856b2e5090a1cc59d292a0c1852cbfee6146f4a82a822d43e19c79f934b$"
+    },
+    {
+      "id": "reviewed-runtime-interface-ccc2a6bd98d26b85",
+      "classification": "upstream_dependency",
+      "rationale": "Existing SMB group names and VFS audit options are runtime protocol identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/smb_/util_groupmap\\.py$",
+      "line_text": "^\\#\\ data\\(40\\)\\ =\\ \"\\\\B8\\\\03\\\\00\\\\00\\\\04\\\\00\\\\00\\\\00truenas_sharing_administrators\\\\00\\\\00\"$",
+      "sha256": "^bada73fa206afb0b74b508ac8ca0b4658d3744cee8d5e16a8f6e1c2fa9c848e2$"
+    },
+    {
+      "id": "reviewed-runtime-interface-3200db1d29bb07ec",
+      "classification": "upstream_dependency",
+      "rationale": "Existing SMB group names and VFS audit options are runtime protocol identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/smb_/util_groupmap\\.py$",
+      "line_text": "^\\#\\ data\\(41\\)\\ =\\ \"\\\\B7\\\\03\\\\00\\\\00\\\\04\\\\00\\\\00\\\\00truenas_readonly_administrators\\\\00\\\\00\"$",
+      "sha256": "^bada73fa206afb0b74b508ac8ca0b4658d3744cee8d5e16a8f6e1c2fa9c848e2$"
+    },
+    {
+      "id": "reviewed-runtime-interface-348f38fe40c21962",
+      "classification": "upstream_dependency",
+      "rationale": "Existing SMB group names and VFS audit options are runtime protocol identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/smb_/util_groupmap\\.py$",
+      "line_text": "^\\ \\ \\ \\ \"\\\\\\\\B8\\\\03\\\\00\\\\00\\\\04\\\\00\\\\00\\\\00truenas_sharing_administrators\\\\00\\\\00\"$",
+      "sha256": "^bada73fa206afb0b74b508ac8ca0b4658d3744cee8d5e16a8f6e1c2fa9c848e2$"
+    },
+    {
+      "id": "reviewed-runtime-interface-df07ab877640f712",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/acme_protocol_/authenticators/truenas_connect\\.py$",
+      "line_text": "^logger\\ =\\ logging\\.getLogger\\('truenas_connect'\\)$",
+      "sha256": "^70d71a59d4341cfe992445eceac08cbafb9485927f9b1b8f03dc3e53a3db407a$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d5a6ff155ee80f56",
+      "classification": "upstream_dependency",
+      "rationale": "Persisted ZFS boot/user-property/hold tags and API diagnostics retain the exact existing metadata names.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/zfs_/snapshot_actions\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ `truenas`\\ tag\\ will\\ be\\ added\\ to\\ the\\ snapshot's\\ tag\\ namespace\\.$",
+      "sha256": "^fa519c677715b9f50f3d2060a3d19e89ed8f5216f14d27a9b0338a22fccc7208$"
+    },
+    {
+      "id": "reviewed-runtime-interface-e7b6ff23cc726214",
+      "classification": "upstream_dependency",
+      "rationale": "Persisted ZFS boot/user-property/hold tags and API diagnostics retain the exact existing metadata names.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/zfs_/snapshot_actions\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ snapshot\\.hold\\('truenas',\\ options\\['recursive'\\]\\)$",
+      "sha256": "^fa519c677715b9f50f3d2060a3d19e89ed8f5216f14d27a9b0338a22fccc7208$"
+    },
+    {
+      "id": "reviewed-runtime-interface-c0c9b0b01f3f4da6",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/service_/services/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ name\\ =\\ 'truecommand'$",
+      "sha256": "^c6013e494a02b361a412dde50a9eab665bff13d14fe8e972702f70983d1793b6$"
+    },
+    {
+      "id": "reviewed-runtime-interface-d131a83d85d27e52",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/service_/services/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ etc\\ =\\ \\['rc',\\ 'truecommand'\\]$",
+      "sha256": "^c6013e494a02b361a412dde50a9eab665bff13d14fe8e972702f70983d1793b6$"
+    },
+    {
+      "id": "reviewed-runtime-interface-2d238f6e3fea63ec",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/hardware/m_series_nvdimm\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ sys\\ =\\ \\(\"TRUENAS\\-M40\",\\ \"TRUENAS\\-M50\",\\ \"TRUENAS\\-M60\"\\)$",
+      "sha256": "^d1655f537e28f93b389da94de71db85b229f3324fbb2be535b84304413d3bb7e$"
+    },
+    {
+      "id": "reviewed-runtime-interface-e161f43da0c3a9ca",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/hardware/m_series_nvdimm\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ not\\ self\\.middleware\\.call_sync\\(\"truenas\\.get_chassis_hardware\"\\)\\.startswith\\(sys\\):$",
+      "sha256": "^d1655f537e28f93b389da94de71db85b229f3324fbb2be535b84304413d3bb7e$"
+    },
+    {
+      "id": "reviewed-runtime-interface-167adc8d5d007994",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/hardware/m_series_bios\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ chassis\\ =\\ self\\.middleware\\.call_sync\\(\"truenas\\.get_chassis_hardware\"\\)$",
+      "sha256": "^c7e60ed054c338cb5d97b55e6272052077e786f5aefa230f64cc834872945993$"
+    },
+    {
+      "id": "reviewed-runtime-interface-55e1fd5707f39682",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/hardware/m_series_bios\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"TRUENAS\\-M40\":\\ datetime\\.date\\(2020,\\ 2,\\ 20\\),$",
+      "sha256": "^c7e60ed054c338cb5d97b55e6272052077e786f5aefa230f64cc834872945993$"
+    },
+    {
+      "id": "reviewed-runtime-interface-2357a2266d914478",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/hardware/m_series_bios\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"TRUENAS\\-M50\":\\ datetime\\.date\\(2020,\\ 12,\\ 3\\),$",
+      "sha256": "^c7e60ed054c338cb5d97b55e6272052077e786f5aefa230f64cc834872945993$"
+    },
+    {
+      "id": "reviewed-runtime-interface-88d3920c7165278e",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/hardware/m_series_bios\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"TRUENAS\\-M60\":\\ datetime\\.date\\(2020,\\ 12,\\ 3\\),$",
+      "sha256": "^c7e60ed054c338cb5d97b55e6272052077e786f5aefa230f64cc834872945993$"
+    },
+    {
+      "id": "reviewed-runtime-interface-29058b23acf33c3d",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/interface/internal_ifaces\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ \\(await\\ self\\.middleware\\.call\\('truenas\\.get_chassis_hardware'\\)\\)\\.startswith\\('TRUENAS\\-F'\\):$",
+      "sha256": "^6522973e600b8d88e8b32db7de46350ad7811ab4f0112f9e1903bc99f8d55571$"
+    },
+    {
+      "id": "reviewed-runtime-interface-51ae8c3df6b25de6",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/ipmi_sel\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ not\\ await\\ self\\.middleware\\.call\\(\"truenas\\.is_ix_hardware\"\\):$",
+      "sha256": "^62bd0be5c37ddf54c8c7746ed4fb639c7e86340fd0772e7643309eda0c464a36$"
+    },
+    {
+      "id": "reviewed-runtime-interface-855b1d08351ef77d",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/ipmi_sel\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ platform\\ =\\ await\\ self\\.middleware\\.call\\('truenas\\.get_chassis_hardware'\\)$",
+      "sha256": "^62bd0be5c37ddf54c8c7746ed4fb639c7e86340fd0772e7643309eda0c464a36$"
+    },
+    {
+      "id": "reviewed-runtime-interface-08e805c035419c00",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/ipmi_sel\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ if\\ platform\\.startswith\\(\\('TRUENAS\\-F',\\ 'TRUENAS\\-H',\\ 'TRUENAS\\-R30'\\)\\):$",
+      "sha256": "^62bd0be5c37ddf54c8c7746ed4fb639c7e86340fd0772e7643309eda0c464a36$"
+    },
+    {
+      "id": "reviewed-runtime-interface-061d0d4ffe6093b4",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truenas_connect\\.py$",
+      "line_text": "^\\ \\ \\ \\ title\\ =\\ 'Unable\\ to\\ connect\\ to\\ TrueNAS\\ Connect\\ Heartbeat\\ Service'$",
+      "sha256": "^14ab6ffb17aa60c6081002e8ef83e59bb240cc9672f3a5511113636556c9799b$"
+    },
+    {
+      "id": "reviewed-runtime-interface-5f16d0ee18a7b18c",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truenas_connect\\.py$",
+      "line_text": "^\\ \\ \\ \\ text\\ =\\ 'Failed\\ to\\ connect\\ to\\ TrueNAS\\ Connect\\ Heartbeat\\ Service\\ in\\ the\\ last\\ 48\\ hours'$",
+      "sha256": "^14ab6ffb17aa60c6081002e8ef83e59bb240cc9672f3a5511113636556c9799b$"
+    },
+    {
+      "id": "reviewed-runtime-interface-b702d15d43e102e7",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truenas_connect\\.py$",
+      "line_text": "^\\ \\ \\ \\ title\\ =\\ 'TrueNAS\\ Connect\\ Disabled\\ \\-\\ Service\\ Unconfigured'$",
+      "sha256": "^14ab6ffb17aa60c6081002e8ef83e59bb240cc9672f3a5511113636556c9799b$"
+    },
+    {
+      "id": "reviewed-runtime-interface-a94f046fbf25013f",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truenas_connect\\.py$",
+      "line_text": "^\\ \\ \\ \\ text\\ =\\ 'TrueNAS\\ Connect\\ has\\ been\\ disabled\\ from\\ TrueNAS\\ Connect\\.\\ The\\ system\\ has\\ automatically\\ unconfigured\\ itself\\.'$",
+      "sha256": "^14ab6ffb17aa60c6081002e8ef83e59bb240cc9672f3a5511113636556c9799b$"
+    },
+    {
+      "id": "reviewed-runtime-interface-428fd9b788902334",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ title\\ =\\ 'TrueCommand\\ API\\ Key\\ Disabled\\ by\\ iX\\ Portal'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-858ac524926557ce",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ text\\ =\\ 'TrueCommand\\ API\\ Key\\ has\\ been\\ disabled\\ by\\ iX\\ Portal:\\ %\\(error\\)s'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-ce8433842bf39d0f",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ title\\ =\\ 'Pending\\ Confirmation\\ From\\ iX\\ Portal\\ for\\ TrueCommand\\ API\\ Key'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-7a4b0039c4a8e8a0",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ text\\ =\\ 'Confirmation\\ is\\ pending\\ for\\ TrueCommand\\ API\\ Key\\ from\\ iX\\ Portal:\\ %\\(error\\)s'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-bcc97c6a74a2640c",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ title\\ =\\ 'TrueCommand\\ Service\\ Failed\\ Scheduled\\ Health\\ Check'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-3b9cf24758137707",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ text\\ =\\ 'TrueCommand\\ service\\ failed\\ scheduled\\ health\\ check,\\ please\\ confirm\\ NAS\\ '\\ \\\\$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-5b8fc617b4dd0161",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ 'has\\ been\\ registered\\ with\\ TrueCommand\\ and\\ TrueCommand\\ is\\ able\\ to\\ access\\ NAS\\.'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-87a02ecf2022cc4f",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ title\\ =\\ 'TrueCommand\\ Container\\ Failed\\ Scheduled\\ Health\\ Check'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-22878bfa15bf5d82",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "line_text": "^\\ \\ \\ \\ text\\ =\\ 'TrueCommand\\ container\\ failed\\ scheduled\\ health\\ check,\\ please\\ contact\\ Truecommand\\ support\\.'$",
+      "sha256": "^8dd13bf908c738a2b9da68e622c12da30b851b6b27bd1e385800bb3779f199ad$"
+    },
+    {
+      "id": "reviewed-runtime-interface-7b31c9047d67d773",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/smartd\\.py$",
+      "line_text": "^\\ \\ \\ \\ hardware\\ =\\ await\\ middleware\\.call\\(\"truenas\\.is_ix_hardware\"\\)$",
+      "sha256": "^9e4629987ea8b11eb80deae78848fd4eb713009ab9a26166fc22a0e5b2b9bcef$"
+    },
+    {
+      "id": "reviewed-runtime-interface-e77b02d3c4361c8b",
+      "classification": "upstream_dependency",
+      "rationale": "Real vendor DMI prefixes and model identifiers are required to retain appliance hardware detection.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/local/nut/upsmon\\.conf\\.mako$",
+      "line_text": "^\\\txseries\\ =\\ \\(middleware\\.call_sync\\('truenas\\.get_chassis_hardware'\\)\\)\\.startswith\\('TRUENAS\\-X'\\)$",
+      "sha256": "^fb229cfc233b3ba97f5b29d1a463ebdaeb5254b6446c6c9864a977eb2dfa67c5$"
+    },
+    {
+      "id": "reviewed-runtime-interface-94e680f5dee55d9b",
+      "classification": "upstream_dependency",
+      "rationale": "Optional external TrueCommand or TrueNAS Connect service is named accurately, including its service identity, configuration API and errors.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/wireguard/ix\\-truecommand\\.conf\\.mako$",
+      "line_text": "^\\\tconfig\\ =\\ middleware\\.call_sync\\('datastore\\.config',\\ 'system\\.truecommand'\\)$",
+      "sha256": "^fa9dd9fa002d2f685d33e44ae22e348c61af37a0a7578118e01cf0eac9963310$"
     }
   ]
 }
