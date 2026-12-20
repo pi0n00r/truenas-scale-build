@@ -6,15 +6,24 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "08ada51e5383d4874abd0f2c784089dab003a46a"
-commit = "08ada51e5383d4874abd0f2c784089dab003a46a"
+branch = "e6eb01c3112d5d8bce1a19cd33b62f8c52fc610c"
+commit = "e6eb01c3112d5d8bce1a19cd33b62f8c52fc610c"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
   "debian/debian/control",
   "debian/debian/copyright",
+  "debian/debian/ix-cgroups.service",
+  "debian/debian/ix-etc.service",
+  "debian/debian/ix-netif.service",
+  "debian/debian/ix-postinit.service",
+  "debian/debian/ix-preinit.service",
+  "debian/debian/ix-reboot.service",
+  "debian/debian/ix-reporting.service",
+  "debian/debian/ix-shutdown.service",
   "debian/debian/postinst",
   "debian/debian/preinst",
+  "debian/debian/truenas.target",
   "src/freenas/debian/control",
   "src/freenas/debian/copyright",
   "src/freenas/debian/truenas-files.links",
@@ -37,6 +46,7 @@ modified_paths = [
   "src/freenas/usr/local/share/vpds/t580_lp_so_variable_vpd.bin",
   "src/middlewared/debian/control",
   "src/middlewared/debian/copyright",
+  "src/middlewared/debian/middlewared.service",
   "src/middlewared/middlewared/alembic.ini",
   "src/middlewared/middlewared/alembic/initial.sql",
   "src/middlewared/middlewared/alembic/versions/26.1/2026-12-13_08-00_docker_registry_mirrors.py",
@@ -287,6 +297,7 @@ modified_paths = [
   "src/middlewared/middlewared/pytest/unit/plugins/update/test_train_names.py",
   "src/middlewared/middlewared/pytest/unit/plugins/virt/test_virt_license.py",
   "src/middlewared/middlewared/pytest/unit/utils/test_genasis_supporter.py",
+  "src/middlewared/middlewared/restful.py",
   "src/middlewared/middlewared/role.py",
   "src/middlewared/middlewared/test/integration/assets/nvmet.py",
   "src/middlewared/middlewared/utils/account/utmp.py",
@@ -297,6 +308,10 @@ modified_paths = [
   "src/middlewared/middlewared/utils/os.py",
   "src/middlewared/middlewared/utils/secrets.py",
   "src/middlewared/middlewared/utils/security.py",
+  "src/middlewared/middlewared/validators.py",
+  "src/middlewared/setup.py",
+  "src/middlewared_docs/debian/control",
+  "src/middlewared_docs/docs/conf.py",
   "src/middlewared_docs/requirements.txt",
   "tests/api2/test_300_nfs.py",
   "tests/api2/test_audit_nvmet.py",
