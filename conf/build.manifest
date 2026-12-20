@@ -797,7 +797,4 @@ sources:
   branch: 93db8176e5c9ec6f4e5f39f1c2d45447e4a16321
   generate_version: false
 
-# NVIDIA open GPU kernel module extension from the shipped 25.10.8 recipe.
-extensions:
-  nvidia:
-    current: "580.173.02"
+# Proprietary GPU driver extension is distributed separately.
