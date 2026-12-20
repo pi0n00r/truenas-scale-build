@@ -392,8 +392,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "a0b5553f94778f6e8b26f510bca86e676e0aefbe"
-commit = "a0b5553f94778f6e8b26f510bca86e676e0aefbe"
+branch = "9dec612eb34d086e30222d823ea0a7fdd9b03789"
+commit = "9dec612eb34d086e30222d823ea0a7fdd9b03789"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
@@ -427,6 +427,7 @@ modified_paths = [
   "src/app/helptext/account/groups.ts",
   "src/app/helptext/account/user-form.ts",
   "src/app/helptext/apps/apps.ts",
+  "src/app/helptext/data-protection/cloud-backup/cloud-backup.ts",
   "src/app/helptext/data-protection/cloudsync/cloudsync.ts",
   "src/app/helptext/data-protection/replication/replication-wizard.ts",
   "src/app/helptext/directory-service/active-directory.ts",
@@ -446,6 +447,7 @@ modified_paths = [
   "src/app/helptext/system/failover.ts",
   "src/app/helptext/system/general.ts",
   "src/app/helptext/system/init-shutdown.ts",
+  "src/app/helptext/system/kmip.ts",
   "src/app/helptext/system/ssh-connections.ts",
   "src/app/helptext/system/support.ts",
   "src/app/helptext/system/update.ts",
@@ -453,9 +455,12 @@ modified_paths = [
   "src/app/helptext/vm/devices/device-add-edit.ts",
   "src/app/helptext/vm/vm-wizard/vm-wizard.ts",
   "src/app/interfaces/api/api-call-directory.interface.ts",
+  "src/app/interfaces/api/api-job-directory.interface.ts",
+  "src/app/interfaces/kmip-config.interface.ts",
   "src/app/interfaces/nvme-of.interface.ts",
   "src/app/interfaces/system-info.interface.ts",
   "src/app/interfaces/system-update.interface.ts",
+  "src/app/modules/alerts/services/supported-links.const.ts",
   "src/app/modules/details-table/details-item/details-item.component.html",
   "src/app/modules/details-table/details-item/details-item.component.scss",
   "src/app/modules/details-table/details-item/details-item.component.spec.ts",
@@ -541,12 +546,15 @@ modified_paths = [
   "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.html",
   "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.spec.ts",
   "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.ts",
+  "src/app/pages/credentials/credentials.routes.ts",
   "src/app/pages/credentials/groups/privilege/privilege-form/privilege-form.component.html",
   "src/app/pages/credentials/groups/privilege/privilege-form/privilege-form.component.spec.ts",
   "src/app/pages/credentials/groups/privilege/privilege-form/privilege-form.component.ts",
   "src/app/pages/credentials/kmip/kmip.component.html",
+  "src/app/pages/credentials/kmip/kmip.component.scss",
   "src/app/pages/credentials/kmip/kmip.component.spec.ts",
   "src/app/pages/credentials/kmip/kmip.component.ts",
+  "src/app/pages/credentials/kmip/kmip.elements.ts",
   "src/app/pages/dashboard/widgets/backup/widget-backup/backup-task-actions/backup-task-actions.component.html",
   "src/app/pages/dashboard/widgets/backup/widget-backup/backup-task-empty/backup-task-empty.component.html",
   "src/app/pages/dashboard/widgets/backup/widget-backup/widget-backup.component.spec.ts",
@@ -564,7 +572,11 @@ modified_paths = [
   "src/app/pages/dashboard/widgets/system/widget-sys-info-passive/widget-sys-info-passive.component.html",
   "src/app/pages/dashboard/widgets/system/widget-sys-info-passive/widget-sys-info-passive.component.spec.ts",
   "src/app/pages/dashboard/widgets/system/widget-sys-info-passive/widget-sys-info-passive.component.ts",
+  "src/app/pages/data-protection/cloud-backup/cloud-backup-card/cloud-backup-card.component.html",
+  "src/app/pages/data-protection/cloud-backup/cloud-backup-form/cloud-backup-form.component.ts",
+  "src/app/pages/data-protection/cloud-backup/cloud-backup-list/cloud-backup-list.elements.ts",
   "src/app/pages/data-protection/cloudsync/cloudsync-provider-description/cloudsync-provider-description.ts",
+  "src/app/pages/data-protection/data-protection.routes.ts",
   "src/app/pages/data-protection/replication/replication-form/sections/target-section/target-section.component.html",
   "src/app/pages/datasets/components/dataset-form/sections/other-options-section/other-options-section.component.spec.ts",
   "src/app/pages/datasets/components/dataset-form/sections/other-options-section/other-options-section.component.ts",
@@ -945,6 +957,7 @@ modified_paths = [
   "src/assets/images/truenas_favicon.png",
   "src/assets/images/truenas_ondark_favicon.png",
   "src/assets/styles/mixins/loader.scss",
+  "src/assets/ui-searchable-elements.json",
   "src/environments/environment.interface.ts",
   "src/environments/environment.prod.ts",
   "src/index.html",

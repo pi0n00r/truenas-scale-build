@@ -6242,6 +6242,69 @@
       "path": "^recipe/scripts/brand-provenance-rules\\.json$",
       "classification": "upstream_dependency",
       "rationale": "Release audit policy records inherited names and exact reviewed contexts; this policy is build tooling, not appliance branding. Its own contents cannot be self-hash-bound."
+    },
+    {
+      "id": "cloud-scan-tool-4f5d8bf7a7b212b1",
+      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
+      "kind": "^content$",
+      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
+      "line_text": "^RX\\ =\\ re\\.compile\\(rb\"truenas\\|ixsystems\\|truecommand\\|truecloud\",\\ re\\.I\\)$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "cloud-scan-tool-6a957b1019297c76",
+      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
+      "kind": "^content$",
+      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
+      "line_text": "^NAME\\ =\\ re\\.compile\\(r\"truenas\\|ixsystems\\|truecommand\\|truecloud\",\\ re\\.I\\)$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "cloud-scan-tool-eb4b3b00e252c954",
+      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
+      "kind": "^content$",
+      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
+      "line_text": "^\\ \\ \\ \\ if\\ not\\ any\\(brand\\.encode\\(codec\\)\\ in\\ data\\.lower\\(\\)\\ for\\ brand\\ in\\ \\(\"truenas\",\"ixsystems\",\"truecommand\",\"truecloud\"\\)\\):\\ continue$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "cloud-scan-tool-66fd8897d2103e8c",
+      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
+      "kind": "^content$",
+      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
+      "line_text": "^\\ \\ \\ \\ for\\ m\\ in\\ re\\.finditer\\(r\"truenas\\|ixsystems\\|truecommand\\|truecloud\",decoded,re\\.I\\):$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "cloud-scan-tool-a9d5a0dff667b7e6",
+      "path": "^recipe/scripts/check\\-webui\\-brand\\-locales\\.py$",
+      "kind": "^content$",
+      "sha256": "^f305987ec625d8585db7f014adbd470f81551bc6b29ff9849b9ceb322ab64f1d$",
+      "line_text": "^MARK\\ =\\ re\\.compile\\(r\"truenas\\|ixsystems\\|truecommand\\|truecloud\",\\ re\\.I\\)$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "cloud-scan-tool-4ebc9bfe18028c11",
+      "path": "^recipe/tests/test_brand_scan\\.py$",
+      "kind": "^content$",
+      "sha256": "^85859186daf9a3878f8a891ded67c2bb175268083d0f81a9693fa0f242138b7b$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\(source\\ /\\ \"wide\"\\)\\.write_bytes\\(\"TrueCloud\"\\.encode\\(\"utf\\-16\\-le\"\\)\\)$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "cloud-scan-tool-743d0c9b82283fec",
+      "path": "^recipe/tests/test_brand_scan\\.py$",
+      "kind": "^content$",
+      "sha256": "^85859186daf9a3878f8a891ded67c2bb175268083d0f81a9693fa0f242138b7b$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\(source\\ /\\ \"cloud\"\\)\\.write_text\\(\"TrueCloud\\ Backup\\ Tasks\"\\)$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
     }
   ]
 }

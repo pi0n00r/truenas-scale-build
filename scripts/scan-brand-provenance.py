@@ -6,8 +6,8 @@
 """Inventory case-insensitive inherited brands in names and bytes, including binary strings."""
 import argparse, bisect, hashlib, io, json, os, re, sys, tokenize
 from pathlib import Path
-RX = re.compile(rb"truenas|ixsystems|truecommand", re.I)
-NAME = re.compile(r"truenas|ixsystems|truecommand", re.I)
+RX = re.compile(rb"truenas|ixsystems|truecommand|truecloud", re.I)
+NAME = re.compile(r"truenas|ixsystems|truecommand|truecloud", re.I)
 P = argparse.ArgumentParser()
 P.add_argument("root")
 P.add_argument("--out", required=True)
@@ -80,10 +80,10 @@ with open(a.out,"w") as out:
    # UTF-16LE/BE, including binary strings where ASCII-byte search misses the mark.
    for encoding,marker in (("utf16le",b"t\x00r\x00u\x00e\x00n\x00a\x00s\x00"),("utf16be",b"\x00t\x00r\x00u\x00e\x00n\x00a\x00s")):
     codec="utf-16-le" if encoding=="utf16le" else "utf-16-be"
-    if not any(brand.encode(codec) in data.lower() for brand in ("truenas","ixsystems","truecommand")): continue
+    if not any(brand.encode(codec) in data.lower() for brand in ("truenas","ixsystems","truecommand","truecloud")): continue
     try: decoded=data.decode("utf-16-le" if encoding=="utf16le" else "utf-16-be","ignore")
     except Exception: continue
-    for m in re.finditer(r"truenas|ixsystems|truecommand",decoded,re.I):
+    for m in re.finditer(r"truenas|ixsystems|truecommand|truecloud",decoded,re.I):
      out.write(json.dumps({"path":rel,"kind":encoding,"sha256":file_sha256,"match":m.group(),"context":decoded[max(0,m.start()-72):m.end()+72]})+"\n")
      counts["content_hits"]+=1;found=True
    if found: counts["hit_files"]+=1
