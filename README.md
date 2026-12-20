@@ -19,9 +19,10 @@ Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
 Read [GOLDEN-GATE.md](GOLDEN-GATE.md) for the source and pool-compatibility
 policy. The build uses Debian and selected upstream package repositories.
 
-This manifest excludes the NVIDIA proprietary driver extension from the image.
-The optional extension build code requires separately supplied, checksum-verified
-inputs when selected in another manifest.
+The NVIDIA extension uses the 580.173.02 driver and open kernel modules.
+Set GENASIS_NVIDIA_INPUT_DIR to the archived, checksum-verified input
+directory when building an update. Keep the distributor's license and notices
+with the extension.
 
 ## Nextcloud integration
 
@@ -71,7 +72,7 @@ update, and ISO creation. For example:
 
 ```sh
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 make update
+sudo env GENASIS_CPU_PROFILE=x86-64-v3 GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
 ```
 
@@ -101,7 +102,7 @@ make checkout
 make verify_fork_payload
 make verify_source_revisions
 sudo env PARALLEL_BUILDS=1 make packages
-sudo make update
+sudo env GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
 sudo make iso
 ```
 

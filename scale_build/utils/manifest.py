@@ -239,7 +239,7 @@ def get_release_code_name():
 
 
 def get_truenas_train():
-    return TRAIN or f'TrueNAS-SCALE-{get_release_code_name()}-Nightlies'
+    return TRAIN or f'geNASis-{get_release_code_name()}-release'
 
 
 def update_packages_branch(branch_name):

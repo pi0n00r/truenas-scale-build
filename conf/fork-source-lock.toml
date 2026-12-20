@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "1b1bfdabad4ee937a827d45ec92021ec2397f22b"
-commit = "1b1bfdabad4ee937a827d45ec92021ec2397f22b"
+branch = "919e0abc06eacfdfea58534b227290a1c17a7b84"
+commit = "919e0abc06eacfdfea58534b227290a1c17a7b84"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -261,6 +261,7 @@ modified_paths = [
   "src/middlewared/middlewared/pytest/unit/plugins/test_vendor_usage_disabled.py",
   "src/middlewared/middlewared/pytest/unit/plugins/test_vm.py",
   "src/middlewared/middlewared/pytest/unit/plugins/update/test_download_integrity.py",
+  "src/middlewared/middlewared/pytest/unit/plugins/update/test_offline_train.py",
   "src/middlewared/middlewared/pytest/unit/plugins/update/test_train_names.py",
   "src/middlewared/middlewared/pytest/unit/plugins/virt/test_virt_license.py",
   "src/middlewared/middlewared/pytest/unit/utils/test_genasis_supporter.py",
@@ -294,8 +295,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "8b91bb5d487b36d0745765ba870e8fcc6407968d"
-commit = "8b91bb5d487b36d0745765ba870e8fcc6407968d"
+branch = "fc2b9ed8027fe48d2d278618a376efba7e868f21"
+commit = "fc2b9ed8027fe48d2d278618a376efba7e868f21"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -318,6 +319,7 @@ modified_paths = [
   "src/app/helptext/sharing/nvme-of/nvme-of.ts",
   "src/app/helptext/storage/volumes/volume-list.ts",
   "src/app/helptext/system/general.ts",
+  "src/app/helptext/system/update.ts",
   "src/app/helptext/system/support.ts",
   "src/app/interfaces/api/api-call-directory.interface.ts",
   "src/app/interfaces/nvme-of.interface.ts",
