@@ -6305,6 +6305,159 @@
       "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\(source\\ /\\ \"cloud\"\\)\\.write_text\\(\"TrueCloud\\ Backup\\ Tasks\"\\)$",
       "classification": "upstream_dependency",
       "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
+    },
+    {
+      "id": "kmip-cleanup-context-24498e8d67b502a3",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ TrueCommandConfig,\\ TrueCommandUpdateResponse,$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-db08412e9cfad76c",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ UpdateTrueCommand,$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-96aeb5b6a64b563a",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^import\\ \\{\\ TruenasConnectConfig,\\ TruenasConnectUpdate\\ \\}\\ from\\ 'app/interfaces/truenas\\-connect\\-config\\.interface';$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-928d5dfbaf693f92",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ //\\ Truecommand$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-39a107ded2550f47",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truecommand\\.config':\\ \\{\\ params:\\ void;\\ response:\\ TrueCommandConfig\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-19bae4a22fd617a9",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truecommand\\.update':\\ \\{\\ params:\\ \\[UpdateTrueCommand\\];\\ response:\\ TrueCommandUpdateResponse\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-0fcefc1986ba7d49",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ //\\ Truenas\\ Connect$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-d6a20dd81705d4bd",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'tn_connect\\.config':\\ \\{\\ params:\\ void;\\ response:\\ TruenasConnectConfig\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-1261c5ce3d6862e1",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'tn_connect\\.update':\\ \\{\\ params:\\ \\[TruenasConnectUpdate\\];\\ response:\\ TruenasConnectConfig\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-bfd0d79ca74a8e1c",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ //\\ TrueNAS$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-2543f275c89de1be",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truenas\\.accept_eula':\\ \\{\\ params:\\ void;\\ response:\\ void\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-995527fb0ec7379c",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truenas\\.get_eula':\\ \\{\\ params:\\ void;\\ response:\\ string\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-27f5af74557a572b",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truenas\\.is_eula_accepted':\\ \\{\\ params:\\ void;\\ response:\\ boolean\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-569c100fb9d75b6d",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truenas\\.is_production':\\ \\{\\ params:\\ void;\\ response:\\ boolean\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-5d6597f8ce897d7a",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truenas\\.is_ix_hardware':\\ \\{\\ params:\\ void;\\ response:\\ boolean\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-2ce5fc0c5d66f0db",
+      "path": "^truenas_webui/src/app/interfaces/api/api\\-call\\-directory\\.interface\\.ts$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ 'truenas\\.managed_by_truecommand':\\ \\{\\ params:\\ void;\\ response:\\ boolean\\ \\};$",
+      "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
+      "classification": "upstream_dependency",
+      "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
+    },
+    {
+      "id": "kmip-cleanup-context-49e0f937a9c560c9",
+      "path": "^recipe/scripts/check\\-webui\\-brand\\-locales\\.py$",
+      "kind": "^content$",
+      "line_text": "^ALLOWED_KEYS\\ =\\ set\\(\\['<em>Warning:</em>\\ The\\ WireGuard\\ service\\ must\\ be\\ active\\ on\\ the\\ client\\ system\\ to\\ access\\ the\\ TrueCommand\\ UI\\.',\\ 'A\\ system\\ update\\ is\\ in\\ progress\\.\\ It\\ might\\ have\\ been\\ launched\\ in\\ another\\ window\\ or\\ by\\ an\\ external\\ source\\ like\\ TrueCommand\\.',\\ 'Are\\ you\\ sure\\ you\\ want\\ to\\ deregister\\ TrueCommand\\ Cloud\\ Service\\?',\\ 'Are\\ you\\ sure\\ you\\ want\\ to\\ stop\\ connecting\\ to\\ the\\ TrueCommand\\ Cloud\\ Service\\?',\\ 'Connect\\ to\\ TrueCommand\\ Cloud',\\ 'Connecting\\ to\\ TrueCommand',\\ 'Deregister\\ TrueCommand\\ Cloud\\ Service',\\ 'Enable\\ upstre$",
+      "sha256": "^f305987ec625d8585db7f014adbd470f81551bc6b29ff9849b9ceb322ab64f1d$",
+      "classification": "upstream_dependency",
+      "rationale": "Exact list of external-service translation keys reviewed by the locale gate; tooling rather than appliance identity."
     }
   ]
 }
