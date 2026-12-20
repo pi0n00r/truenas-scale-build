@@ -69,7 +69,7 @@ def make_iso_file():
 
     # Set /etc/hostname so that hostname of builder is not advertised
     with open(os.path.join(CHROOT_BASEDIR, 'etc/hostname'), 'w') as f:
-        f.write('truenas-installer.local')
+        f.write('genasis-installer.local')
 
     os.makedirs(os.path.join(CHROOT_BASEDIR, 'data'))
     if TRUENAS_VENDOR:
@@ -148,7 +148,7 @@ def make_iso_file():
 
         iso = os.path.join(RELEASE_DIR, f'TrueNAS-SCALE-{get_image_version(vendor=TRUENAS_VENDOR)}.iso')
 
-        # Default grub EFI image does not support `search` command which we need to make TrueNAS ISO working in
+        # Default grub EFI image does not support `search` command which we need to make the geNASis ISO work in
         # Rufus "ISO Image mode".
         # Let's use pre-built Debian GRUB EFI image that the official Debian ISO installer uses.
         with tempfile.NamedTemporaryFile(dir=RELEASE_DIR) as efi_img:

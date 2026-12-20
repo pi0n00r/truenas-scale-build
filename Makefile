@@ -4,7 +4,7 @@
 # AI-NOTICE:Project=truenas-scale-build
 # AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
 #############################################################################
-# Makefile for building: TrueNAS SCALE
+# Makefile for building: geNASis
 #############################################################################
 PYTHON?=/usr/bin/python3
 export TRUENAS_VERSION ?= 26.2.5-GoldenGate

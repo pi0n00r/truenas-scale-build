@@ -11,8 +11,8 @@ from pathlib import Path
 
 
 LEGACY_TRUENAS_VERSION_ERR_MSG = (
-    "Migrating TrueNAS CORE to TrueNAS SCALE 24.10 (or later) using update file upload is not supported. "
-    "Please migrate with the latest 24.04 release update file or back up the TrueNAS configuration, perform a "
+    "Direct migration from TrueNAS CORE to geNASis using an update file is not supported. "
+    "Use a supported intermediate upgrade path, or back up the configuration, perform a "
     "fresh install, and restore from the configuration backup."
 )
 INSTALLER_PYTHON_MIN_VERSION_MINOR = 10
@@ -326,8 +326,8 @@ def precheck(old_root):
                 fatal = True
                 text = (
                     "There are active configured services on this system that are not present in the new version. To "
-                    "avoid any loss of system services, please contact iXsystems Support to schedule a guided upgrade. "
-                    "Additional details are available from https://www.truenas.com/docs/scale/scaledeprecatedfeatures/."
+                    "avoid any loss of system services, resolve or migrate these services before upgrading. "
+                    "Review the target release documentation at https://github.com/pi0n00r/genasis/releases."
                 )
             else:
                 fatal = False
@@ -817,7 +817,7 @@ def main():
                                     run_command(["chroot", root, "efibootmgr", "-c",
                                                  "-d", f"/dev/{disk}",
                                                  "-p", f"{efi_partition_number}",
-                                                 "-L", f"TrueNAS-{i}",
+                                                 "-L", f"geNASis-{i}",
                                                  "-l", "/EFI/debian/grubx64.efi"])
                             finally:
                                 run_command(["chroot", root, "umount", "/boot/efi"])

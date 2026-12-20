@@ -1,3 +1,6 @@
+# AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Project=genasis
+# AI-NOTICE:Modification=Correct local product and installer wording
 import os
 import hashlib
 
@@ -17,7 +20,7 @@ MTREE_DIRS = ['boot', 'etc', 'usr', 'opt', 'var', 'conf/audit_rules']
 # eliminate files being flagged as changed rather than simply added to our
 # base install.
 ETC_FILES_TO_REMOVE = [
-    'etc/audit/rules.d/audit.rules',  # Not used by TrueNAS
+    'etc/audit/rules.d/audit.rules',  # Not used by geNASis
     'etc/exports',
     'etc/ftpusers',
     'etc/idmapd.conf',
@@ -79,7 +82,7 @@ def chdir(target_root_dir):
 def _do_mtree_impl(mtree_file_path, version):
     with NamedTemporaryFile(mode='w+', encoding='utf-8') as f:
         # We should add exclude paths for files that should exist on first
-        # boot, but we dynamically generate on truenas or contain data that
+        # boot, but we dynamically generate on geNASis or contain data that
         # changes routinely
         cmd = [
             '/usr/bin/bsdtar',
@@ -87,7 +90,7 @@ def _do_mtree_impl(mtree_file_path, version):
             '-c', '--format=mtree',
             '--exclude', './boot/initrd.img*',
             '--exclude', './etc/aliases',
-            '--exclude', './etc/audit/audit.rules',  # TrueNAS managed and audited
+            '--exclude', './etc/audit/audit.rules',  # geNASis managed and audited
             '--exclude', './etc/console-setup/cached_setup_*',
             '--exclude', './etc/default/keyboard',
             '--exclude', './etc/default/kdump-tools',

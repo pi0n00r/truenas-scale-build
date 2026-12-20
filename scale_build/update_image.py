@@ -31,13 +31,13 @@ def build_update_image_impl():
     os.makedirs(RELEASE_DIR, exist_ok=True)
     clean_mounts()
     os.makedirs(CHROOT_BASEDIR)
-    logger.debug('Bootstrapping TrueNAS rootfs [UPDATE] (%s/rootfs-bootstrap.log)', LOG_DIR)
+    logger.debug('Bootstrapping geNASis rootfs [UPDATE] (%s/rootfs-bootstrap.log)', LOG_DIR)
 
     with LoggingContext('rootfs-bootstrap', 'w'):
         package_bootstrap_obj = RootfsBootstrapDir()
         package_bootstrap_obj.setup()
 
-    logger.debug('Installing TrueNAS rootfs package [UPDATE] (%s/rootfs-packages.log)', LOG_DIR)
+    logger.debug('Installing geNASis rootfs package [UPDATE] (%s/rootfs-packages.log)', LOG_DIR)
     try:
         with LoggingContext('rootfs-packages', 'w'):
             setup_chroot_basedir(package_bootstrap_obj)
@@ -75,7 +75,7 @@ def build_update_image_impl():
                         'repository.'
                     )
 
-        logger.debug('Building TrueNAS rootfs image [UPDATE] (%s/rootfs-image.log)', LOG_DIR)
+        logger.debug('Building geNASis rootfs image [UPDATE] (%s/rootfs-image.log)', LOG_DIR)
         with LoggingContext('rootfs-image', 'w'):
             build_rootfs_image()
     finally:

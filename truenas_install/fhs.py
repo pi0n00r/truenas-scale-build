@@ -1,8 +1,11 @@
+# AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Project=genasis
+# AI-NOTICE:Modification=Correct local product and installer wording
 """
-TrueNAS Filesysten Heirarchy Standards extensions
+geNASis Filesystem Hierarchy Standard extensions
 
 The TRUENAS_DATASET dictionary contains the dataset configuration
-settings for the root filesystem of the truenas server.
+settings for the root filesystem of the geNASis server.
 
 When practical it is best to turn off unnecessary features.
 For example, disabling ACL support on system files simplifies
@@ -39,11 +42,11 @@ DEV - sets devices=on
 DATASETS
 --------------
 audit - dataset used for storing system auditing databases
-conf - truenas configuration files - static
-data - truenas configuraiton files - dynamic
+conf - geNASis configuration files - static
+data - geNASis configuration files - dynamic
 etc - see FHS
 home - see FHS, NOTE: only `admin` account will be present
-mnt - TrueNAS does not follow FHS for this path. It is reserved exclusively
+mnt - geNASis does not follow FHS for this path. It is reserved exclusively
     for ZFS pool mountpoints.
 opt - see FHS
 usr - see FHS

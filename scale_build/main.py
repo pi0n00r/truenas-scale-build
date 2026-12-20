@@ -62,22 +62,22 @@ def main():
     parser = argparse.ArgumentParser(prog='scale-build')
     subparsers = parser.add_subparsers(help='sub-command help', dest='action')
 
-    subparsers.add_parser('checkout', help='Checkout TrueNAS Scale repositories')
+    subparsers.add_parser('checkout', help='Checkout geNASis repositories')
     subparsers.add_parser('check_upstream_package_updates', help='Check that all forked Debian packages are up-to-date')
-    subparsers.add_parser('clean', help='Clean build package(s) / cloned source(s) / image(s) of TrueNAS Scale')
-    packages_parser = subparsers.add_parser('packages', help='Build TrueNAS Scale packages')
+    subparsers.add_parser('clean', help='Clean build package(s) / cloned source(s) / image(s) of geNASis')
+    packages_parser = subparsers.add_parser('packages', help='Build geNASis packages')
     packages_parser.add_argument(
         '--packages', '-p', help='Specify specific packages to be built', default=[], nargs='+'
     )
-    subparsers.add_parser('update', help='Create TrueNAS Scale update image')
-    subparsers.add_parser('iso', help='Create TrueNAS Scale iso installation file')
+    subparsers.add_parser('update', help='Create geNASis update image')
+    subparsers.add_parser('iso', help='Create geNASis iso installation file')
     branchout_parser = subparsers.add_parser('branchout', help='Checkout new branch for all packages')
     branchout_parser.add_argument(
         '--skip-push', '-sp', action='store_true', default=False,
         help='Do not push new branches to packages with provided credentials',
     )
 
-    validate_parser = subparsers.add_parser('validate', help='Validate TrueNAS Scale build manifest and system state')
+    validate_parser = subparsers.add_parser('validate', help='Validate geNASis build manifest and system state')
     for action in ('datasets', 'manifest', 'system_state'):
         validate_parser.add_argument(f'--validate-{action}', dest=action, action='store_true')
         validate_parser.add_argument(f'--no-validate-{action}', dest=action, action='store_false')
