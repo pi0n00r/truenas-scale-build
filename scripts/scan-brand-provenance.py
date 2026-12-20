@@ -22,8 +22,8 @@ with open(a.out,"w") as out:
    path=Path(base)/name
    if path.is_symlink() or not path.is_file(): continue
    rel=str(path.relative_to(root)); counts["files"]+=1; found=False
-   if NAME.search(rel):
-    out.write(json.dumps({"path":rel,"kind":"path","match":NAME.search(rel).group()})+"\n")
+   for nm in NAME.finditer(rel):
+    out.write(json.dumps({"path":rel,"kind":"path","match":nm.group(),"offset":nm.start(),"segment":rel[nm.start():].split("/",1)[0]})+"\n")
     counts["name_hits"]+=1;found=True
    try:
     with path.open("rb") as f:
