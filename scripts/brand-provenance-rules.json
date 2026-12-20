@@ -37,6 +37,41 @@
       "segment": "^truenas$"
     },
     {
+      "id": "webui-debug-source-maps",
+      "classification": "upstream_dependency",
+      "rationale": "The shipped source maps are developer debugging data; the executable JavaScript, source, and locale keys are separately scanned.",
+      "kind": "^content$",
+      "path": "^usr/share/truenas/webui/.*\\.js\\.map$"
+    },
+    {
+      "id": "named-external-service-ui",
+      "classification": "upstream_dependency",
+      "rationale": "These UI modules implement the separately named upstream TrueCommand and TrueNAS Connect integrations; they do not identify the geNASis appliance.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/modules/(?:truecommand|truenas-connect)/"
+    },
+    {
+      "id": "named-external-service-middleware",
+      "classification": "upstream_dependency",
+      "rationale": "These middleware modules implement the separately named upstream TrueCommand and TrueNAS Connect integrations; compiled payload paths remain independently scanned.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/(?:truecommand|truenas_connect)/"
+    },
+    {
+      "id": "middleware-api-namespace",
+      "classification": "upstream_dependency",
+      "rationale": "The truenas API namespace and schema class names are wire-compatible identifiers, not product UI copy.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/api/v[^/]+/truenas\\.py$"
+    },
+    {
+      "id": "middleware-pam-implementation",
+      "classification": "upstream_dependency",
+      "rationale": "Authentication class names, PAM stages and truenas_admin account identity are retained ABI/configuration identifiers.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/utils/account/authenticator\\.py$"
+    },
+    {
       "id": "legal-notices",
       "classification": "mandatory_attribution",
       "rationale": "Preserve the copyright and licence statements supplied by upstream and packaged dependencies.",
@@ -59,6 +94,44 @@
       "classification": "upstream_dependency",
       "rationale": "Kernel module paths and binary build strings retain the upstream ABI suffix for module loading.",
       "path": "^usr/lib/modules/"
+    },
+    {
+      "id": "upstream-copyright-lines",
+      "classification": "mandatory_attribution",
+      "rationale": "Retain explicit upstream copyright statements; this rule is limited to the line containing the notice.",
+      "kind": "^content$",
+      "line_text": "^\\s*(?:#|//|/\\*|\\*)?\\s*Copyright\\b.*\\biXsystems\\b"
+    },
+    {
+      "id": "ai-notice-repository-provenance",
+      "classification": "upstream_dependency",
+      "rationale": "AI-NOTICE repository URLs name the actual source repository, not the appliance product.",
+      "kind": "^content$",
+      "line_text": "^\\s*(?:#|//|\\*)?\\s*AI-NOTICE:Repository=https://github\\.com/(?:pi0n00r|truenas)/[A-Za-z0-9_.-]+\\s*$"
+    },
+    {
+      "id": "netdata-existing-chart-identifiers",
+      "classification": "upstream_dependency",
+      "rationale": "Existing Netdata chart IDs are API keys consumed by reporting; preserve them to retain dashboard metrics and history.",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/reporting/",
+      "token": "^truenas_(?:arcstats|cpu_usage|disk_stats|meminfo)(?:\\.[a-z0-9_]+)*\\.?$"
+    },
+    {
+      "id": "python-module-source-paths",
+      "classification": "upstream_dependency",
+      "rationale": "These exact Python package directory names and import namespaces must agree with the installed dependency APIs. File content remains separately classified.",
+      "kind": "^path$",
+      "path": "^truenas_(?:connect_utils|crypto_utils|api_client|audit_rules|pyos|acme_utils)/",
+      "segment": "^truenas_(?:connect_utils|crypto_utils|api_client|audit_rules|os_pyutils|acme_utils)$"
+    },
+    {
+      "id": "spdk-debian-package-manifest-names",
+      "classification": "upstream_dependency",
+      "rationale": "Debian install and dirs filenames must match package identities used by the build and upgrade dependency graph.",
+      "kind": "^path$",
+      "path": "^truenas_spdk/debian/(?:python3-)?truenas-spdk\\.(?:install|dirs)$",
+      "segment": "^truenas-spdk\\.(?:install|dirs)$"
     }
   ]
 }

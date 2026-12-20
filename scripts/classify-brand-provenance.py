@@ -17,7 +17,7 @@ for rule in rules:
   raise SystemExit("Every allowlist rule needs id, classification, and rationale")
  if rule["classification"] not in ("mandatory_attribution","upstream_dependency"):
   raise SystemExit("Unsupported allowlist classification: "+rule["classification"])
-compiled=[(r,{k:re.compile(v,re.I) for k,v in r.items() if k in ("path","match","context","kind","segment")}) for r in rules]
+compiled=[(r,{k:re.compile(v,re.I) for k,v in r.items() if k in ("path","match","context","kind","segment","token","line_text")}) for r in rules]
 counts=collections.Counter();unresolved=collections.Counter()
 with open(a.out,"w") as out:
  for inv in a.inventory:

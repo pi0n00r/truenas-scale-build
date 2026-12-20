@@ -34,13 +34,21 @@ with open(a.out,"w") as out:
    for m in RX.finditer(data):
     before=data.rfind(b"\n",0,m.start())+1
     line=data.count(b"\n",0,m.start())+1
+    after=data.find(b"\n",m.end())
+    if after < 0: after=len(data)
+    line_text=data[before:min(after,before+512)].decode("utf-8","replace")
+    left=m.start(); right=m.end()
+    while left>0 and re.match(rb"[A-Za-z0-9_.-]",data[left-1:left]): left-=1
+    while right<len(data) and re.match(rb"[A-Za-z0-9_.-]",data[right:right+1]): right+=1
+    token=data[left:right].decode("ascii","replace")
     snippet=data[max(before,m.start()-72):m.end()+72]
     snippet=re.sub(rb"[\x00-\x08\x0b-\x1f\x7f]",b" ",snippet)
-    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"context":snippet.decode("utf-8","replace")})+"\n")
+    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"token":token,"line_text":line_text,"context":snippet.decode("utf-8","replace")})+"\n")
     counts["content_hits"]+=1;found=True
    # UTF-16LE/BE, including binary strings where ASCII-byte search misses the mark.
    for encoding,marker in (("utf16le",b"t\x00r\x00u\x00e\x00n\x00a\x00s\x00"),("utf16be",b"\x00t\x00r\x00u\x00e\x00n\x00a\x00s")):
-    if marker not in data.lower(): continue
+    codec="utf-16-le" if encoding=="utf16le" else "utf-16-be"
+    if not any(brand.encode(codec) in data.lower() for brand in ("truenas","ixsystems","truecommand")): continue
     try: decoded=data.decode("utf-16-le" if encoding=="utf16le" else "utf-16-be","ignore")
     except Exception: continue
     for m in re.finditer(r"truenas|ixsystems|truecommand",decoded,re.I):

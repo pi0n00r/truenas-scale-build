@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "919e0abc06eacfdfea58534b227290a1c17a7b84"
-commit = "919e0abc06eacfdfea58534b227290a1c17a7b84"
+branch = "048b28316969ffbe8109f8b9bcb0f3afefd142b7"
+commit = "048b28316969ffbe8109f8b9bcb0f3afefd142b7"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -104,18 +104,28 @@ modified_paths = [
   "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
   "src/middlewared/middlewared/plugins/account.py",
   "src/middlewared/middlewared/plugins/acme_protocol_/authenticators/ovh.py",
+  "src/middlewared/middlewared/plugins/activedirectory.py",
+  "src/middlewared/middlewared/plugins/activedirectory_/dns.py",
   "src/middlewared/middlewared/plugins/alert.py",
   "src/middlewared/middlewared/plugins/apps/ix_apps/query.py",
   "src/middlewared/middlewared/plugins/apps/schema_normalization.py",
   "src/middlewared/middlewared/plugins/apps/upgrade.py",
   "src/middlewared/middlewared/plugins/apps_images/images.py",
   "src/middlewared/middlewared/plugins/audit/backend.py",
+  "src/middlewared/middlewared/plugins/auth.py",
+  "src/middlewared/middlewared/plugins/auth_/authenticate.py",
+  "src/middlewared/middlewared/plugins/catalog/apps_util.py",
   "src/middlewared/middlewared/plugins/catalog/update.py",
   "src/middlewared/middlewared/plugins/catalog/utils.py",
   "src/middlewared/middlewared/plugins/config.py",
   "src/middlewared/middlewared/plugins/datastore/connection.py",
   "src/middlewared/middlewared/plugins/datastore/read.py",
   "src/middlewared/middlewared/plugins/datastore/util.py",
+  "src/middlewared/middlewared/plugins/directoryservices_/activedirectory_health_mixin.py",
+  "src/middlewared/middlewared/plugins/directoryservices_/activedirectory_join_mixin.py",
+  "src/middlewared/middlewared/plugins/directoryservices_/ipa_join_mixin.py",
+  "src/middlewared/middlewared/plugins/directoryservices_/join.py",
+  "src/middlewared/middlewared/plugins/directoryservices_/kerberos_health_mixin.py",
   "src/middlewared/middlewared/plugins/disk.py",
   "src/middlewared/middlewared/plugins/disk_/sync.py",
   "src/middlewared/middlewared/plugins/docker/backup.py",
@@ -162,6 +172,11 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/fc/fc.py",
   "src/middlewared/middlewared/plugins/fc/fc_host.py",
   "src/middlewared/middlewared/plugins/fcport.py",
+  "src/middlewared/middlewared/plugins/filesystem.py",
+  "src/middlewared/middlewared/plugins/filesystem_/acl.py",
+  "src/middlewared/middlewared/plugins/filesystem_/perm_check.py",
+  "src/middlewared/middlewared/plugins/hardware/virt_detection.py",
+  "src/middlewared/middlewared/plugins/idmap.py",
   "src/middlewared/middlewared/plugins/interface/internal_ifaces.py",
   "src/middlewared/middlewared/plugins/ipmi_/sensors.py",
   "src/middlewared/middlewared/plugins/iscsi_/extents.py",
@@ -185,8 +200,10 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/kubernetes_to_docker/trigger_migration.py",
   "src/middlewared/middlewared/plugins/kubernetes_to_docker/utils.py",
   "src/middlewared/middlewared/plugins/kubernetes_to_docker/yaml.py",
+  "src/middlewared/middlewared/plugins/ldap.py",
   "src/middlewared/middlewared/plugins/mail.py",
   "src/middlewared/middlewared/plugins/mail_envelope.py",
+  "src/middlewared/middlewared/plugins/network.py",
   "src/middlewared/middlewared/plugins/nfs.py",
   "src/middlewared/middlewared/plugins/nvmet/__init__.py",
   "src/middlewared/middlewared/plugins/nvmet/constants.py",
@@ -221,6 +238,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/smb_/util_passdb.py",
   "src/middlewared/middlewared/plugins/smb_/util_smbconf.py",
   "src/middlewared/middlewared/plugins/supporter.py",
+  "src/middlewared/middlewared/plugins/system/globalid.py",
   "src/middlewared/middlewared/plugins/system/identity.py",
   "src/middlewared/middlewared/plugins/system/info.py",
   "src/middlewared/middlewared/plugins/system/product.py",
