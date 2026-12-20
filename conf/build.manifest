@@ -344,6 +344,9 @@ additional-packages:
 - name: intel-gpu-tools
   comment: requested by community (NAS-130356)
   install_recommends: false
+- name: unrar-free
+  comment: GPL-2+ RAR extractor from Debian main
+  install_recommends: false
 
 #
 # List of additional packages installed into TrueNAS SCALE ISO file
