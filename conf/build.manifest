@@ -18,14 +18,14 @@ apt-repos:
   url: debian/
   key: /usr/share/keyrings/debian-archive-keyring.gpg
   distribution: trixie
-  components: "main contrib non-free non-free-firmware"
+  components: "main contrib non-free-firmware"
   additional:
   - url: https://security.debian.org/debian-security/
     distribution: trixie-security
-    component: "main contrib non-free non-free-firmware"
+    component: "main contrib non-free-firmware"
   - url: debian/
     distribution: trixie-backports
-    component: "main contrib non-free non-free-firmware"
+    component: "main contrib non-free-firmware"
   - url: https://apt.sys.truenas.net/halfmoon/nightlies/debian-debug/
     distribution: trixie-debug
     component: main
@@ -343,9 +343,6 @@ additional-packages:
   install_recommends: false
 - name: intel-gpu-tools
   comment: requested by community (NAS-130356)
-  install_recommends: false
-- name: p7zip-rar
-  comment: requested by community (NAS-131306) https://forums.truenas.com/t/accepted-add-unrar-7zip-to-truenas-scale/10075
   install_recommends: false
 
 #
