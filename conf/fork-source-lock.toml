@@ -295,8 +295,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "dc4b9ad1dcaef48a5ef10e3683b59d7748ec7fc8"
-commit = "dc4b9ad1dcaef48a5ef10e3683b59d7748ec7fc8"
+branch = "40ce8c9fcad54a87f034125bfb901f367effc0fe"
+commit = "40ce8c9fcad54a87f034125bfb901f367effc0fe"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -608,6 +608,7 @@ modified_paths = [
   "src/app/pages/system/update/components/train-card/train-card.component.html",
   "src/app/pages/system/update/components/train-card/train-card.component.spec.ts",
   "src/app/pages/system/update/components/train-card/train-card.component.ts",
+  "src/app/pages/system/update/components/train-info-card/train-info-card.component.html",
   "src/app/pages/system/update/services/train.service.ts",
   "src/app/services/error-handler.service.ts",
   "src/app/services/iscsi.service.ts",
