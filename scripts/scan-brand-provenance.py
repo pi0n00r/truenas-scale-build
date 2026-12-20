@@ -16,7 +16,10 @@ a=P.parse_args()
 root=Path(a.root)
 counts={"files":0,"hit_files":0,"content_hits":0,"name_hits":0,"unreadable":0,"symlinks":0}
 with open(a.out,"w") as out:
- for base, dirs, files in os.walk(root,followlinks=False):
+ def walk_error(error):
+  out.write(json.dumps({"path":os.path.relpath(error.filename,root),"kind":"error","error":str(error)})+"\n")
+  counts["unreadable"]+=1
+ for base, dirs, files in os.walk(root,followlinks=False,onerror=walk_error):
   if a.exclude_git: dirs[:]=[d for d in dirs if d!=".git"]
   links=[d for d in dirs if (Path(base)/d).is_symlink()]
   for name in files+links:
