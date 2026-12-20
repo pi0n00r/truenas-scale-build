@@ -295,8 +295,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "ee3ecfc01d793806b9c68c86e5497ff7a9845686"
-commit = "ee3ecfc01d793806b9c68c86e5497ff7a9845686"
+branch = "d0bbca6c6fedee5309e68e710a56befb43b1f4e9"
+commit = "d0bbca6c6fedee5309e68e710a56befb43b1f4e9"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "debian/control",
@@ -329,11 +329,13 @@ modified_paths = [
   "src/app/helptext/sharing/smb/smb.ts",
   "src/app/helptext/storage/volumes/datasets/dataset-acl.ts",
   "src/app/helptext/storage/volumes/datasets/dataset-form.ts",
+  "src/app/helptext/storage/volumes/manager/manager.ts",
   "src/app/helptext/storage/volumes/volume-list.ts",
   "src/app/helptext/system/failover.ts",
   "src/app/helptext/system/general.ts",
   "src/app/helptext/system/support.ts",
   "src/app/helptext/system/update.ts",
+  "src/app/helptext/topbar.ts",
   "src/app/helptext/vm/devices/device-add-edit.ts",
   "src/app/interfaces/api/api-call-directory.interface.ts",
   "src/app/interfaces/nvme-of.interface.ts",
@@ -394,6 +396,7 @@ modified_paths = [
   "src/app/modules/layout/topbar/topbar.component.scss",
   "src/app/modules/layout/topbar/truenas-logo/truenas-logo.component.spec.ts",
   "src/app/modules/layout/topbar/truenas-logo/truenas-logo.component.ts",
+  "src/app/modules/layout/topbar/user-menu/user-menu.component.html",
   "src/app/modules/theme/theme.constants.ts",
   "src/app/modules/translate/translate.helper.ts",
   "src/app/modules/truecommand/components/truecommand-status-modal/truecommand-status-modal.component.html",
@@ -401,6 +404,10 @@ modified_paths = [
   "src/app/modules/truecommand/truecommand-button.component.spec.ts",
   "src/app/modules/truenas-connect/components/truenas-connect-modal/truenas-connect-modal.component.html",
   "src/app/modules/truenas-connect/truenas-connect-button.component.html",
+  "src/app/modules/use-enterprise-marketing-link/use-enterprise-marketing-link.component.html",
+  "src/app/modules/use-enterprise-marketing-link/use-enterprise-marketing-link.component.scss",
+  "src/app/modules/use-enterprise-marketing-link/use-enterprise-marketing-link.component.spec.ts",
+  "src/app/modules/use-enterprise-marketing-link/use-enterprise-marketing-link.component.ts",
   "src/app/pages/apps/components/app-detail-view/app-details-header/app-details-header.component.ts",
   "src/app/pages/apps/components/catalog-settings/apps-settings.component.html",
   "src/app/pages/apps/components/catalog-settings/apps-settings.component.spec.ts",
@@ -621,6 +628,7 @@ modified_paths = [
   "src/app/pages/system/general-settings/localization/localization-form/localization-form.component.html",
   "src/app/pages/system/general-settings/localization/localization-form/localization-form.component.ts",
   "src/app/pages/system/general-settings/support/eula/eula.component.html",
+  "src/app/pages/system/general-settings/support/proactive/proactive.component.html",
   "src/app/pages/system/general-settings/support/set-production-status-dialog/set-production-status-dialog.component.html",
   "src/app/pages/system/general-settings/support/set-production-status-dialog/set-production-status-dialog.component.spec.ts",
   "src/app/pages/system/general-settings/support/set-production-status-dialog/set-production-status-dialog.component.ts",
