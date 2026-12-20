@@ -104,7 +104,7 @@ sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv 
 
 Build on an isolated host with enough additional space for the source checkouts
 and package cache. The current build version defaults to
-`26.2.3-GoldenGate`.
+`26.2.4-GoldenGate`.
 
 ```sh
 make checkout
