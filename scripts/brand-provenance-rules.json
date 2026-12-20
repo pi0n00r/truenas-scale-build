@@ -6218,6 +6218,24 @@
       "path": "^truenas/src/middlewared/middlewared/plugins/keychain\\.py$",
       "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ It\\ creates\\ an\\ `SSH_CREDENTIALS`\\ credential\\ with\\ specified\\ `name`\\ that\\ can\\ be\\ used\\ to\\ connect\\ to\\ a\\ geNASis\\ or\\ compatible\\ TrueNAS\\ system$",
       "sha256": "^f8f5ec59a10c51d4282ed07e3d9fb8d9838d8bedadeec7269f30331c1b02dbb6$"
+    },
+    {
+      "id": "replication-key-location-protocol-0",
+      "classification": "upstream_dependency",
+      "rationale": "Existing $TrueNAS key-location protocol value is shared by middleware, UI and stored replication tasks; only diagnostic wording changed.",
+      "kind": "^content$",
+      "path": "^zettarepl/zettarepl/transport/encryption_context\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ if\\ self\\.replication_process\\.encryption\\.key_location\\ ==\\ \"\\$TrueNAS\":$",
+      "sha256": "^57bf9a499067a9e60bb1c057e3f89cb809315103e07d72ae12b45ab7f6c3907f$"
+    },
+    {
+      "id": "replication-key-location-protocol-1",
+      "classification": "upstream_dependency",
+      "rationale": "Existing $TrueNAS key-location protocol value is shared by middleware, UI and stored replication tasks; only diagnostic wording changed.",
+      "kind": "^content$",
+      "path": "^zettarepl/zettarepl/transport/encryption_context\\.py$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.replication_process\\.encryption\\.key_location\\ ==\\ \"\\$TrueNAS\"\\ and$",
+      "sha256": "^57bf9a499067a9e60bb1c057e3f89cb809315103e07d72ae12b45ab7f6c3907f$"
     }
   ]
 }
