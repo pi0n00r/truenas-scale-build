@@ -675,7 +675,7 @@ sources:
     - "yarn install --frozen-lockfile --network-timeout 100000"
     - "tar cvzf node_files.tgz node_modules/"
     - "rm -rf node_modules"
-  branch: 19f5e33e5c4d4d86b2ec4180a8ef80e2d2289b1a
+  branch: 3e969b4d2c7439c8d29536c0155bcf6b90cb9311
 
 - name: sedutil
   repo: https://github.com/truenas/sedutil
@@ -727,7 +727,7 @@ sources:
   branch: 7cbf629fd078a930633176d408de36e4dd8afc59
 - name: truenas
   repo: https://github.com/pi0n00r/truenas-middleware
-  branch: c1f0c5465a921482eefe37a343094f2371b676d4
+  branch: b5856b8746c603889e1335ba4e72d288c228347d
   subdir: debian
   subpackages:
     - name: middlewared
@@ -746,8 +746,8 @@ sources:
   repo: https://github.com/truenas/truenas_verify
   branch: 14f4a451a9c96a1e4fc50036c61ee221530df97b
 - name: midcli
-  repo: https://github.com/truenas/midcli
-  branch: 94cb9fe342fc4ef0af03e15c4e9438ad18fb673a
+  repo: https://github.com/pi0n00r/genasis-midcli
+  branch: 3c4a2a88a426a2d75b13d0e1b08a7a7222776dfa
 - name: grub2
   repo: https://github.com/pi0n00r/grub2
   branch: d1f5c43c9c8b548e2d3c740f2ecdb98f1a0e77ba

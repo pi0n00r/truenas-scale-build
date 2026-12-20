@@ -454,6 +454,94 @@
       "kind": "^content$",
       "path": "^truenas_webui/src/app/pages/data\\-protection/replication/replication\\-form/sections/target\\-section/target\\-section\\.component\\.ts$",
       "sha256": "^54064bfcb97fd4ea639f247c3863b74fb0156435d58299a94b66a47c0bd59bb5$"
+    },
+    {
+      "id": "upstream-debian-maintainer-attribution",
+      "classification": "mandatory_attribution",
+      "path": ".*/debian/(?:debian/)?(?:control|changelog)$",
+      "kind": "^content$",
+      "line_text": "^\\s*(?:Maintainer: iX Engineering <dev@ixsystems.net>|-- iX Engineering <dev@ixsystems.net>).*$",
+      "rationale": "Preserved upstream package maintainer and changelog authorship."
+    },
+    {
+      "id": "api-documentation-author",
+      "classification": "mandatory_attribution",
+      "path": "^truenas/src/middlewared_docs/docs/conf.py$",
+      "kind": "^content$",
+      "line_text": "^author = \"iXsystems, Inc. dba TrueNAS\"$",
+      "rationale": "Preserved original API documentation author attribution."
+    },
+    {
+      "id": "motd-upstream-attribution",
+      "classification": "mandatory_attribution",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/motd.mako$",
+      "kind": "^content$",
+      "line_text": "^\\s*Includes software \u00a9 iXsystems, Inc. and other contributors\\.$",
+      "rationale": "Required attribution beneath the geNASis product identity."
+    },
+    {
+      "id": "legacy-motd-replacement-trigger",
+      "classification": "upstream_dependency",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/motd.mako$",
+      "kind": "^content$",
+      "line_text": "^\\s*if motd == 'Welcome to TrueNAS':$",
+      "rationale": "Exact legacy value recognized to replace an inherited default; not emitted as the new greeting."
+    },
+    {
+      "id": "systemd-appliance-target-contract",
+      "classification": "upstream_dependency",
+      "path": "^truenas/debian/debian/.*$",
+      "kind": "^content$",
+      "line_text": "^(?:WantedBy=truenas.target|systemctl set-default truenas.target)$",
+      "rationale": "Existing systemd target identity is retained for service dependencies and upgrades."
+    },
+    {
+      "id": "netdata-module-enablement-contract",
+      "classification": "upstream_dependency",
+      "path": "^truenas/src/freenas/usr/lib/netdata/conf.d/python.d.conf$",
+      "kind": "^content$",
+      "line_text": "^truenas_(?:arcstats|cpu_usage|disk_stats|meminfo): yes$",
+      "rationale": "Module keys must match installed chart filenames and existing chart history."
+    },
+    {
+      "id": "hardware-link-firmware-match",
+      "classification": "upstream_dependency",
+      "path": "^truenas/src/freenas/usr/lib/systemd/network/[^/]+\\.link$",
+      "kind": "^content$",
+      "line_text": "^Firmware=smbios-field\\(product_name \\$= \"TRUENAS-F\\*\"\\)$",
+      "rationale": "Real appliance DMI product match; replacing it would break model-specific network naming."
+    },
+    {
+      "id": "legacy-core-boot-label",
+      "classification": "upstream_dependency",
+      "path": "^truenas/(?:debian/debian/ix-boot-core.service|src/freenas/etc/grub.d/(?:09_truenas_freebsd|10_truenas_linux))$",
+      "kind": "^content$",
+      "line_text": "^\\s*(?:Description=Reboot to TrueNAS core|menuentry \"TrueNAS CORE\".*|linux_entry \"TrueNAS CORE\".*)$",
+      "rationale": "Labels explicitly identify the retained older TrueNAS CORE boot environment, not this geNASis installation."
+    },
+    {
+      "id": "reviewed-wire-interface-true-command-config.interface.ts",
+      "classification": "upstream_dependency",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/true\\-command\\-config\\.interface\\.ts$",
+      "sha256": "^ed76246d2c762f6707fca7c8ac59140b999a4963e77c1717ba6f2cfeeb813d53$",
+      "rationale": "Reviewed declaration-only external management service response/request interfaces; fields and type names preserve the API contract, with no display text. File hash binds this exception."
+    },
+    {
+      "id": "reviewed-wire-interface-truenas-connect-config.interface.ts",
+      "classification": "upstream_dependency",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/truenas\\-connect\\-config\\.interface\\.ts$",
+      "sha256": "^e714db4b1f3e9bbfbcbc574f91e9517a85b27ab16297740ad6c3265334e2d154$",
+      "rationale": "Reviewed declaration-only external management service response/request interfaces; fields and type names preserve the API contract, with no display text. File hash binds this exception."
+    },
+    {
+      "id": "reviewed-wire-interface-truenas-connect.interface.ts",
+      "classification": "upstream_dependency",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/truenas\\-connect\\.interface\\.ts$",
+      "sha256": "^ac38b22d8b7f215c856ee6c75dee75ecab0ea7035a1d8d540aabbd0e477b6900$",
+      "rationale": "Reviewed declaration-only external management service response/request interfaces; fields and type names preserve the API contract, with no display text. File hash binds this exception."
     }
   ]
 }
