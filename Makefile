@@ -48,6 +48,7 @@ check_25_04_surface_parity:
 
 iso: check_vendor_payload check_middleware_notice_boundary check_25_04_surface_parity check verify_source_revisions
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build iso
+	@./scripts/audit-iso-branding.sh tmp/release/TrueNAS-SCALE-${TRUENAS_VERSION}.iso
 verify_fork_payload: check
 	@./venv-${COMMIT_HASH}/bin/python3 scripts/verify-fork-payload.py
 
