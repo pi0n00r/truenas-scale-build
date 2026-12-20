@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "183c8fa41e90cb5c09aa32f93e63cf646e1fdbb0"
-commit = "183c8fa41e90cb5c09aa32f93e63cf646e1fdbb0"
+branch = "51cdc918e8061ff04953a26fda67e825f9a7595e"
+commit = "51cdc918e8061ff04953a26fda67e825f9a7595e"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
