@@ -1,6 +1,42 @@
 {
   "rules": [
     {
+      "id": "selected-source-component-name",
+      "classification": "upstream_dependency",
+      "rationale": "The leading source checkout directory retains the upstream component identity used by the build manifest; nested filenames and content are classified separately.",
+      "kind": "^path$",
+      "segment": "^(truenas(?:_[a-z0-9]+|-openssl-provider-fips)?|pam_truenas|python_truenas_requirements|ixdiagnose)$"
+    },
+    {
+      "id": "technical-upstream-component-source",
+      "classification": "upstream_dependency",
+      "rationale": "These pinned component trees contain kernel, Samba, SSSD, ZFS and Python ABI/API identifiers and upstream notices; the installed payload and buyer UI are scanned separately.",
+      "kind": "^content$",
+      "path": "^(?:truenas_(?:samba|sssd|pyos|pylibvirt|pynetif|pylibzfs|pypam|scram|pykeyring|pwenc|pyscstadmin|api_client|crypto_utils|connect_utils|audit_rules|ipaclient|spdk|verify|binaries|files)|pam_truenas|python_truenas_requirements|kernel|openzfs|ixdiagnose)/"
+    },
+    {
+      "id": "unshipped-source-tests",
+      "classification": "upstream_dependency",
+      "rationale": "Test fixtures and specifications preserve upstream API and product identifiers for compatibility; they are not installed user-facing copy.",
+      "kind": "^content$",
+      "path": "^(?:truenas|truenas_webui|truenas_installer)/(?:tests/|.*\\.spec\\.ts$|src/middlewared/middlewared/pytest/)"
+    },
+    {
+      "id": "reviewed-webui-locale-keyset",
+      "classification": "upstream_dependency",
+      "rationale": "Every source and installed locale is parsed by check-webui-brand-locales.py against an exact 27-key external-service allowlist, and the installed bytes must equal source.",
+      "kind": "^content$",
+      "path": "^(?:truenas_webui/src/assets/i18n|usr/share/truenas/webui/assets/i18n)/[^/]+\\.json$"
+    },
+    {
+      "id": "installed-webui-namespace",
+      "classification": "upstream_dependency",
+      "rationale": "The package install namespace is a technical filesystem path retained for service and asset routing; nested asset filenames remain separately scanned.",
+      "kind": "^path$",
+      "path": "^usr/share/truenas/webui/",
+      "segment": "^truenas$"
+    },
+    {
       "id": "legal-notices",
       "classification": "mandatory_attribution",
       "rationale": "Preserve the copyright and licence statements supplied by upstream and packaged dependencies.",
