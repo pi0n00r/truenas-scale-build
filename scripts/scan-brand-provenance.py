@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+# AI-NOTICE:Schema-Version=0.1
+# AI-NOTICE:Copyright-Holder=Transcend Spectrum Inc.
+# AI-NOTICE:License=GPL-3.0-only
+# AI-NOTICE:Project=genasis
+"""Inventory case-insensitive inherited brands in names and bytes, including binary strings."""
+import argparse, json, os, re, sys
+from pathlib import Path
+RX = re.compile(rb"truenas|ixsystems|truecommand", re.I)
+NAME = re.compile(r"truenas|ixsystems|truecommand", re.I)
+P = argparse.ArgumentParser()
+P.add_argument("root")
+P.add_argument("--out", required=True)
+P.add_argument("--exclude-git", action="store_true")
+a=P.parse_args()
+root=Path(a.root)
+counts={"files":0,"hit_files":0,"content_hits":0,"name_hits":0,"unreadable":0}
+with open(a.out,"w") as out:
+ for base, dirs, files in os.walk(root,followlinks=False):
+  if a.exclude_git: dirs[:]=[d for d in dirs if d!=".git"]
+  for name in files:
+   path=Path(base)/name
+   if path.is_symlink() or not path.is_file(): continue
+   rel=str(path.relative_to(root)); counts["files"]+=1; found=False
+   if NAME.search(rel):
+    out.write(json.dumps({"path":rel,"kind":"path","match":NAME.search(rel).group()})+"\n")
+    counts["name_hits"]+=1;found=True
+   try:
+    with path.open("rb") as f:
+     data=f.read()
+   except (OSError,PermissionError) as e:
+    out.write(json.dumps({"path":rel,"kind":"error","error":str(e)})+"\n")
+    counts["unreadable"]+=1;continue
+   for m in RX.finditer(data):
+    before=data.rfind(b"\n",0,m.start())+1
+    line=data.count(b"\n",0,m.start())+1
+    snippet=data[max(before,m.start()-72):m.end()+72]
+    snippet=re.sub(rb"[\x00-\x08\x0b-\x1f\x7f]",b" ",snippet)
+    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"context":snippet.decode("utf-8","replace")})+"\n")
+    counts["content_hits"]+=1;found=True
+   # UTF-16LE/BE, including binary strings where ASCII-byte search misses the mark.
+   for encoding,marker in (("utf16le",b"t\x00r\x00u\x00e\x00n\x00a\x00s\x00"),("utf16be",b"\x00t\x00r\x00u\x00e\x00n\x00a\x00s")):
+    if marker not in data.lower(): continue
+    try: decoded=data.decode("utf-16-le" if encoding=="utf16le" else "utf-16-be","ignore")
+    except Exception: continue
+    for m in re.finditer(r"truenas|ixsystems|truecommand",decoded,re.I):
+     out.write(json.dumps({"path":rel,"kind":encoding,"match":m.group(),"context":decoded[max(0,m.start()-72):m.end()+72]})+"\n")
+     counts["content_hits"]+=1;found=True
+   if found: counts["hit_files"]+=1
+print(json.dumps(counts,sort_keys=True))
+if counts["unreadable"]:sys.exit(2)

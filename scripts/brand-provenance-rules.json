@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "legal-notices",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserve the copyright and licence statements supplied by upstream and packaged dependencies.",
+      "path": "(^|/)(LICENSE(\\.|$)|LICEN[CS]E(\\.|$)|COPYING(\\.|$)|NOTICE(\\.|$)|copyright$|3D_PARTY_LICENSES(\\.|$))"
+    },
+    {
+      "id": "upstream-package-records",
+      "classification": "upstream_dependency",
+      "rationale": "Installed dpkg file manifests and checksums must retain exact upstream package and ABI paths; they are machine metadata, not product copy.",
+      "path": "^var/lib/dpkg/info/.*\\.(list|md5sums)$"
+    },
+    {
+      "id": "rootfs-file-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "The rootfs mtree records exact installed paths for update and integrity compatibility.",
+      "path": "^conf/rootfs\\.mtree$"
+    },
+    {
+      "id": "kernel-module-abi",
+      "classification": "upstream_dependency",
+      "rationale": "Kernel module paths and binary build strings retain the upstream ABI suffix for module loading.",
+      "path": "^usr/lib/modules/"
+    }
+  ]
+}
