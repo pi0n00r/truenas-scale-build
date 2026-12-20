@@ -6,11 +6,12 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "e6eb01c3112d5d8bce1a19cd33b62f8c52fc610c"
-commit = "e6eb01c3112d5d8bce1a19cd33b62f8c52fc610c"
+branch = "7e591c7fe79bfa96a8432e5f6917d18c72194949"
+commit = "7e591c7fe79bfa96a8432e5f6917d18c72194949"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
+  "README.md",
   "debian/debian/control",
   "debian/debian/copyright",
   "debian/debian/ix-cgroups.service",
@@ -87,15 +88,25 @@ modified_paths = [
   "src/middlewared/middlewared/api/base/types/network.py",
   "src/middlewared/middlewared/api/base/types/nvmet.py",
   "src/middlewared/middlewared/api/v25_04_0/__init__.py",
+  "src/middlewared/middlewared/api/v25_04_0/boot_environments.py",
   "src/middlewared/middlewared/api/v25_04_0/failover_reboot.py",
+  "src/middlewared/middlewared/api/v25_04_0/group.py",
   "src/middlewared/middlewared/api/v25_04_0/k8s_to_docker.py",
+  "src/middlewared/middlewared/api/v25_04_0/smb.py",
+  "src/middlewared/middlewared/api/v25_04_0/user.py",
   "src/middlewared/middlewared/api/v25_04_1/__init__.py",
+  "src/middlewared/middlewared/api/v25_04_1/boot_environments.py",
   "src/middlewared/middlewared/api/v25_04_1/failover_reboot.py",
+  "src/middlewared/middlewared/api/v25_04_1/group.py",
   "src/middlewared/middlewared/api/v25_04_1/k8s_to_docker.py",
+  "src/middlewared/middlewared/api/v25_04_1/smb.py",
+  "src/middlewared/middlewared/api/v25_04_1/user.py",
   "src/middlewared/middlewared/api/v25_04_2/__init__.py",
+  "src/middlewared/middlewared/api/v25_04_2/boot_environments.py",
   "src/middlewared/middlewared/api/v25_04_2/docker.py",
   "src/middlewared/middlewared/api/v25_04_2/enclosure_set_slot_status.py",
   "src/middlewared/middlewared/api/v25_04_2/failover_reboot.py",
+  "src/middlewared/middlewared/api/v25_04_2/group.py",
   "src/middlewared/middlewared/api/v25_04_2/k8s_to_docker.py",
   "src/middlewared/middlewared/api/v25_04_2/nvmet_global.py",
   "src/middlewared/middlewared/api/v25_04_2/nvmet_host.py",
@@ -105,6 +116,8 @@ modified_paths = [
   "src/middlewared/middlewared/api/v25_04_2/nvmet_port_subsys.py",
   "src/middlewared/middlewared/api/v25_04_2/nvmet_subsys.py",
   "src/middlewared/middlewared/api/v25_04_2/rdma.py",
+  "src/middlewared/middlewared/api/v25_04_2/smb.py",
+  "src/middlewared/middlewared/api/v25_04_2/user.py",
   "src/middlewared/middlewared/api/v25_04_2/vm.py",
   "src/middlewared/middlewared/api/v25_04_2/webui_main_dashboard.py",
   "src/middlewared/middlewared/apps/webshell_app.py",
@@ -332,10 +345,11 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "49e5002a454673f80f97356696dc9a2397131509"
-commit = "49e5002a454673f80f97356696dc9a2397131509"
+branch = "f81fa0ccfce881a279fd7b44a5edcc6e0dc074da"
+commit = "f81fa0ccfce881a279fd7b44a5edcc6e0dc074da"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
+  "README.md",
   "debian/control",
   "scripts/ui/environment.ts.template",
   "src/app/app.component.ts",

@@ -163,6 +163,266 @@
       "rationale": "Reviewed enum defines the separate TrueNAS Connect service status and its messages, not the geNASis appliance identity.",
       "kind": "^content$",
       "path": "^truenas_webui/src/app/enums/truenas-connect-status\\.enum\\.ts$"
+    },
+    {
+      "id": "ai-notice-component-project",
+      "classification": "upstream_dependency",
+      "rationale": "AI-NOTICE project metadata records the repository component identity rather than the product display name.",
+      "kind": "^content$",
+      "line_text": "^\\s*(?:#|//|--|\\*)?\\s*AI-NOTICE:Project=(?:truenas-middleware|truenas-webui|truenas-scale-build|truenas-installer)\\s*$"
+    },
+    {
+      "id": "retained-account-and-auth-identities",
+      "classification": "upstream_dependency",
+      "rationale": "Existing account names, key storage identifiers and authentication enum values are persisted compatibility contracts; changing them would break upgrades and login.",
+      "kind": "^content$",
+      "token": "^(?:truenas_admin|truenas_admin_authorized_keys|TRUENAS_NODE|TRUENAS_ADMIN_KEYS_UPLOADED|truenas_readonly_administrators|truenas_sharing_administrators)$"
+    },
+    {
+      "id": "source-package-identities",
+      "classification": "upstream_dependency",
+      "rationale": "These exact names identify retained Debian/Python packages or source repositories. Their human-readable product descriptions are classified independently.",
+      "kind": "^content$",
+      "token": "^(?:truenas-middleware|truenas-webui|truenas-files|truenas-installer|truenas-openssl-provider-fips|truenas_api_client|truenas_verify)$"
+    },
+    {
+      "id": "debian-package-rule-filenames",
+      "classification": "upstream_dependency",
+      "rationale": "Debian helper filenames must match their declared package names; only filenames are covered, not package descriptions or scripts.",
+      "kind": "^path$",
+      "path": "^[^/]+/(?:debian/|src/[^/]+/debian/)",
+      "segment": "^truenas-[a-z0-9-]+\\.(?:install|dirs|links|manpages|lintian[-_]overrides|postinst|postrm|preinst|prerm|examples|docs|maintscript|logrotate|symbols|sssd\\.default|sssd\\.init|smbd\\.init|nmbd\\.init|init|tmpfiles)$"
+    },
+    {
+      "id": "retained-snmp-mib-contract",
+      "classification": "upstream_dependency",
+      "rationale": "The existing TRUENAS-MIB module and trueNas SNMP object names identify vendor OIDs used by external monitoring clients; preserving them maintains compatibility.",
+      "kind": "^content$",
+      "path": "^truenas/src/freenas/usr/local/(?:bin/snmp-agent\\.py|share/(?:snmp|pysnmp)/mibs/TRUENAS-MIB\\.(?:py|txt))$",
+      "token": "^(?:TRUENAS-MIB|trueNas|TrueNAS)$"
+    },
+    {
+      "id": "reviewed-ui-wire-api",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed API declarations retain existing method names and external service types for wire compatibility. A file content change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/interfaces/api/api-call-directory\\.interface\\.ts$",
+      "sha256": "^4fa78ca6334551d9f1f31cbe5654bdb91399f01511d5ac013e580aba77127beb$"
+    },
+    {
+      "id": "reviewed-external-services-help",
+      "classification": "upstream_dependency",
+      "rationale": "All inherited brand mentions in this exact file describe the separately named TrueCommand/Connect services and their external account portal. A file content change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/helptext/topbar\\.ts$",
+      "sha256": "^adeae6f696d187ab2c6af60a2dddade8120adbcbb405c50f2039d90112387c3a$"
+    },
+    {
+      "id": "reviewed-external-services-roles",
+      "classification": "upstream_dependency",
+      "rationale": "Brand mentions identify roles for the separately named TrueCommand/Connect integrations; role strings are authorization contracts. A file content change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas_webui/src/app/enums/role\\.enum\\.ts$",
+      "sha256": "^62ebd93cf7d792677ccf32e93d3579937a30733690f5e2c4beb1fbc1819c60b2$"
+    },
+    {
+      "id": "historical-upstream-doc-05b35d98b158ccbe",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/accounts/implementation\\.rst$",
+      "sha256": "^05b35d98b158ccbe64bec8b8395e2e9110497749276566b92d604d047e46cc1a$"
+    },
+    {
+      "id": "historical-upstream-doc-4f9cf22b8c0423a7",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/audit/implementation\\.rst$",
+      "sha256": "^4f9cf22b8c0423a72f5c8215a6b3cc23ce58155c62a6aae47947c0087fd3bdba$"
+    },
+    {
+      "id": "historical-upstream-doc-c20d43f783cd48b2",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/build/custom\\.rst$",
+      "sha256": "^c20d43f783cd48b296435cf074f997b7d4da71ebe8badee274afbf6ceee6f59a$"
+    },
+    {
+      "id": "historical-upstream-doc-8636beddde856783",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/conf\\.py$",
+      "sha256": "^8636beddde8567835569a7919f1dc9206176426cd43975533e107b839a73607b$"
+    },
+    {
+      "id": "historical-upstream-doc-74e8e7e05caae0f1",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/database/index\\.rst$",
+      "sha256": "^74e8e7e05caae0f12ce6e68d321c3f4ff89d9c17d91b056acf1cb4930daffb0e$"
+    },
+    {
+      "id": "historical-upstream-doc-b0ba2ea71d02e674",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/database/migrations\\.rst$",
+      "sha256": "^b0ba2ea71d02e6740b47c9edbbaf5d4c62b5846715bee8c1c0062e79d9896675$"
+    },
+    {
+      "id": "historical-upstream-doc-caa56ac99121d28c",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/database/sqlalchemy\\.rst$",
+      "sha256": "^caa56ac99121d28c1cc46c9bcdbd0ea51556cc7253f746e162a7a6a565ec192e$"
+    },
+    {
+      "id": "historical-upstream-doc-9d783a86b5bdd1ff",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/dev\\-workspace/ssh\\-host\\-keys\\.rst$",
+      "sha256": "^9d783a86b5bdd1ffb02c4569c9526c33a5eab4d72144e1751a01d7d97ce21e38$"
+    },
+    {
+      "id": "historical-upstream-doc-6f1ec031eef3b3f8",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/external\\-services/index\\.rst$",
+      "sha256": "^6f1ec031eef3b3f86dac1d25a93b582a5061aa0e507a4fb16ca40cae71f2ee0a$"
+    },
+    {
+      "id": "historical-upstream-doc-abf8a618d1960b5f",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/index\\.rst$",
+      "sha256": "^abf8a618d1960b5f53aadaea601dc81b2c1fc6426135213bd2ed1cd7507cb525$"
+    },
+    {
+      "id": "historical-upstream-doc-3fd23dd733a383ce",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/middleware/audit\\.rst$",
+      "sha256": "^3fd23dd733a383ce001086dce807e98a1a6b8e3ae9fe78d4624be02a47a837b4$"
+    },
+    {
+      "id": "historical-upstream-doc-6ebb019609cecac6",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/middleware/development\\.rst$",
+      "sha256": "^6ebb019609cecac6c8553c4c5f57111cc50aefc6d3f3d924ec2b839b97f52922$"
+    },
+    {
+      "id": "historical-upstream-doc-ade882674f6c00bc",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/middleware/jobs\\.rst$",
+      "sha256": "^ade882674f6c00bc58ce619662a10bd04ed31826c75213a392bd59425e6fdc51$"
+    },
+    {
+      "id": "historical-upstream-doc-08bd99cf99fb0ac5",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/middleware/plugins/cloudsync\\.rst$",
+      "sha256": "^08bd99cf99fb0ac5d41296f066885bd3c7c230151bf8a1275babcefb148f0884$"
+    },
+    {
+      "id": "historical-upstream-doc-a4949189f2cfe171",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/middleware/session\\.rst$",
+      "sha256": "^a4949189f2cfe171eac1d2a129f8a2c326792f33d042c27166202df05bce252c$"
+    },
+    {
+      "id": "historical-upstream-doc-5656ae7063cf8dc3",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/middleware/state\\.rst$",
+      "sha256": "^5656ae7063cf8dc31c98bed3ca5cef1f944bd84bd30abcdd1a99b612ffa81520$"
+    },
+    {
+      "id": "historical-upstream-doc-0f4cd34cf34f4a64",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/os/boot\\-cd\\.rst$",
+      "sha256": "^0f4cd34cf34f4a6438bba0ec1215125edab153c94ffbeb22657e4b8e40c7a0d9$"
+    },
+    {
+      "id": "historical-upstream-doc-6d1b6c0f7a957581",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/os/boot\\-process\\.rst$",
+      "sha256": "^6d1b6c0f7a9575815d1efd0a1e504f35f0afa0768a49a1023eba2da59bc7ca12$"
+    },
+    {
+      "id": "historical-upstream-doc-9342367d5310d209",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/os/python\\.rst$",
+      "sha256": "^9342367d5310d20927f48f4b39fb6e4263c077a6278b9f9007f343942dff80b5$"
+    },
+    {
+      "id": "historical-upstream-doc-b78e29c14f15e38a",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/os/root\\-filesystem\\.rst$",
+      "sha256": "^b78e29c14f15e38a857e6968ccb5e43f7884c5e9fd7f625d3a4d093c77734950$"
+    },
+    {
+      "id": "historical-upstream-doc-740f5c330d3a2bb7",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/services/snmp\\.rst$",
+      "sha256": "^740f5c330d3a2bb7f0aa68e44b6d9a2cd4927f533dec7c4f687afb03ba80f562$"
+    },
+    {
+      "id": "historical-upstream-doc-8b21ac7a4e39d751",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified historical upstream implementation documentation, byte-identical to the middleware baseline. Packaged API documentation is generated separately from src/middlewared_docs. README explains this provenance. Any change requires reclassification.",
+      "kind": "^content$",
+      "path": "^truenas/docs/source/testing/integration\\-tests/index\\.rst$",
+      "sha256": "^8b21ac7a4e39d751462077cddcd884beb91164aeae382a59b09442ca6563660b$"
+    },
+    {
+      "id": "unshipped-integration-fixtures",
+      "classification": "upstream_dependency",
+      "rationale": "Integration and unit test fixtures preserve upstream example names; this covers source test directories only, not installed payload or production modules.",
+      "kind": "^content$",
+      "path": "^(?:truenas/src/middlewared/middlewared/test/|apps_validation/apps_validation/pytest/|zettarepl/integration-tests/)"
+    },
+    {
+      "id": "fork-readme-attribution-truenas",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed fork README mentions upstream only for attribution, non-affiliation and the actual repository URL. File changes invalidate this exception.",
+      "kind": "^content$",
+      "path": "^truenas/README\\.md$",
+      "sha256": "^06d54d5ae3d38b71a9dcb2f5c0999f319cd2497c27715da1ec9d0ec58dfb6179$"
+    },
+    {
+      "id": "fork-readme-attribution-truenas_webui",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed fork README mentions upstream only for attribution, non-affiliation and the actual repository URL. File changes invalidate this exception.",
+      "kind": "^content$",
+      "path": "^truenas_webui/README\\.md$",
+      "sha256": "^6bc0a7b0d302737dac6fcbc84507f657b797892731a7ba990ed4d34522a8d960$"
     }
   ]
 }

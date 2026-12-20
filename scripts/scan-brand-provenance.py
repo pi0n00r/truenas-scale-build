@@ -4,7 +4,7 @@
 # AI-NOTICE:License=GPL-3.0-only
 # AI-NOTICE:Project=genasis
 """Inventory case-insensitive inherited brands in names and bytes, including binary strings."""
-import argparse, bisect, io, json, os, re, sys, tokenize
+import argparse, bisect, hashlib, io, json, os, re, sys, tokenize
 from pathlib import Path
 RX = re.compile(rb"truenas|ixsystems|truecommand", re.I)
 NAME = re.compile(r"truenas|ixsystems|truecommand", re.I)
@@ -31,6 +31,7 @@ with open(a.out,"w") as out:
    except (OSError,PermissionError) as e:
     out.write(json.dumps({"path":rel,"kind":"error","error":str(e)})+"\n")
     counts["unreadable"]+=1;continue
+   file_sha256=hashlib.sha256(data).hexdigest()
    identifiers=[]
    if path.suffix==".py" and RX.search(data):
     lines=data.splitlines(keepends=True); starts=[0]
@@ -58,7 +59,7 @@ with open(a.out,"w") as out:
     token=data[left:right].decode("ascii","replace")
     snippet=data[max(before,m.start()-72):m.end()+72]
     snippet=re.sub(rb"[\x00-\x08\x0b-\x1f\x7f]",b" ",snippet)
-    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"syntax_kind":syntax_kind,"token":token,"line_text":line_text,"context":snippet.decode("utf-8","replace")})+"\n")
+    out.write(json.dumps({"path":rel,"kind":"content","line":line,"offset":m.start(),"match":m.group().decode("ascii"),"sha256":file_sha256,"syntax_kind":syntax_kind,"token":token,"line_text":line_text,"context":snippet.decode("utf-8","replace")})+"\n")
     counts["content_hits"]+=1;found=True
    # UTF-16LE/BE, including binary strings where ASCII-byte search misses the mark.
    for encoding,marker in (("utf16le",b"t\x00r\x00u\x00e\x00n\x00a\x00s\x00"),("utf16be",b"\x00t\x00r\x00u\x00e\x00n\x00a\x00s")):
@@ -67,7 +68,7 @@ with open(a.out,"w") as out:
     try: decoded=data.decode("utf-16-le" if encoding=="utf16le" else "utf-16-be","ignore")
     except Exception: continue
     for m in re.finditer(r"truenas|ixsystems|truecommand",decoded,re.I):
-     out.write(json.dumps({"path":rel,"kind":encoding,"match":m.group(),"context":decoded[max(0,m.start()-72):m.end()+72]})+"\n")
+     out.write(json.dumps({"path":rel,"kind":encoding,"sha256":file_sha256,"match":m.group(),"context":decoded[max(0,m.start()-72):m.end()+72]})+"\n")
      counts["content_hits"]+=1;found=True
    if found: counts["hit_files"]+=1
 print(json.dumps(counts,sort_keys=True))
