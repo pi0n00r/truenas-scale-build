@@ -392,8 +392,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "9dec612eb34d086e30222d823ea0a7fdd9b03789"
-commit = "9dec612eb34d086e30222d823ea0a7fdd9b03789"
+branch = "63b4096af56d685770a8e486f1bc48d66ac88638"
+commit = "63b4096af56d685770a8e486f1bc48d66ac88638"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
@@ -428,6 +428,7 @@ modified_paths = [
   "src/app/helptext/account/user-form.ts",
   "src/app/helptext/apps/apps.ts",
   "src/app/helptext/data-protection/cloud-backup/cloud-backup.ts",
+  "src/app/helptext/data-protection/cloud-backup/restore.ts",
   "src/app/helptext/data-protection/cloudsync/cloudsync.ts",
   "src/app/helptext/data-protection/replication/replication-wizard.ts",
   "src/app/helptext/directory-service/active-directory.ts",
@@ -573,6 +574,7 @@ modified_paths = [
   "src/app/pages/dashboard/widgets/system/widget-sys-info-passive/widget-sys-info-passive.component.spec.ts",
   "src/app/pages/dashboard/widgets/system/widget-sys-info-passive/widget-sys-info-passive.component.ts",
   "src/app/pages/data-protection/cloud-backup/cloud-backup-card/cloud-backup-card.component.html",
+  "src/app/pages/data-protection/cloud-backup/cloud-backup-details/cloud-backup-restore-form-snapshot-form/cloud-backup-restore-from-snapshot-form.component.ts",
   "src/app/pages/data-protection/cloud-backup/cloud-backup-form/cloud-backup-form.component.ts",
   "src/app/pages/data-protection/cloud-backup/cloud-backup-list/cloud-backup-list.elements.ts",
   "src/app/pages/data-protection/cloudsync/cloudsync-provider-description/cloudsync-provider-description.ts",
