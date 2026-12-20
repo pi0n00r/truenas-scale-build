@@ -189,7 +189,6 @@ MANIFEST_SCHEMA = {
                     'additionalProperties': False,
                 },
             },
-            'required': ['nvidia'],
             'additionalProperties': False,
         },
     },

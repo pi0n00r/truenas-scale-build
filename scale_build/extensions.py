@@ -48,7 +48,10 @@ def build_extensions(rootfs_image, dst_dir):
         os.makedirs(chroot_base)
         run(["unsquashfs", "-dest", chroot_base, rootfs_image])
 
-        for klass, name in [(DevToolsExtension, "dev-tools"), (NvidiaExtension, "nvidia")]:
+        selected = [(DevToolsExtension, "dev-tools")]
+        if "nvidia" in get_manifest().get("extensions", {}):
+            selected.append((NvidiaExtension, "nvidia"))
+        for klass, name in selected:
             klass(rootfs_image, chroot_base, chroot).build(name, f"{dst_dir}/{name}.raw")
     finally:
         mounted = mounted_paths_under(extension_root)
