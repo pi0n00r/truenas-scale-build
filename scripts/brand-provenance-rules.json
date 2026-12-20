@@ -542,6 +542,2199 @@
       "path": "^truenas_webui/src/app/interfaces/truenas\\-connect\\.interface\\.ts$",
       "sha256": "^ac38b22d8b7f215c856ee6c75dee75ecab0ea7035a1d8d540aabbd0e477b6900$",
       "rationale": "Reviewed declaration-only external management service response/request interfaces; fields and type names preserve the API contract, with no display text. File hash binds this exception."
+    },
+    {
+      "id": "reviewed-dependency-fd9b6fbe12740752",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World\u2019s\\ \\#1\\ data\\ storage\\ solution$",
+      "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
+    },
+    {
+      "id": "reviewed-dependency-5126060617c3a8a6",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\#\\ A\\ special\\ value\\ \"\\$TrueNAS\"\\ will\\ store\\ the\\ key\\ in\\ TrueNAS\\ database\\.$",
+      "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
+    },
+    {
+      "id": "reviewed-dependency-fc6fd8ad2fdfcf4b",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^\\*\\ FreeBSD\\ or\\ Linux\\ VM\\ with\\ recent\\ Python\\ 3\\ installation\\.\\ TrueNAS\\ preferred\\ \\(there\\ are\\ some\\ TrueNAS\\-specific\\ tests\\ that$",
+      "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
+    },
+    {
+      "id": "reviewed-dependency-2b122b55f15a16e7",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^root@truenas\\[\\~/dev/zettarepl\\]\\#\\ pytest\\ integration\\-tests/$",
+      "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
+    },
+    {
+      "id": "reviewed-dependency-4770495aa2c2dd02",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^root@truenas\\[\\~/dev/zettarepl\\]\\#\\ pytest\\ integration\\-tests/retention/test_zfs_hold\\.py\\ $",
+      "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
+    },
+    {
+      "id": "reviewed-dependency-aa627da9f7e14b04",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/zettarepl/transport/encryption_context\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ if\\ self\\.replication_process\\.encryption\\.key_location\\ ==\\ \"\\$TrueNAS\":$",
+      "sha256": "^c9660379968fdd1e7f3d13d409a106f627e73e6819cba905d1d37338885bccc7$"
+    },
+    {
+      "id": "reviewed-dependency-d437d6c7df80bc27",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/zettarepl/transport/encryption_context\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ self\\.replication_process\\.encryption\\.key_location\\ ==\\ \"\\$TrueNAS\"\\ and$",
+      "sha256": "^c9660379968fdd1e7f3d13d409a106f627e73e6819cba905d1d37338885bccc7$"
+    },
+    {
+      "id": "reviewed-dependency-0fec2a87fc0ddd57",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/zettarepl/snapshot/name\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\#\\ Before\\ https://github\\.com/truenas/zettarepl/issues/218\\ we\\ used\\ to\\ use\\ `:`\\ instead\\ of\\ `\\+`\\ but\\ it$",
+      "sha256": "^2b6db0c863fcc6640de0522cd6b2160869c0634e9613277ffeee1a4d6af944bb$"
+    },
+    {
+      "id": "reviewed-dependency-7d0b3843aa4a5f3a",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
+      "path": "^zettarepl/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^zettarepl\\ \\(0\\.0\\+git20200429\\-1\\~truenas\\+1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^48ee4970b49d38bdf5a2c93524c65ef93e19c4d194977843a87d98655e6836d7$"
+    },
+    {
+      "id": "reviewed-dependency-de1f50b60a21b7c9",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_audit_rules/rules/truenas\\.rules$",
+      "kind": "^path$",
+      "segment": "^truenas\\.rules$"
+    },
+    {
+      "id": "reviewed-dependency-4d848b6bedf71d8e",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_audit_rules/rules/truenas\\-community\\-edition\\.rules$",
+      "kind": "^path$",
+      "segment": "^truenas\\-community\\-edition\\.rules$"
+    },
+    {
+      "id": "reviewed-dependency-61eda871514d7085",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_audit_rules/scripts/truenas_audit_handler\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_audit_handler\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-a91a0b6c769e514d",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^ixdiagnose/ixdiagnose/plugins/truenas_connect\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_connect\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-26d983e872e71f4b",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^python_netsnmpagent/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Andrew\\ Walker\\ <awalker@ixsystems\\.com>\\ \\ Wed,\\ 27\\ Mar\\ 2024\\ 17:00:00\\ \\+0000$",
+      "sha256": "^518d44b8a749395335ad8e099a1adc9fd3d5df3fe5968d8be6f3e478840558fb$"
+    },
+    {
+      "id": "reviewed-dependency-0e5fa053258b9654",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/tests/utils/test_truenas_shutil_copytree\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_shutil_copytree\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-315c175e5e644df2",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/tests/utils/test_truenas_shutil_copy\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_shutil_copy\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-ae042e19a71da230",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/tests/type_checks/test_truenas_shutil_types\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_shutil_types\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-befd01020ed96eb6",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/src/cext/os/truenas_os\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_os\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-1fbaffa9834fdc38",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/src/cext/os/truenas_os_state\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_os_state\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-d8399ea75d30c166",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/src/cext/filter_utils/truenas_pyfilter\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_pyfilter\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-df9ca941c170e2ac",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/man/truenas_setfacl\\.1$",
+      "kind": "^path$",
+      "segment": "^truenas_setfacl\\.1$"
+    },
+    {
+      "id": "reviewed-dependency-2951e292f418d543",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pyos/man/truenas_getfacl\\.1$",
+      "kind": "^path$",
+      "segment": "^truenas_getfacl\\.1$"
+    },
+    {
+      "id": "reviewed-dependency-586bead0b2647b97",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs_crypto\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs_crypto\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-cf7c8092d8156d72",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs_state\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs_state\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-4548bdd71b470b08",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-6c9da17812eef670",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-6c5fa3209b0eea0c",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs_core\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs_core\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-230a1aac04115486",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs_enums\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs_enums\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-af302a7e817c9ec7",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pylibzfs/src/truenas_pylibzfs_state\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pylibzfs_state\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-b685c279a0fad443",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pypam/src/ext/truenas_pypam\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pypam\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-18c5dd2f5040376b",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pypam/src/ext/truenas_pypam\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_pypam\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-16e47d924695562c",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream partitioning patch attribution and package history.",
+      "path": "^parted/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\*\\ Add\\ custom\\ TrueNAS\\ patches$",
+      "sha256": "^7a7b91c76f561442d15c9824be6bd4499a890a9a8c338d05b3d7ca7480da670d$"
+    },
+    {
+      "id": "reviewed-dependency-df06115fea17f72d",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^parted/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>\\ \\ Fri,\\ 06\\ Jan\\ 2023\\ 14:15:00\\ \\+0200$",
+      "sha256": "^7a7b91c76f561442d15c9824be6bd4499a890a9a8c338d05b3d7ca7480da670d$"
+    },
+    {
+      "id": "reviewed-dependency-3c0b338b00e0f42e",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/setup\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ description=\"Detect\\ iXsystems\\ hardware\",$",
+      "sha256": "^6682dd153080b6f50abc614a7e6d3b8022e4ca70f9e2da64ad2426db0eb20120$"
+    },
+    {
+      "id": "reviewed-dependency-334144b4cf0b07b2",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/tests/test_dmi\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ Manufacturer:\\ iXsystems$",
+      "sha256": "^a3237dba74491a0643972fdd4521f7f2fd6d2ac326e20351b832289c1042221d$"
+    },
+    {
+      "id": "reviewed-dependency-ab3db4b94cc91075",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/tests/test_dmi\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ Product\\ Name:\\ TRUENAS\\-M60$",
+      "sha256": "^a3237dba74491a0643972fdd4521f7f2fd6d2ac326e20351b832289c1042221d$"
+    },
+    {
+      "id": "reviewed-dependency-bed75263951642d7",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/tests/test_dmi\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ system_manufacturer=\"iXsystems\",$",
+      "sha256": "^a3237dba74491a0643972fdd4521f7f2fd6d2ac326e20351b832289c1042221d$"
+    },
+    {
+      "id": "reviewed-dependency-6fec93075c08ec08",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/tests/test_dmi\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ system_product_name=\"TRUENAS\\-M60\",$",
+      "sha256": "^a3237dba74491a0643972fdd4521f7f2fd6d2ac326e20351b832289c1042221d$"
+    },
+    {
+      "id": "reviewed-dependency-b6252df0bef31646",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/ixhardware/__init__\\.py$",
+      "kind": "^content$",
+      "line_text": "^__all__\\ =\\ \\[\"PLATFORM_PREFIXES\",\\ \"TRUENAS_UNKNOWN\",\\ \"get_chassis_hardware\",\\ \"DMIInfo\",\\ \"DMIParser\",\\ \"parse_dmi\"\\]$",
+      "sha256": "^cfd0415baa889487424a55dcde87530bc1427db08e7cc2820fa85bbc146b0793$"
+    },
+    {
+      "id": "reviewed-dependency-ffe7c63bebf4db72",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^ixhardware/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>$",
+      "sha256": "^00704053666ec813e57eaba73eb8d7cef96ea8133e025cfb3f813904684a5c11$"
+    },
+    {
+      "id": "reviewed-dependency-08e7628e5fe22700",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Homepage:\\ https://github\\.com/truenas/ixhardware$",
+      "sha256": "^00704053666ec813e57eaba73eb8d7cef96ea8133e025cfb3f813904684a5c11$"
+    },
+    {
+      "id": "reviewed-dependency-19ad947d05e3c838",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Description:\\ Detect\\ iXsystems\\ hardware\\.$",
+      "sha256": "^00704053666ec813e57eaba73eb8d7cef96ea8133e025cfb3f813904684a5c11$"
+    },
+    {
+      "id": "reviewed-dependency-8f15ce4a96b748b1",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ This\\ package\\ detects\\ iXsystems\\ hardware\\.$",
+      "sha256": "^00704053666ec813e57eaba73eb8d7cef96ea8133e025cfb3f813904684a5c11$"
+    },
+    {
+      "id": "reviewed-dependency-71de5ed3819612cc",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier hardware detection metadata and fixtures refer to real iXsystems DMI hardware that geNASis must continue detecting.",
+      "path": "^ixhardware/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^ixhardware\\ \\(1\\.0\\-0\\~truenas\\+1\\)\\ electriceel\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^d937bd274b3a4b1394285e0bfa42992ceeb2803d2dfd32f5f4b12baaf56f8793$"
+    },
+    {
+      "id": "reviewed-dependency-b8902ee1734a4571",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^ixhardware/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>\\ \\ Tue,\\ 20\\ Feb\\ 2024\\ 12:33:00\\ \\+0200$",
+      "sha256": "^d937bd274b3a4b1394285e0bfa42992ceeb2803d2dfd32f5f4b12baaf56f8793$"
+    },
+    {
+      "id": "reviewed-dependency-810b73c05e4dc1ac",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^smartmontools/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Ameer\\ Hamza\\ <ahamza@ixsystems\\.com>\\ \\ Tue,\\ 5\\ Nov\\ 2024\\ 15:17:00\\ \\+0200$",
+      "sha256": "^7e2b934aa532dfe6211db8302df803ccadefa1692cd24b6e31aa8939cfc3938d$"
+    },
+    {
+      "id": "reviewed-dependency-69f804bff4fe9984",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pwenc/src/pwenc/truenas_pwenc\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pwenc\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-23071a950a56c892",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pwenc/src/pypwenc/truenas_pypwenc\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_pypwenc\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-2bb8f06b04351b98",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pwenc/src/pypwenc/truenas_pypwenc\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pypwenc\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-35153c4a7aee44de",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream NFS patch attribution and package history.",
+      "path": "^nfs_utils/support/nfs/exports\\.c$",
+      "kind": "^content$",
+      "line_text": "^\\\t\\\t/\\*\\ Add\\ TrueNAS\\-specific\\ changes\\ \\*/$",
+      "sha256": "^fc8592e9776a031582f992b1d23005a23befd16e4eff9b38d889df3c331f4bd6$"
+    },
+    {
+      "id": "reviewed-dependency-52c1abbe12053287",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream NFS patch attribution and package history.",
+      "path": "^nfs_utils/support/nfs/exports\\.c$",
+      "kind": "^content$",
+      "line_text": "^\\\t\\\t/\\*\\ End\\ \\ TrueNAS\\ \\*/$",
+      "sha256": "^fc8592e9776a031582f992b1d23005a23befd16e4eff9b38d889df3c331f4bd6$"
+    },
+    {
+      "id": "reviewed-dependency-290e98beba5c1853",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream NFS patch attribution and package history.",
+      "path": "^nfs_utils/support/export/export\\.c$",
+      "kind": "^content$",
+      "line_text": "^\\\t/\\*\\ TrueNAS:\\ disable\\ exports\\ from\\ any\\ directory\\ \\*/$",
+      "sha256": "^5573206d96d3c9f601b247b0c23d63bc676a5f6057c742fd45b17afca5c91eb8$"
+    },
+    {
+      "id": "reviewed-dependency-fd994c24f1843a0d",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream NFS patch attribution and package history.",
+      "path": "^nfs_utils/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^nfs\\-utils\\ \\(1:2\\.8\\.7\\+truenas\\-1\\)\\ unstable;\\ urgency=medium$",
+      "sha256": "^f2645c2e7b0cd3c9236bc59e0309a31e7a9c05167ae4669ae121d6b2047e1e41$"
+    },
+    {
+      "id": "reviewed-dependency-ce27cf1cb9d538e1",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^nfs_utils/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Ameer\\ Hamza\\ <ameer\\.hamza@truenas\\.com>\\ \\ Mon,\\ 04\\ May\\ 2026\\ 18:00:00\\ \\+0000$",
+      "sha256": "^f2645c2e7b0cd3c9236bc59e0309a31e7a9c05167ae4669ae121d6b2047e1e41$"
+    },
+    {
+      "id": "reviewed-dependency-1428614f7e8a70bf",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^nfs4xdr_acl_tools/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Andrew\\ Walker\\ <awalker@ixsystems\\.com>$",
+      "sha256": "^95a5db672b9da9faae6ea5b76f092956533bb164994816581720ea4feaa8612e$"
+    },
+    {
+      "id": "reviewed-dependency-dacf7d89ae43b06b",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^nfs4xdr_acl_tools/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Andrew\\ Walker\\ <awalker@ixsystems\\.com>\\ \\ Thu,\\ 18\\ Nov\\ 2020\\ 23:20:20\\ \\+0000$",
+      "sha256": "^c420dca991e7e1634a6887a560f6a7a0e66d37ea3b526bb848e4fe0ba8545f4e$"
+    },
+    {
+      "id": "reviewed-dependency-8ad2b6b65187d001",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^nfs4xdr_acl_tools/man/man1/nfs4xdr_getfacl\\.1$",
+      "kind": "^content$",
+      "line_text": "^\\.RI\\ <\\ dev@ixsystems\\.com\\ >\\.$",
+      "sha256": "^a63d5e6caf6c0cb53cd6b496544303ed5750489d33f56b7a2eeae336a25e0d39$"
+    },
+    {
+      "id": "reviewed-dependency-645f34470eeaa485",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^nfs4xdr_acl_tools/man/man1/nfs4xdr_setfacl\\.1$",
+      "kind": "^content$",
+      "line_text": "^\\.RI\\ <\\ dev@ixsystems\\.com\\ >\\.$",
+      "sha256": "^0a59c9ac77ca81808b1a0fc5a896575564f45f8784463ff48b3dbb17deee9558$"
+    },
+    {
+      "id": "reviewed-dependency-be7cbcc0ffad0334",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier library specifically parses existing TrueNAS licence data; its description is a library identity, not the geNASis edition.",
+      "path": "^licenselib/setup\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ description='FreeNAS/TrueNAS\\ License\\ library',$",
+      "sha256": "^93095d2c94660e494a2561dca3353eb81e000434228c1106ebbff6cde4e4c811$"
+    },
+    {
+      "id": "reviewed-dependency-cd59f7743d5bcb23",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier library specifically parses existing TrueNAS licence data; its description is a library identity, not the geNASis edition.",
+      "path": "^licenselib/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Description:\\ License\\ module\\ for\\ TrueNAS$",
+      "sha256": "^34dd496cfa5a51686b30629c3553062742bea39b4c9d3c21304ee5ee07f3ced2$"
+    },
+    {
+      "id": "reviewed-dependency-556a9cafb1645dd5",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier library specifically parses existing TrueNAS licence data; its description is a library identity, not the geNASis edition.",
+      "path": "^licenselib/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ Open\\ source\\ version\\ of\\ license\\ for\\ TrueNAS,\\ version\\ 1\\.$",
+      "sha256": "^34dd496cfa5a51686b30629c3553062742bea39b4c9d3c21304ee5ee07f3ced2$"
+    },
+    {
+      "id": "reviewed-dependency-9092db0d9a142d65",
+      "classification": "upstream_dependency",
+      "rationale": "Supplier library specifically parses existing TrueNAS licence data; its description is a library identity, not the geNASis edition.",
+      "path": "^licenselib/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ contact\\ iXsystems\\ and\\ the\\ hash\\ of\\ the\\ license\\ is\\ verified\\.$",
+      "sha256": "^34dd496cfa5a51686b30629c3553062742bea39b4c9d3c21304ee5ee07f3ced2$"
+    },
+    {
+      "id": "reviewed-dependency-de83bca032fe930f",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^rclone/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>$",
+      "sha256": "^95622a070b4a8b366f361ff491c9c5405da4e6ba543cf8c6383797879d5556d3$"
+    },
+    {
+      "id": "reviewed-dependency-79feaad30a29dbee",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^rclone/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>\\ \\ Tue,\\ \\ 13\\ Oct\\ 2020\\ 22:10:00\\ \\+0200$",
+      "sha256": "^7aa205f5dc521f7f9210327aa7912195f66ca89c7dcef1bc3a9f08a71fc39d43$"
+    },
+    {
+      "id": "reviewed-dependency-c19c90b6594911f0",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified supplier FIPS module package identity and origin; retain vendor identity without asserting geNASis certification.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^\\#\\ TrueNAS\\ OpenSSL\\ FIPS\\ Provider\\ Package$",
+      "sha256": "^e899ef52f40a876a8cf2c41c8806a136d4d1d1a2ec896d7b52dceb160ecc4d7b$"
+    },
+    {
+      "id": "reviewed-dependency-d7f2a1192da6842c",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified supplier FIPS module package identity and origin; retain vendor identity without asserting geNASis certification.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^sudo\\ dpkg\\ \\-i\\ \\.\\./truenas\\-openssl\\-provider\\-fips_3\\.5\\.9_\\*\\.deb$",
+      "sha256": "^e899ef52f40a876a8cf2c41c8806a136d4d1d1a2ec896d7b52dceb160ecc4d7b$"
+    },
+    {
+      "id": "reviewed-dependency-575e159ab879f302",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified supplier FIPS module package identity and origin; retain vendor identity without asserting geNASis certification.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^\\-\\ This\\ package\\ is\\ specifically\\ built\\ for\\ TrueNAS\\ systems$",
+      "sha256": "^e899ef52f40a876a8cf2c41c8806a136d4d1d1a2ec896d7b52dceb160ecc4d7b$"
+    },
+    {
+      "id": "reviewed-dependency-860cf391858c5fb2",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ TrueNAS\\ Engineering\\ <dev@truenas\\.com>$",
+      "sha256": "^4b237baa417998079d00fc2e58fef0c5908980c44474923a3d927c68c61c07ab$"
+    },
+    {
+      "id": "reviewed-dependency-dcce5fbb1f908ab1",
+      "classification": "upstream_dependency",
+      "rationale": "Unmodified supplier FIPS module package identity and origin; retain vendor identity without asserting geNASis certification.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ This\\ is\\ a\\ TrueNAS\\ specific\\ build\\ of\\ the\\ OpenSSL\\ FIPS\\ provider\\ module\\.$",
+      "sha256": "^4b237baa417998079d00fc2e58fef0c5908980c44474923a3d927c68c61c07ab$"
+    },
+    {
+      "id": "reviewed-dependency-f4489cff69171009",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ TrueNAS\\ Engineering\\ <dev@truenas\\.com>\\ \\ Fri,\\ 04\\ Dec\\ 2026\\ 12:00:00\\ \\+0000$",
+      "sha256": "^42f0a291d3d841876b9249736b0d8868c7a339d3ae98b7e1e3fda5d7385a7221$"
+    },
+    {
+      "id": "reviewed-dependency-cfc0c871956eed5f",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas\\-openssl\\-provider\\-fips/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ TrueNAS\\ Engineering\\ <dev@truenas\\.com>\\ \\ Mon,\\ 22\\ Sep\\ 2025\\ 12:00:00\\ \\+0000$",
+      "sha256": "^42f0a291d3d841876b9249736b0d8868c7a339d3ae98b7e1e3fda5d7385a7221$"
+    },
+    {
+      "id": "reviewed-dependency-ef3dc5d9c6b0200b",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/docs\\-xml/manpages/vfs_truenas_audit\\.8\\.xml$",
+      "kind": "^path$",
+      "segment": "^truenas_audit\\.8\\.xml$"
+    },
+    {
+      "id": "reviewed-dependency-07e7a1c2e8e5e4bd",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/source3/lib/truenas_mempool\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_mempool\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-b301cfcceb6aff61",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/source3/lib/truenas_mempool\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_mempool\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-7b20e4f96c8a0421",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/source3/modules/vfs_truenas_audit\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_audit\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-921ff24fb7e50024",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/source3/modules/vfs_truenas_audit\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_audit\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-2cf6a2c04346df84",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/source3/modules/vfs_truenas_audit_utils\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_audit_utils\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-99e817802ecd6bd0",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_samba/source3/modules/vfs_truenas_audit_rw\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_audit_rw\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-74d4ba799932f734",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/Dockerfile$",
+      "kind": "^content$",
+      "line_text": "^FROM\\ ghcr\\.io/truenas/middleware:master$",
+      "sha256": "^13311bfef9eae7a30956e394becdf326f997b4f0298952e36220a789fa5a8c1f$"
+    },
+    {
+      "id": "reviewed-dependency-241e7939ce98f9bb",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/setup\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ description='Validate\\ TrueNAS\\ Apps\\ Catalog',$",
+      "sha256": "^af5d8fcfde77d0589798e2675eaa188a009791b57f3e827302e6083d75447e2b$"
+    },
+    {
+      "id": "reviewed-dependency-b5b8b7566ae05d08",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^TrueNAS\\ Apps\\ Validation\\ Framework$",
+      "sha256": "^976561245bd894eb48ed7a8cc5d50b8a5814f12021253e82043bde63af6453e4$"
+    },
+    {
+      "id": "reviewed-dependency-4d491db3ce2ab280",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_ci/scripts/catalog_update\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ publish_setup\\ =\\ subparsers\\.add_parser\\('publish',\\ help='Publish\\ apps\\ of\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^12f61da57c8048eb0b08ca83cd0feac203153c18304653a8c7a4237144e5ff6f$"
+    },
+    {
+      "id": "reviewed-dependency-1080ec422f538ff9",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_ci/scripts/catalog_update\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ publish_setup\\.add_argument\\('\\-\\-path',\\ help='Specify\\ path\\ of\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^12f61da57c8048eb0b08ca83cd0feac203153c18304653a8c7a4237144e5ff6f$"
+    },
+    {
+      "id": "reviewed-dependency-45fcabd3a62d7df1",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_ci/scripts/catalog_update\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser_setup\\ =\\ subparsers\\.add_parser\\('update',\\ help='Update\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^12f61da57c8048eb0b08ca83cd0feac203153c18304653a8c7a4237144e5ff6f$"
+    },
+    {
+      "id": "reviewed-dependency-964a12e44419ab83",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_ci/scripts/catalog_update\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser_setup\\.add_argument\\('\\-\\-path',\\ help='Specify\\ path\\ of\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^12f61da57c8048eb0b08ca83cd0feac203153c18304653a8c7a4237144e5ff6f$"
+    },
+    {
+      "id": "reviewed-dependency-a0a4db11bb781b67",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_ci/pytest/unit/test_update_catalog_file\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ 'github_com_truenas_charts_git_master/charts/chia',$",
+      "sha256": "^4d7f39ba971f8f40c22aaa85df5f8b5dd027cadbac621ca736867d899681532f$"
+    },
+    {
+      "id": "reviewed-dependency-e420858749c5f8ac",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_templating/scripts/render_compose\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ 'render',\\ help='Render\\ TrueNAS\\ catalog\\ app\\\\'s\\ docker\\ compose\\ files'$",
+      "sha256": "^8c02ea55a37d0de817f24f837ab95720f796af5b58603416956f22b436d4a88d$"
+    },
+    {
+      "id": "reviewed-dependency-4238e69942fefee0",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_templating/scripts/render_compose\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser_setup\\.add_argument\\('\\-\\-path',\\ help='Specify\\ path\\ of\\ TrueNAS\\ app\\ version',\\ required=True\\)$",
+      "sha256": "^8c02ea55a37d0de817f24f837ab95720f796af5b58603416956f22b436d4a88d$"
+    },
+    {
+      "id": "reviewed-dependency-8ba62f5cebe69dc5",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^apps_validation/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Waqar\\ Ahmed\\ <waqar@ixsystems\\.com>$",
+      "sha256": "^fe7e8bc3e8a46f35fce261882853082575c328ba1ec9d494cbe55880322feb07$"
+    },
+    {
+      "id": "reviewed-dependency-e374830808fc0f9d",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Homepage:\\ https://github\\.com/truenas/apps_validation$",
+      "sha256": "^fe7e8bc3e8a46f35fce261882853082575c328ba1ec9d494cbe55880322feb07$"
+    },
+    {
+      "id": "reviewed-dependency-2dd5bd9708d5f66f",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Description:\\ Validate\\ TrueNAS\\ Catalogs$",
+      "sha256": "^fe7e8bc3e8a46f35fce261882853082575c328ba1ec9d494cbe55880322feb07$"
+    },
+    {
+      "id": "reviewed-dependency-6b665c4d79bce8ac",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ This\\ package\\ helps\\ validate\\ truenas\\ catalogs\\.$",
+      "sha256": "^fe7e8bc3e8a46f35fce261882853082575c328ba1ec9d494cbe55880322feb07$"
+    },
+    {
+      "id": "reviewed-dependency-7235c8032c854311",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^apps\\-validation\\ \\(0\\.1\\-0\\~truenas\\+1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^e744b35b13d6af7386b5fdc8bb6c7d774e3840670fb4f2e7aac937dd5704bc66$"
+    },
+    {
+      "id": "reviewed-dependency-0bca2ec650a8ed4d",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^apps_validation/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Waqar\\ Ahmed\\ <waqar@ixsystems\\.com>\\ \\ Fri,\\ 2\\ Jun\\ 2024\\ 00:26:21\\ \\+0500$",
+      "sha256": "^e744b35b13d6af7386b5fdc8bb6c7d774e3840670fb4f2e7aac937dd5704bc66$"
+    },
+    {
+      "id": "reviewed-dependency-e079b4d788226632",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_validation/scripts/dev_apps_validate\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ 'validate',\\ help='Validate\\ TrueNAS\\ dev\\ catalog\\ items'$",
+      "sha256": "^82de99adacca52ed9d50feb4e0bbfb569cc6276d303c881d0d7769bcecb3388b$"
+    },
+    {
+      "id": "reviewed-dependency-e2e1a15ad4bbf394",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_validation/scripts/dev_apps_validate\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser_setup\\.add_argument\\('\\-\\-path',\\ help='Specify\\ path\\ of\\ TrueNAS\\ dev\\ catalog',\\ required=True\\)$",
+      "sha256": "^82de99adacca52ed9d50feb4e0bbfb569cc6276d303c881d0d7769bcecb3388b$"
+    },
+    {
+      "id": "reviewed-dependency-db53dcb2a43bb959",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_validation/scripts/catalog_validate\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser_setup\\ =\\ subparsers\\.add_parser\\('validate',\\ help='Validate\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^3214df1b95854037572bd63242d5b7e28ad3b35048c5944d6aef8b01ed443ced$"
+    },
+    {
+      "id": "reviewed-dependency-306f22a4beddf23b",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/apps_validation/scripts/catalog_validate\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser_setup\\.add_argument\\('\\-\\-path',\\ help='Specify\\ path\\ of\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^3214df1b95854037572bd63242d5b7e28ad3b35048c5944d6aef8b01ed443ced$"
+    },
+    {
+      "id": "reviewed-dependency-078b14d1624b2be8",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_reader/scripts/apps_hashes\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ parser\\.add_argument\\('\\-\\-path',\\ help='Specify\\ path\\ of\\ TrueNAS\\ catalog'\\)$",
+      "sha256": "^b654e5bc1f31b22299763513ad3c86fbec6cfe225ee151e9cfc3e2f1cae83a09$"
+    },
+    {
+      "id": "reviewed-dependency-93b371e3b633efe7",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_reader/pytest/unit/test_normalize_questions\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ 'location':\\ '/mnt/mypool/ix\\-applications/catalogs/github_com_truenas_charts_git_master/charts/syncthing/1\\.0\\.14',$",
+      "sha256": "^84f104c3af28f447a7e7c80b048eeb4f891b5b84f4f457b350838a4ed05be29a$"
+    },
+    {
+      "id": "reviewed-dependency-ce4a494fe3f9ec94",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_reader/pytest/unit/test_app_details\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ '/mnt/mypool/ix\\-applications/catalogs/github_com_truenas_charts_git_master/charts/chia',$",
+      "sha256": "^8329db0c74cd9dbfb3cf80856d3173757a7dea6e8a669a465d6c13794d967eff$"
+    },
+    {
+      "id": "reviewed-dependency-021978a1b4333a60",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_reader/pytest/unit/test_app_details\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ 'location':\\ '/mnt/mypool/ix\\-applications/catalogs/github_com_truenas_charts_git_master/charts/chia',$",
+      "sha256": "^8329db0c74cd9dbfb3cf80856d3173757a7dea6e8a669a465d6c13794d967eff$"
+    },
+    {
+      "id": "reviewed-dependency-7bc3cafc3972fb78",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/catalog_reader/pytest/unit/test_app_details\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ 'github_com_truenas_charts_git_master/charts/chia/1\\.3\\.37',$",
+      "sha256": "^8329db0c74cd9dbfb3cf80856d3173757a7dea6e8a669a465d6c13794d967eff$"
+    },
+    {
+      "id": "reviewed-dependency-863549b313b30002",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/\\.github/workflows/ci\\.yml$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ image:\\ ghcr\\.io/truenas/apps_validation:latest$",
+      "sha256": "^30561cd5be6a990897efb58459af7226e065d5e44aa375a6bd693031a7b512fe$"
+    },
+    {
+      "id": "reviewed-dependency-437133d9dcded12f",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/\\.github/workflows/docker_image\\.yml$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ tags:\\ ghcr\\.io/truenas/apps_validation:latest$",
+      "sha256": "^b102df7fe4f464b78801a30e867def3240b58801b7bb24ed7464489bde5ae0d6$"
+    },
+    {
+      "id": "reviewed-dependency-3609936d1a21a4d8",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream catalog tooling identifies the TrueNAS app catalog format/provider, including development containers and test fixtures; geNASis continues consuming that catalog.",
+      "path": "^apps_validation/\\.github/workflows/tests\\.yml$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ image:\\ ghcr\\.io/truenas/middleware:master$",
+      "sha256": "^9edd3b4fb11b878796d628c4ff4a1dbd4e61a3281e934b89f395c019b4fea5c7$"
+    },
+    {
+      "id": "reviewed-dependency-92b225656be35ddd",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^sedutil/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Waqar\\ Ahmed\\ <waqar@ixsystems\\.com>$",
+      "sha256": "^d37bf1874b76f9c11d564033d73e21b8475bdb40fce4b55c50c05c94f30f9106$"
+    },
+    {
+      "id": "reviewed-dependency-26863ce11966c132",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^sedutil/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Waqar\\ Ahmed\\ <waqar@ixsystems\\.com>\\ \\ Tue,\\ 19\\ Nov\\ 2020\\ 16:16:44\\ \\+0500$",
+      "sha256": "^228d50497d473915c9d4dc67f04342edcea013e9842da5895ff4f96dde8aa374$"
+    },
+    {
+      "id": "reviewed-dependency-05c2d55a4d1a77c5",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream fencing library package identity and dependency source links.",
+      "path": "^py_fenced/setup\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ description='TrueNAS\\ SCALE\\ Fencing\\ Daemon',$",
+      "sha256": "^2e16e5e9dda93e1769da0a7c418258872ce5cf845da88867a1c2a9bc08292b4d$"
+    },
+    {
+      "id": "reviewed-dependency-4fea56ccbe7bb4cf",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream fencing library package identity and dependency source links.",
+      "path": "^py_fenced/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ reservations\\.\\ Depends\\ on\\ <https://github\\.com/truenas/py\\-sgio>$",
+      "sha256": "^16ba6961991cef2f2d23ea8e7be3d20bf97547ec5d4ec97a4a087095892a70f7$"
+    },
+    {
+      "id": "reviewed-dependency-96aad8a7b4d08c1e",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream fencing library package identity and dependency source links.",
+      "path": "^py_fenced/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ and\\ <https://github\\.com/truenas/py\\-nvme>\\.$",
+      "sha256": "^16ba6961991cef2f2d23ea8e7be3d20bf97547ec5d4ec97a4a087095892a70f7$"
+    },
+    {
+      "id": "reviewed-dependency-0c20ae5c26d118af",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^kernel/fs/smb/client/truenas_streams\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_streams\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-92b9eb09d1bff3d8",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^kernel/fs/smb/client/truenas_streams\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_streams\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-15684587a53d2627",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^kernel/scripts/package/truenas/truenas\\.config$",
+      "kind": "^path$",
+      "segment": "^truenas\\.config$"
+    },
+    {
+      "id": "reviewed-dependency-fc1798b2d82b102d",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/pam_truenas\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-c437279c83f4903d",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/pam_truenas_auth\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_auth\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-7b5de3a18b37b125",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/pam_truenas_ctx\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_ctx\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-8fe38e28772e13cd",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/pam_truenas\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-2361cc25678d9bc1",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/pam_truenas_session\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_session\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-c0e6dc6e36f3c33e",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/python/truenas_pam_session\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_pam_session\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-29dedb9bb32a6db1",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^pam_truenas/src/python/truenas_pam_faillog\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_pam_faillog\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-9b8932fdf805cd7e",
+      "classification": "upstream_dependency",
+      "rationale": "Boot-environment property namespace truenas is an existing storage contract; diagnostic refers to those properties.",
+      "path": "^zectl/lib/libze/libze\\.c$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ /\\*\\ BE\\ has\\ been\\ created,\\ let's\\ get\\ truenas\\ kernel\\ version\\ from\\ source\\ dataset\\ \\*/$",
+      "sha256": "^e4fa58370ed093549905fadbf31f98d3c3230f2912ca0b1f2fec9fc43a70d0c9$"
+    },
+    {
+      "id": "reviewed-dependency-a5a6dc2c5d65a66a",
+      "classification": "upstream_dependency",
+      "rationale": "Boot-environment property namespace truenas is an existing storage contract; diagnostic refers to those properties.",
+      "path": "^zectl/lib/libze/libze\\.c$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"Failed\\ to\\ retrieve\\ truenas\\ props\\ of\\ %s\\ dataset\",\\ cdata\\.source_dataset\\);$",
+      "sha256": "^e4fa58370ed093549905fadbf31f98d3c3230f2912ca0b1f2fec9fc43a70d0c9$"
+    },
+    {
+      "id": "reviewed-dependency-4a3ef249fef70940",
+      "classification": "upstream_dependency",
+      "rationale": "Boot-environment property namespace truenas is an existing storage contract; diagnostic refers to those properties.",
+      "path": "^zectl/lib/libze/libze\\.c$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ /\\*\\ We\\ have\\ truenas\\ kernel\\ version,\\ let's\\ set\\ it\\ as\\ a\\ prop\\ on\\ the\\ newly\\ created\\ BE\\ \\*/$",
+      "sha256": "^e4fa58370ed093549905fadbf31f98d3c3230f2912ca0b1f2fec9fc43a70d0c9$"
+    },
+    {
+      "id": "reviewed-dependency-34085213f8213fce",
+      "classification": "upstream_dependency",
+      "rationale": "Boot-environment property namespace truenas is an existing storage contract; diagnostic refers to those properties.",
+      "path": "^zectl/include/libze/libze\\.h$",
+      "kind": "^content$",
+      "line_text": "^\\#define\\ TN_PROP_NAMESPACE\\ \"truenas\"$",
+      "sha256": "^1ea99412a60f719574d3f64e087c0356f9082cf88dbf6042ecdd298a8c4e32af$"
+    },
+    {
+      "id": "reviewed-dependency-8d3310853971a0ac",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^restic/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ iXsystems\\ Development\\ Team\\ <dev@ixsystems\\.com>$",
+      "sha256": "^12c6b8c388601f21d2cb088687591901b6ef881d672f4751daa931c537febad0$"
+    },
+    {
+      "id": "reviewed-dependency-56859163da3f7f7e",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^restic/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>\\ \\ Wed,\\ \\ 27\\ Mar\\ 2024\\ 13:22:00\\ \\+0100$",
+      "sha256": "^360fdc7dd5c33207587acf9e33dbab6a25bedf3fc3ad2416880482227c60b150$"
+    },
+    {
+      "id": "reviewed-dependency-4dcfc2a37f104878",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/setup\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ name=\"truenas_installer\",$",
+      "sha256": "^b27c4570ef9dfe52016f4ce545697aa1fe1ec7a5a15bd9597f770e9e27d8073b$"
+    },
+    {
+      "id": "reviewed-dependency-a71dd0ec1e41f0b5",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas_installer/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>$",
+      "sha256": "^6e474e50ac015af2cea6409b76cf16823f7551a3df2f4893721fac0ea8610bd4$"
+    },
+    {
+      "id": "reviewed-dependency-756978d18753e83e",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Package:\\ python3\\-truenas\\-installer$",
+      "sha256": "^6e474e50ac015af2cea6409b76cf16823f7551a3df2f4893721fac0ea8610bd4$"
+    },
+    {
+      "id": "reviewed-dependency-ac014aed1df5167e",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^truenas\\-installer\\ \\(1:1\\.0\\.7\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-4577e13d0e131851",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Waqar\\ Ahmed\\ <waqar@ixsystems\\.com>\\ \\ Mon,\\ 07\\ May\\ 2020\\ 17:00:40\\ \\+0500$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-bb2639f72f665d84",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^truenas\\-installer\\ \\(1:1\\.0\\.6\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-72c1b8f19e93f5ea",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Waqar\\ Ahmed\\ <waqar@ixsystems\\.com>\\ \\ Mon,\\ 26\\ Feb\\ 2020\\ 17:00:40\\ \\+0500$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-a0f90aa894d9c099",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^truenas\\-installer\\ \\(1:1\\.0\\.1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-504af7022f8fe1b6",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^truenas\\-installer\\ \\(1\\.0\\.0\\~truenas\\+1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-8f6c6e4de18edcc8",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^truenas_installer/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Kris\\ Moore\\ <kris@ixsystems\\.com>\\ \\ Fri,\\ 26\\ Jul\\ 2019\\ 18:31:15\\ \\-0400$",
+      "sha256": "^cefa84d9d5f5686fcbbcc3bdc1be81c5d8411faaa812615a26a2d1c6db4ea567$"
+    },
+    {
+      "id": "reviewed-dependency-1bea92ca496ba53e",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/rules$",
+      "kind": "^content$",
+      "line_text": "^export\\ PYBUILD_NAME=truenas_installer$",
+      "sha256": "^ce45c3d619c7e09bd163d0c0f3392f2de9f9d721c24f81423ed46d0e722231d3$"
+    },
+    {
+      "id": "reviewed-dependency-00239f5f3d8bb1f5",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/truenas\\-installer\\.service$",
+      "kind": "^path$",
+      "segment": "^truenas\\-installer\\.service$"
+    },
+    {
+      "id": "reviewed-dependency-2e72f03ed2f4f5fc",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/debian/truenas\\-installer\\.service$",
+      "kind": "^content$",
+      "line_text": "^ExecStart=/usr/bin/python3\\ \\-m\\ truenas_installer\\ \\-\\-server$",
+      "sha256": "^54393341e6d6b8733d91ae99e0c5b42279378df2c4193d370f55ba54eb946326$"
+    },
+    {
+      "id": "reviewed-dependency-28140a252df7f230",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/truenas_installer/lock\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ self\\.path\\ =\\ pathlib\\.Path\\(\"/run/truenas_installer\\.lock\"\\)$",
+      "sha256": "^5c1fcf7e0bccd54f2a445297c7972c5b44e75fe8261800009bf7c8486aae739f$"
+    },
+    {
+      "id": "reviewed-dependency-dbb8af7f374eafe9",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/truenas_installer/install\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ await\\ run\\(\\[\"mount\",\\ \"/cdrom/TrueNAS\\-SCALE\\.update\",\\ src,\\ \"\\-t\",\\ \"squashfs\",\\ \"\\-o\",\\ \"loop\"\\]\\)$",
+      "sha256": "^2be17bbd17fd37aec48f9c0ea4cf7a3323a3d83ada4b1202c972af94023e5672$"
+    },
+    {
+      "id": "reviewed-dependency-43e9c372eb251814",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/truenas_installer/install\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \"python3\",\\ \"\\-m\",\\ \"truenas_install\",$",
+      "sha256": "^2be17bbd17fd37aec48f9c0ea4cf7a3323a3d83ada4b1202c972af94023e5672$"
+    },
+    {
+      "id": "reviewed-dependency-26b4f4d0f4138626",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_installer/truenas_installer/install\\.py$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ raise\\ ValueError\\(f\"Invalid\\ truenas_install\\ JSON:\\ \\{data!r\\}\"\\)$",
+      "sha256": "^2be17bbd17fd37aec48f9c0ea4cf7a3323a3d83ada4b1202c972af94023e5672$"
+    },
+    {
+      "id": "reviewed-dependency-41fd2d793a8a3be9",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/Makefile$",
+      "kind": "^content$",
+      "line_text": "^\\\tif\\ echo\\ \"\\$\\(KVER\\)\"\\ \\|\\ grep\\ \\-q\\ \"debug\\+truenas\";\\ then\\\t\\\t\\\t\\\\$",
+      "sha256": "^81e82d808b40596e679e9181601c06f800e95f1e5f1ceb047de267fc7dc8d955$"
+    },
+    {
+      "id": "reviewed-dependency-276582f2cb46617e",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ linux\\-headers\\-truenas\\-production\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-aeaed43907f822fd",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ linux\\-headers\\-truenas\\-debug\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-05f905235f1da5e5",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ linux\\-image\\-truenas\\-production\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-ae651c1720abd083",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ linux\\-image\\-truenas\\-debug\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-08e7c3bb9daa0388",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Depends:\\ linux\\-headers\\-truenas\\-production\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-1b28b848751b6e90",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ linux\\-headers\\-truenas\\-debug\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-b5318eac22dc0bee",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ linux\\-image\\-truenas\\-production\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-f32b8d4c1bdf86cf",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/control$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ linux\\-image\\-truenas\\-debug\\-amd64,$",
+      "sha256": "^a40d8477bf1902b4d59cd389ac573ece2e0ca2ec1e75a398eb87a477ec29c521$"
+    },
+    {
+      "id": "reviewed-dependency-d03c46f8d1a39c8a",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^scst/debian/rules$",
+      "kind": "^content$",
+      "line_text": "^\\\tif\\ echo\\ \"\\$\\(KVER\\)\"\\ \\|\\ grep\\ \\-q\\ \"debug\\+truenas\";\\ then\\\t\\\t\\\t\\\\$",
+      "sha256": "^bdddea68db157f5eb330132f7f96aed9948f67ca5500140be524ad910aee64de$"
+    },
+    {
+      "id": "reviewed-dependency-ead48a7d1348bb75",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/sources\\.list$",
+      "kind": "^content$",
+      "line_text": "^\\#\\ Default\\ APT\\ sources\\.list\\ for\\ TrueNAS\\ SCALE$",
+      "sha256": "^db580a61f63accb02ac0980b4cef76d2bde2f49169cccf8322df824506c93a94$"
+    },
+    {
+      "id": "reviewed-dependency-6fd63f94dc958a3b",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/sources\\.list$",
+      "kind": "^content$",
+      "line_text": "^deb\\ \\[trusted=yes\\]\\ http://apt\\.tn\\.ixsystems\\.com/apt\\-direct/unstable/truenas/\\ truenas\\ main$",
+      "sha256": "^db580a61f63accb02ac0980b4cef76d2bde2f49169cccf8322df824506c93a94$"
+    },
+    {
+      "id": "reviewed-dependency-ba11967e44b8398b",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/sources\\.list$",
+      "kind": "^content$",
+      "line_text": "^deb\\ \\[trusted=yes\\]\\ http://apt\\.tn\\.ixsystems\\.com/apt\\-direct/unstable/debian/\\ bullseye\\ main$",
+      "sha256": "^db580a61f63accb02ac0980b4cef76d2bde2f49169cccf8322df824506c93a94$"
+    },
+    {
+      "id": "reviewed-dependency-a497b894448032f7",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/libzfs\\.pyx$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\#\\ https://github\\.com/truenas/zfs/blob/2bb9ef45772886bffcc93b59cfd62594f478cc83/cmd/zpool/zpool_vdev\\.c\\#L1369$",
+      "sha256": "^8ee5c75d607cd80d40400e8fb5e9cdf2dd66c732a0bf7dbd13bce3b1627dec90$"
+    },
+    {
+      "id": "reviewed-dependency-d39135408e725684",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/Dockerfile$",
+      "kind": "^content$",
+      "line_text": "^FROM\\ ixsystems/zfs:latest$",
+      "sha256": "^a09641d98b81ce258e95cb2a239e6f5b019caf5f4e0ca0ed734aa5691ce28d4d$"
+    },
+    {
+      "id": "reviewed-dependency-3b73d53afdf7bde5",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^py\\-libzfs\\ \\(0\\.6\\-1\\~truenas\\+2\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^19b7b6f87914e29479b92ae9ecddf20206d565e72c7c220191aa0d9be8fa0e3b$"
+    },
+    {
+      "id": "reviewed-dependency-6fd62ea862a2b1e3",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream development container/repository provenance and historical package versions, not the installed appliance APT configuration.",
+      "path": "^py_libzfs/\\.github/workflows/ci\\.yml$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ image:\\ ixsystems/zfs:latest$",
+      "sha256": "^aeaee0cd18daa65beb879509729044a5bdf1a51732967cf5a1ba210a6b6356ba$"
+    },
+    {
+      "id": "reviewed-dependency-a94d3e142db602a2",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_scram/src/scram/truenas_scram\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_scram\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-948a9a6b94370938",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_scram/src/pyscram/truenas_pyscram\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_pyscram\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-45d385fead4af851",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_scram/src/pyscram/truenas_pyscram\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_pyscram\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-229c9e2cdbdacd23",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^midcli/tox\\.ini$",
+      "kind": "^content$",
+      "line_text": "^\\#\\ CI\\ container\\ image\\ \\(ghcr\\.io/truenas/middleware\\)\\.\\ Prepends\\ the\\ repo\\ root\\ to\\ sys\\.path\\.$",
+      "sha256": "^2d60702be003d18bd492643cc2a57c8764144a35770d3aa9afa0915d1f62a76e$"
+    },
+    {
+      "id": "reviewed-dependency-0efb6095c2c1028f",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^midcli/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^midcli\\ \\(0\\.0\\+git20200429\\-1\\~truenas\\+1\\)\\ bullseye\\-truenas\\-unstable;\\ urgency=medium$",
+      "sha256": "^a2ddcd6a510683b3c24d5eb3d52f1e69461b156e832866314f820b79536101e8$"
+    },
+    {
+      "id": "reviewed-dependency-1cf7e965af9c5c80",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^midcli/\\.github/workflows/unittests\\.yml$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\ \\ \\ \\ image:\\ ghcr\\.io/truenas/middleware:master$",
+      "sha256": "^bd8d622a9088bb321d03823e3d67fd4c918572f8b07c940021967bf2db85bb1f$"
+    },
+    {
+      "id": "reviewed-dependency-a3dbd8a69cfafe20",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^avahi/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Andrew\\ Walker\\ <awalker@ixsystems\\.com>$",
+      "sha256": "^1ad656be4d8d953edcb3dbfed2b25a242fd64a6109380e536275121938067c22$"
+    },
+    {
+      "id": "reviewed-dependency-0ccfdd2998088536",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^avahi/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Andrew\\ Walker\\ <awalker@ixsystems\\.com>\\ \\ Wed,\\ 01\\ Dec\\ 2021\\ 17:00:00\\ \\+0000$",
+      "sha256": "^7801ba9a24d50e1553c95c8c9021bd987e9a6372473790ab5156441a44cd3e82$"
+    },
+    {
+      "id": "reviewed-dependency-2c46be0cba6ce7c6",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^py_cryptit/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Caleb\\ St\\.\\ John\\ <caleb@ixsystems\\.com>$",
+      "sha256": "^a725279411547d5bf3521e172d7d26a5b7929beb9293b8defda2967b36118221$"
+    },
+    {
+      "id": "reviewed-dependency-83ccd1fd270c7ef8",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^py_cryptit/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Homepage:\\ https://github\\.com/truenas/py\\-cryptit$",
+      "sha256": "^a725279411547d5bf3521e172d7d26a5b7929beb9293b8defda2967b36118221$"
+    },
+    {
+      "id": "reviewed-dependency-1259ad635ed7d03c",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^py_cryptit/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^py\\-cryptit\\ \\(1\\.0\\.0\\~truenas\\+0\\)\\ unstable;\\ urgency=medium$",
+      "sha256": "^092ed2a5d8dd9143512e0e105b962fbd7176d175c11ae337fc6668a254b4079d$"
+    },
+    {
+      "id": "reviewed-dependency-36e62b1a62d8e0ff",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^py_cryptit/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Caleb\\ St\\.\\ John\\ <caleb@ixsystems\\.com>\\ \\ Wed,\\ 7\\ Feb\\ 2024\\ 14:10:00\\ \\-0500$",
+      "sha256": "^092ed2a5d8dd9143512e0e105b962fbd7176d175c11ae337fc6668a254b4079d$"
+    },
+    {
+      "id": "reviewed-dependency-0761b83ecce743b0",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\*\\ Match\\ Debian\\ 13's\\ signed\\ EFI\\ package\\ while\\ retaining\\ the\\ TrueNAS\\ patches\\.$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-8b316f5ac9a0e798",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Ameer\\ Hamza\\ <ameer\\.hamza@truenas\\.com>\\ \\ Wed,\\ 24\\ Sep\\ 2025\\ 15:45:00\\ \\+0500$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-61536d8ec7d0926a",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^grub2\\ \\(2\\.12\\-9\\+truenas1\\)\\ unstable;\\ urgency=medium$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-3ff7cf38a089e8df",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\*\\ Maintain\\ TrueNAS\\ patches\\ and\\ SBAT\\ entries$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-0d840b01cf8aa78b",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Waqar\\ <waqar@ixsystems\\.com>\\ \\ Fri,\\ 06\\ Sep\\ 2025\\ 14:45:00\\ \\+0500$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-de42b31fa2e3aec4",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\ \\*\\ Add\\ sbat\\ entry\\ for\\ TrueNAS$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-7113ccfb85899eed",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Waqar\\ <waqar@ixsystems\\.com>\\ \\ Tue,\\ 06\\ May\\ 2025\\ 10:00:00\\ \\+0500$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-5b6b422685eb9cd4",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Umer\\ Saleem\\ <usaleem@ixsystems\\.com>\\ \\ Wed,\\ 31\\ Aug\\ 2022\\ 21:13:12\\ \\+0500$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-2371f60148dcc5cf",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^grub2/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Vladimir\\ Vinogradenko\\ <vladimirv@ixsystems\\.com>\\ \\ Tue,\\ 07\\ Dec\\ 2021\\ 13:20:00\\ \\+0100$",
+      "sha256": "^84b63abb754a8cff9758576ed9bf9cceff4260fd6c220b7c2d020667eef24795$"
+    },
+    {
+      "id": "reviewed-dependency-cb27cf4120e31962",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/sbat_truenas_entry\\.patch$",
+      "kind": "^path$",
+      "segment": "^truenas_entry\\.patch$"
+    },
+    {
+      "id": "reviewed-dependency-e2851164e0323088",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/sbat_truenas_entry\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+grub\\.truenas,1,TrueNAS,grub2,@DEB_VERSION@,https://github\\.com/truenas/grub2$",
+      "sha256": "^109dbfb63a07d18f34b12e1d2150f209065862b221749a87676d3caa5c7184fe$"
+    },
+    {
+      "id": "reviewed-dependency-be662bb526803f10",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/pull\\.sh$",
+      "kind": "^content$",
+      "line_text": "^cp\\ sbat_truenas_entry\\.patch\\ debian/patches$",
+      "sha256": "^d89834a4f6264d96373ca73c6b7b7895feb50a50fd7792d0e1e41a2924cfc52e$"
+    },
+    {
+      "id": "reviewed-dependency-d439673457551425",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/pull\\.sh$",
+      "kind": "^content$",
+      "line_text": "^echo\\ 'sbat_truenas_entry\\.patch'\\ >>\\ debian/patches/series$",
+      "sha256": "^d89834a4f6264d96373ca73c6b7b7895feb50a50fd7792d0e1e41a2924cfc52e$"
+    },
+    {
+      "id": "reviewed-dependency-ecf5d88dc5749b3b",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/pull\\.sh$",
+      "kind": "^content$",
+      "line_text": "^cp\\ truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch\\ debian/patches$",
+      "sha256": "^d89834a4f6264d96373ca73c6b7b7895feb50a50fd7792d0e1e41a2924cfc52e$"
+    },
+    {
+      "id": "reviewed-dependency-b93af6db8583eb5b",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/pull\\.sh$",
+      "kind": "^content$",
+      "line_text": "^echo\\ 'truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch'\\ >>\\ debian/patches/series$",
+      "sha256": "^d89834a4f6264d96373ca73c6b7b7895feb50a50fd7792d0e1e41a2924cfc52e$"
+    },
+    {
+      "id": "reviewed-dependency-3dcf8515c0baafc4",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^path$",
+      "segment": "^truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$"
+    },
+    {
+      "id": "reviewed-dependency-508ccf7cc32201d4",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ \\ \\*\\ TRUENAS\\ EDIT\\ START$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-72b433d036d3bcf5",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ \\ \\*\\ The\\ following\\ code\\ is\\ a\\ quirk\\ to\\ support\\ the\\ TrueNAS\\ CD\\ Builder\\.$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-3ffbad984142d991",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ \\ \\*\\ and\\ creates\\ a\\ grub\\.cfg\\ that\\ loads\\ the\\ TrueNAS\\ kernel\\.$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-657e193f47d4ba5d",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ \\ \\*\\ This\\ is\\ only\\ needed\\ for\\ TrueNAS\\ CD\\ builds,\\ and\\ should\\ not\\ be\\ used\\ in$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-7a44b9d804cf39fb",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ if\\ \\(getenv\\(\"TRUENAS_CD_BUILDER_SHIM_QUIRK\"\\)\\ \\&\\&\\ source_dirs\\[GRUB_INSTALL_PLATFORM_X86_64_EFI\\]\\)$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-8367a8e3b04c534f",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ grub_util_info\\ \\(\"======\\\\nNOTE:\\ found\\ TRUENAS_CD_BUILDER_SHIM_QUIRK\\ in\\ environment,\\ enabling\\ quirk!\\\\n======\"\\);$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-82840f742018d344",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/truenas\\-mkrescue\\-install\\-signed\\-shim\\.patch$",
+      "kind": "^content$",
+      "line_text": "^\\+\\ \\ \\ \\ \\ \\ \\ \\ \\}\\ /\\*\\ TRUENAS\\ EDIT\\ END\\ \\*/$",
+      "sha256": "^2be14320fa9ce5c84f32a2abe3bd844a8aadc275b0abe8175ca5f6a0e99478b1$"
+    },
+    {
+      "id": "reviewed-dependency-f9a25c4151f1b330",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^\\#\\#\\#\\ Local\\ TrueNAS\\ Patches\\ for\\ the\\ Grub2\\ BootLoader$",
+      "sha256": "^5c4912c20f601e900f4968fb169f9c662255ed32cd1b37576c653bc342d12b74$"
+    },
+    {
+      "id": "reviewed-dependency-14c7302a61bba2a1",
+      "classification": "upstream_dependency",
+      "rationale": "Upstream bootloader patch provenance, SBAT identity and builder environment contract; preserving it avoids changing boot compatibility or revocation semantics.",
+      "path": "^grub2/README\\.md$",
+      "kind": "^content$",
+      "line_text": "^These\\ are\\ applied\\ as\\ part\\ of\\ the\\ truenas\\ build\\ process\\ in\\ truenas/scale\\-build\\.\\ $",
+      "sha256": "^5c4912c20f601e900f4968fb169f9c662255ed32cd1b37576c653bc342d12b74$"
+    },
+    {
+      "id": "reviewed-dependency-075f8bec4f3db0df",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^py_sg3/debian/control$",
+      "kind": "^content$",
+      "line_text": "^Maintainer:\\ Umer\\ Saleem\\ <usaleem@ixsystems\\.com>$",
+      "sha256": "^465039121a1ae51e78b6f3dba8832ac59f22e384859c2c4916661bfc9ac14cf4$"
+    },
+    {
+      "id": "reviewed-dependency-9e4f9f3cf0475b3b",
+      "classification": "mandatory_attribution",
+      "rationale": "Preserved upstream maintainer/author attribution in packaging history or manual.",
+      "path": "^py_sg3/debian/changelog$",
+      "kind": "^content$",
+      "line_text": "^\\ \\-\\-\\ Umer\\ Saleem\\ <usaleem@ixsystems\\.com>\\ \\ Mon,\\ 15\\ May\\ 2023\\ 12:00:00\\ \\+0500$",
+      "sha256": "^0c048f8799be8d8dce96efca172d5b2edb2530e586b8944adf96c1d36f4ec1d6$"
+    },
+    {
+      "id": "reviewed-dependency-d3bb1a1eb1daf15d",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/truenas_keyring\\.pyi$",
+      "kind": "^path$",
+      "segment": "^truenas_keyring\\.pyi$"
+    },
+    {
+      "id": "reviewed-dependency-e468c1fde1cf4aee",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/tests/test_truenas_api_key\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_api_key\\.py$"
+    },
+    {
+      "id": "reviewed-dependency-a5c415bd25a54358",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/src/truenas_keyring\\.h$",
+      "kind": "^path$",
+      "segment": "^truenas_keyring\\.h$"
+    },
+    {
+      "id": "reviewed-dependency-42f7e133d12d5088",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/src/truenas_keyring\\.c$",
+      "kind": "^path$",
+      "segment": "^truenas_keyring\\.c$"
+    },
+    {
+      "id": "reviewed-dependency-f815c1f616ae5dd6",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/src/truenas_api_key/py\\.typed$",
+      "kind": "^path$",
+      "segment": "^truenas_api_key$"
+    },
+    {
+      "id": "reviewed-dependency-c64214369355989f",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/src/truenas_api_key/constants\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_api_key$"
+    },
+    {
+      "id": "reviewed-dependency-39500a19a23dc2ec",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/src/truenas_api_key/keyring\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_api_key$"
+    },
+    {
+      "id": "reviewed-dependency-1cc4270d9e5c8d18",
+      "classification": "upstream_dependency",
+      "rationale": "Preserved upstream source/package identity, ABI filename, module invocation or historical build provenance; not appliance display branding.",
+      "path": "^truenas_pykeyring/src/truenas_api_key/__init__\\.py$",
+      "kind": "^path$",
+      "segment": "^truenas_api_key$"
+    },
+    {
+      "id": "reviewed-contract-path-74b9872a10fcf6b2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/tests/api2/test_truecommand_roles\\.py$",
+      "segment": "^truecommand_roles\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-075c50896589ceed",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/tests/api2/test_user_truenas_admin\\.py$",
+      "segment": "^truenas_admin\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-237f33d113712e67",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/tests/unit/test_truenas_verify\\.py$",
+      "segment": "^truenas_verify\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-ba23eeeeaf79a3f1",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/debian/debian/truenas\\.target$",
+      "segment": "^truenas\\.target$"
+    },
+    {
+      "id": "reviewed-contract-path-08803d32326911c9",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/udev/rules\\.d/61\\-truenas\\-pmem\\.rules$",
+      "segment": "^truenas\\-pmem\\.rules$"
+    },
+    {
+      "id": "reviewed-contract-path-38efee551a6f2819",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/modules\\-load\\.d/truenas\\.conf$",
+      "segment": "^truenas\\.conf$"
+    },
+    {
+      "id": "reviewed-contract-path-277cad143a24d612",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/systemd/system\\-preset/10\\-truenas\\.preset$",
+      "segment": "^truenas\\.preset$"
+    },
+    {
+      "id": "reviewed-contract-path-60ac627f9a33ffab",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/modprobe\\.d/truenas\\.conf$",
+      "segment": "^truenas\\.conf$"
+    },
+    {
+      "id": "reviewed-contract-path-48f02a806ba2a9a5",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/netdata/python\\.d/truenas_arcstats\\.chart\\.py$",
+      "segment": "^truenas_arcstats\\.chart\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-f4f27a7f697434b9",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/netdata/python\\.d/truenas_cpu_usage\\.chart\\.py$",
+      "segment": "^truenas_cpu_usage\\.chart\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-f7e7d8d90cb3db20",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/netdata/python\\.d/truenas_disk_stats\\.chart\\.py$",
+      "segment": "^truenas_disk_stats\\.chart\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-239dca6f18755bc0",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/lib/netdata/python\\.d/truenas_meminfo\\.chart\\.py$",
+      "segment": "^truenas_meminfo\\.chart\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-cebf45ab0e3af1fd",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/share/snmp/mibs/TRUENAS\\-MIB\\.txt$",
+      "segment": "^TRUENAS\\-MIB\\.txt$"
+    },
+    {
+      "id": "reviewed-contract-path-cbd981c1aa736c9f",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/share/pysnmp/mibs/TRUENAS\\-MIB\\.py$",
+      "segment": "^TRUENAS\\-MIB\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-fccdd1134e1fa491",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-set\\-authentication\\-method\\.py$",
+      "segment": "^truenas\\-set\\-authentication\\-method\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-44c93492948838fd",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-autotune\\.py$",
+      "segment": "^truenas\\-autotune\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-7f45610cfaf8df7c",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-nvdimm\\.py$",
+      "segment": "^truenas\\-nvdimm\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-bfeaadae270a25ee",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-initrd\\.py$",
+      "segment": "^truenas\\-initrd\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-9644e2b6637f7cec",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/usr/local/bin/truenas\\-grub\\.py$",
+      "segment": "^truenas\\-grub\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-f3452180b10d23d4",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/etc/sysctl\\.d/10\\-truenas\\.conf$",
+      "segment": "^truenas\\.conf$"
+    },
+    {
+      "id": "reviewed-contract-path-00da774627a94e27",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/freenas/etc/syslog\\-ng/conf\\.d/truenas\\.conf$",
+      "segment": "^truenas\\.conf$"
+    },
+    {
+      "id": "reviewed-contract-path-b3d6b5c336fd8be9",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/api/v25_04_1/truenas\\.py$",
+      "segment": "^truenas\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-ac266003ef93eac8",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/api/v25_04_2/truenas\\.py$",
+      "segment": "^truenas\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-64d38ad87bebdd89",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/api/v25_04_0/truenas\\.py$",
+      "segment": "^truenas\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-92819c3531290002",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/12\\.0/2020\\-04\\-16_07\\-59_truecommand\\.py$",
+      "segment": "^truecommand\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-36d5de313576c275",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/alembic/versions/25\\.04/2024\\-09\\-25_13\\-52_remove_truenas_customerinformation\\.py$",
+      "segment": "^truenas_customerinformation\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-f1fe547303b3b486",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/truenas\\.py$",
+      "segment": "^truenas\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-7961644ae89c089d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/acme_protocol_/authenticators/truenas_connect\\.py$",
+      "segment": "^truenas_connect\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-272c2a11c5389082",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/service_/services/truecommand\\.py$",
+      "segment": "^truecommand\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-196bc29661969a7b",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truenas_connect\\.py$",
+      "segment": "^truenas_connect\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-bdf511b5b9d4ba0f",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truenas_verify\\.py$",
+      "segment": "^truenas_verify\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-78a3aa3b4263626c",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/alert/source/truecommand\\.py$",
+      "segment": "^truecommand\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-6432eb1a761b51da",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/truenas_nvdimm\\.py$",
+      "segment": "^truenas_nvdimm\\.py$"
+    },
+    {
+      "id": "reviewed-contract-path-96f81c1f4301e9c9",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/wireguard/ix\\-truecommand\\.conf\\.mako$",
+      "segment": "^truecommand\\.conf\\.mako$"
+    },
+    {
+      "id": "reviewed-contract-path-9fe4c7c6cc7147b0",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/constants/truenas\\-db\\-key\\-location\\.constant\\.ts$",
+      "segment": "^truenas\\-db\\-key\\-location\\.constant\\.ts$"
+    },
+    {
+      "id": "reviewed-contract-path-0cf179dc44526af8",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/enums/truenas\\-connect\\-status\\.enum\\.ts$",
+      "segment": "^truenas\\-connect\\-status\\.enum\\.ts$"
+    },
+    {
+      "id": "reviewed-contract-path-492c88421160bd77",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/interfaces/truenas\\-connect\\.interface\\.ts$",
+      "segment": "^truenas\\-connect\\.interface\\.ts$"
+    },
+    {
+      "id": "reviewed-contract-path-1510c2f2f8f72d3d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/interfaces/truenas\\-connect\\-config\\.interface\\.ts$",
+      "segment": "^truenas\\-connect\\-config\\.interface\\.ts$"
+    },
+    {
+      "id": "reviewed-contract-path-4c97b1efadc54a48",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.spec\\.ts$",
+      "segment": "^truenas\\-logo$"
+    },
+    {
+      "id": "reviewed-contract-path-3da2ec14bb81a876",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.spec\\.ts$",
+      "segment": "^truenas\\-logo\\.component\\.spec\\.ts$"
+    },
+    {
+      "id": "reviewed-contract-path-caf5dfe1c1805c1a",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.html$",
+      "segment": "^truenas\\-logo$"
+    },
+    {
+      "id": "reviewed-contract-path-49e02488d4d408cd",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.html$",
+      "segment": "^truenas\\-logo\\.component\\.html$"
+    },
+    {
+      "id": "reviewed-contract-path-30481449e68ec280",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.scss$",
+      "segment": "^truenas\\-logo$"
+    },
+    {
+      "id": "reviewed-contract-path-4d3ddbcb10305976",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.scss$",
+      "segment": "^truenas\\-logo\\.component\\.scss$"
+    },
+    {
+      "id": "reviewed-contract-path-0e6f16432d05fbf2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.ts$",
+      "segment": "^truenas\\-logo$"
+    },
+    {
+      "id": "reviewed-contract-path-97bb1f5cfbf61e3a",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed service/module/configuration or test filename retained for imports, package paths and compatibility. Content is classified separately.",
+      "kind": "^path$",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/truenas\\-logo/truenas\\-logo\\.component\\.ts$",
+      "segment": "^truenas\\-logo\\.component\\.ts$"
+    },
+    {
+      "id": "legacy-default-certificate-subject",
+      "classification": "upstream_dependency",
+      "kind": "^content$",
+      "path": "^truenas/src/middlewared/middlewared/plugins/crypto_/default_certificate\\.py$",
+      "line_text": "^LEGACY_DEFAULT_ORGANIZATION = 'iXsystems'$",
+      "rationale": "Exact legacy subject identity retained only to renew existing locally generated localhost certificates after upgrade; new certificates use geNASis."
     }
   ]
 }

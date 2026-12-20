@@ -611,7 +611,7 @@ sources:
   branch: bbf25266bf6ab5009b072444ebd18effeb49151a
 - name: truenas_installer
   repo: https://github.com/pi0n00r/truenas-installer
-  branch: 507f609fb1fa2771195c5b89feceb976fb438c71
+  branch: 918127a44b498cc64410e9cc33583539d3bfeae0
 - name: ipmctl
   repo: https://github.com/kilobyte/ipmctl
   branch: 7f59ecdc77d358c675b01b832fed46870359e123
@@ -727,7 +727,7 @@ sources:
   branch: 7cbf629fd078a930633176d408de36e4dd8afc59
 - name: truenas
   repo: https://github.com/pi0n00r/truenas-middleware
-  branch: b5856b8746c603889e1335ba4e72d288c228347d
+  branch: 45a52797de8e1c925d776eb19c95585a4fdec7d8
   subdir: debian
   subpackages:
     - name: middlewared
@@ -747,7 +747,7 @@ sources:
   branch: 14f4a451a9c96a1e4fc50036c61ee221530df97b
 - name: midcli
   repo: https://github.com/pi0n00r/genasis-midcli
-  branch: 3c4a2a88a426a2d75b13d0e1b08a7a7222776dfa
+  branch: 7bcf40d6972d206c9b4dc6f35296643f2393ea3e
 - name: grub2
   repo: https://github.com/pi0n00r/grub2
   branch: d1f5c43c9c8b548e2d3c740f2ecdb98f1a0e77ba

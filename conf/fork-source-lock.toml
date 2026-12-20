@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "b5856b8746c603889e1335ba4e72d288c228347d"
-commit = "b5856b8746c603889e1335ba4e72d288c228347d"
+branch = "45a52797de8e1c925d776eb19c95585a4fdec7d8"
+commit = "45a52797de8e1c925d776eb19c95585a4fdec7d8"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "LICENSE.IX",
@@ -125,6 +125,7 @@ modified_paths = [
   "src/middlewared/middlewared/api/v25_04_2/webui_main_dashboard.py",
   "src/middlewared/middlewared/apps/webshell_app.py",
   "src/middlewared/middlewared/apps/websocket_app.py",
+  "src/middlewared/middlewared/auth.py",
   "src/middlewared/middlewared/etc_files/docker/daemon.json.py",
   "src/middlewared/middlewared/etc_files/local/ssh/sshd_config.mako",
   "src/middlewared/middlewared/etc_files/motd.mako",
@@ -133,7 +134,10 @@ modified_paths = [
   "src/middlewared/middlewared/etc_files/nvmet_kernel.py",
   "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
   "src/middlewared/middlewared/plugins/account.py",
+  "src/middlewared/middlewared/plugins/account_/2fa.py",
+  "src/middlewared/middlewared/plugins/account_/privilege.py",
   "src/middlewared/middlewared/plugins/acme_protocol_/authenticators/ovh.py",
+  "src/middlewared/middlewared/plugins/acme_protocol_/authenticators/route53.py",
   "src/middlewared/middlewared/plugins/activedirectory.py",
   "src/middlewared/middlewared/plugins/activedirectory_/dns.py",
   "src/middlewared/middlewared/plugins/alert.py",
@@ -141,13 +145,18 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/apps/schema_normalization.py",
   "src/middlewared/middlewared/plugins/apps/upgrade.py",
   "src/middlewared/middlewared/plugins/apps_images/images.py",
+  "src/middlewared/middlewared/plugins/audit/audit.py",
   "src/middlewared/middlewared/plugins/audit/backend.py",
+  "src/middlewared/middlewared/plugins/audit/utils.py",
   "src/middlewared/middlewared/plugins/auth.py",
   "src/middlewared/middlewared/plugins/auth_/authenticate.py",
   "src/middlewared/middlewared/plugins/catalog/apps_util.py",
   "src/middlewared/middlewared/plugins/catalog/update.py",
   "src/middlewared/middlewared/plugins/catalog/utils.py",
   "src/middlewared/middlewared/plugins/config.py",
+  "src/middlewared/middlewared/plugins/crypto_/default_certificate.py",
+  "src/middlewared/middlewared/plugins/crypto_/generate_self_signed.py",
+  "src/middlewared/middlewared/plugins/crypto_/renew_certs.py",
   "src/middlewared/middlewared/plugins/datastore/connection.py",
   "src/middlewared/middlewared/plugins/datastore/read.py",
   "src/middlewared/middlewared/plugins/datastore/util.py",
@@ -265,7 +274,10 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/service_/services/pseudo/misc.py",
   "src/middlewared/middlewared/plugins/service_/utils.py",
   "src/middlewared/middlewared/plugins/smb.py",
+  "src/middlewared/middlewared/plugins/smb_/groupmap.py",
+  "src/middlewared/middlewared/plugins/smb_/util_net_conf.py",
   "src/middlewared/middlewared/plugins/smb_/util_passdb.py",
+  "src/middlewared/middlewared/plugins/smb_/util_sd.py",
   "src/middlewared/middlewared/plugins/smb_/util_smbconf.py",
   "src/middlewared/middlewared/plugins/supporter.py",
   "src/middlewared/middlewared/plugins/system/globalid.py",
@@ -342,6 +354,7 @@ modified_paths = [
   "tests/api2/test_smb_veeam_repo.py",
   "tests/api2/test_webshell_io.py",
   "tests/unit/plugins/test_rsync_nextcloud_acl.py",
+  "tests/unit/test_default_certificate_identity.py",
   "tests/unit/test_docker_backup_to_pool.py",
   "tests/unit/test_memory_ecc_health.py",
   "tests/unit/test_nvmet_single_controller.py",
@@ -926,8 +939,8 @@ modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"
-branch = "507f609fb1fa2771195c5b89feceb976fb438c71"
-commit = "507f609fb1fa2771195c5b89feceb976fb438c71"
+branch = "918127a44b498cc64410e9cc33583539d3bfeae0"
+commit = "918127a44b498cc64410e9cc33583539d3bfeae0"
 baseline_commit = "390ee5aa69096cd35cbb11420dbc7b448595ca03"
 modified_paths = [
   "LICENSES/AGPL-3.0.txt",
@@ -1059,7 +1072,11 @@ version = "2.4.5"
 
 [midcli]
 repo = "https://github.com/pi0n00r/genasis-midcli"
-branch = "3c4a2a88a426a2d75b13d0e1b08a7a7222776dfa"
-commit = "3c4a2a88a426a2d75b13d0e1b08a7a7222776dfa"
+branch = "7bcf40d6972d206c9b4dc6f35296643f2393ea3e"
+commit = "7bcf40d6972d206c9b4dc6f35296643f2393ea3e"
 baseline_commit = "94cb9fe342fc4ef0af03e15c4e9438ad18fb673a"
-modified_paths = ["debian/control", "midcli/context.py", "midcli/menu/items.py"]
+modified_paths = [
+  "debian/control",
+  "midcli/context.py",
+  "midcli/menu/items.py",
+]
