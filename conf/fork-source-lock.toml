@@ -6,10 +6,11 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "17e9ca2b14539005bb1a362e65608ca1cea78add"
-commit = "17e9ca2b14539005bb1a362e65608ca1cea78add"
+branch = "8acdff14509dbc07a3952d1fedc40760c68ba3b3"
+commit = "8acdff14509dbc07a3952d1fedc40760c68ba3b3"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
+  "LICENSE.IX",
   "debian/debian/control",
   "debian/debian/copyright",
   "debian/debian/postinst",
@@ -97,10 +98,10 @@ modified_paths = [
   "src/middlewared/middlewared/etc_files/docker/daemon.json.py",
   "src/middlewared/middlewared/etc_files/local/ssh/sshd_config.mako",
   "src/middlewared/middlewared/etc_files/motd.mako",
-  "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
   "src/middlewared/middlewared/etc_files/netdata/netdata.conf.mako",
   "src/middlewared/middlewared/etc_files/nfs.conf.mako",
   "src/middlewared/middlewared/etc_files/nvmet_kernel.py",
+  "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
   "src/middlewared/middlewared/plugins/account.py",
   "src/middlewared/middlewared/plugins/acme_protocol_/authenticators/ovh.py",
   "src/middlewared/middlewared/plugins/alert.py",
@@ -278,8 +279,8 @@ modified_paths = [
   "tests/api2/test_audit_nvmet.py",
   "tests/api2/test_fibre_channel.py",
   "tests/api2/test_nvmet_tcp.py",
-  "tests/api2/test_webshell_io.py",
   "tests/api2/test_smb_veeam_repo.py",
+  "tests/api2/test_webshell_io.py",
   "tests/unit/plugins/test_rsync_nextcloud_acl.py",
   "tests/unit/test_docker_backup_to_pool.py",
   "tests/unit/test_memory_ecc_health.py",
