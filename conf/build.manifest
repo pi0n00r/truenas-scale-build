@@ -483,6 +483,8 @@ sources:
 - name: truenas_pylibvirt
   repo: https://github.com/truenas/truenas_pylibvirt
   branch: eb5bf74121d20cae91f11800e3be928b5cc231f1
+  explicit_deps:
+    - truenas_pyos
 - name: truenas_pynetif
   repo: https://github.com/truenas/truenas_pynetif
   branch: 76a30b016b1e74eea944f44857e1e88e639471e3
