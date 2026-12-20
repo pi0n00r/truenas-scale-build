@@ -607,8 +607,8 @@ sources:
   explicit_deps:
     - openzfs
 - name: zettarepl
-  repo: https://github.com/truenas/zettarepl
-  branch: bbf25266bf6ab5009b072444ebd18effeb49151a
+  repo: https://github.com/pi0n00r/genasis-zettarepl
+  branch: 0dd2b71853cec83c9933eeec4328ee6e3047e504
 - name: truenas_installer
   repo: https://github.com/pi0n00r/truenas-installer
   branch: 918127a44b498cc64410e9cc33583539d3bfeae0
@@ -675,7 +675,7 @@ sources:
     - "yarn install --frozen-lockfile --network-timeout 100000"
     - "tar cvzf node_files.tgz node_modules/"
     - "rm -rf node_modules"
-  branch: e08e35dcd75c29bb48263ef8bf7434c52e00ed84
+  branch: a0b5553f94778f6e8b26f510bca86e676e0aefbe
 
 - name: sedutil
   repo: https://github.com/truenas/sedutil

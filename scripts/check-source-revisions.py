@@ -21,6 +21,7 @@ OFFICIAL = ROOT / 'conf/upstream-source-revisions-25.04.2.6.txt'
 OFFICIAL_SHA256 = '68465a48702b2af2cdfc69d8a49faff326535bda4efdb0aa8568c89d4359ef8a'
 LOCK = tomllib.loads((ROOT / 'conf/fork-source-lock.toml').read_text())
 FORK_UPSTREAM = {
+    'zettarepl': 'https://github.com/truenas/zettarepl',
     'midcli': 'https://github.com/truenas/midcli',
     'truenas': 'https://github.com/truenas/middleware',
     'truenas_binaries': 'https://github.com/truenas/binaries',

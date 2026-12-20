@@ -392,8 +392,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "e08e35dcd75c29bb48263ef8bf7434c52e00ed84"
-commit = "e08e35dcd75c29bb48263ef8bf7434c52e00ed84"
+branch = "a0b5553f94778f6e8b26f510bca86e676e0aefbe"
+commit = "a0b5553f94778f6e8b26f510bca86e676e0aefbe"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
@@ -537,6 +537,7 @@ modified_paths = [
   "src/app/pages/apps/components/select-pool-dialog/select-pool-dialog.component.spec.ts",
   "src/app/pages/apps/components/select-pool-dialog/select-pool-dialog.component.ts",
   "src/app/pages/apps/store/docker.store.ts",
+  "src/app/pages/credentials/backup-credentials/cloud-credentials-form/provider-forms/storj-provider-form/storj-provider-form.component.html",
   "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.html",
   "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.spec.ts",
   "src/app/pages/credentials/backup-credentials/ssh-connection-form/ssh-connection-form.component.ts",
@@ -1106,3 +1107,10 @@ modified_paths = [
   "midcli/context.py",
   "midcli/menu/items.py",
 ]
+
+[zettarepl]
+repo = "https://github.com/pi0n00r/genasis-zettarepl"
+branch = "0dd2b71853cec83c9933eeec4328ee6e3047e504"
+commit = "0dd2b71853cec83c9933eeec4328ee6e3047e504"
+baseline_commit = "bbf25266bf6ab5009b072444ebd18effeb49151a"
+modified_paths = ["zettarepl/transport/encryption_context.py"]
