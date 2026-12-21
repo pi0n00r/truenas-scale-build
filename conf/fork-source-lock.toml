@@ -393,8 +393,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "63b4096af56d685770a8e486f1bc48d66ac88638"
-commit = "63b4096af56d685770a8e486f1bc48d66ac88638"
+branch = "874f229e747b0dced0a91e5e4bfd923fde693f65"
+commit = "874f229e747b0dced0a91e5e4bfd923fde693f65"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
@@ -521,6 +521,8 @@ modified_paths = [
   "src/app/modules/layout/topbar/about-dialog/about-dialog.component.scss",
   "src/app/modules/layout/topbar/topbar.component.html",
   "src/app/modules/layout/topbar/topbar.component.scss",
+  "src/app/modules/layout/topbar/topbar.component.spec.ts",
+  "src/app/modules/layout/topbar/topbar.component.ts",
   "src/app/modules/layout/topbar/truenas-logo/truenas-logo.component.spec.ts",
   "src/app/modules/layout/topbar/truenas-logo/truenas-logo.component.ts",
   "src/app/modules/layout/topbar/user-menu/user-menu.component.html",
