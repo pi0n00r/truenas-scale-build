@@ -31,6 +31,7 @@ sudo -n mount -t squashfs -o loop,ro "$work/disc/live/filesystem.squashfs" "$wor
 sudo -n mount -t squashfs -o loop,ro "$work/disc/TrueNAS-SCALE.update" "$work/update"
 sudo -n mount -t squashfs -o loop,ro "$work/update/rootfs.squashfs" "$work/payload"
 python3 "$repo/scripts/check-webui-brand-locales.py" "$repo/sources/truenas_webui/src/assets/i18n" "$work/payload/usr/share/truenas/webui/assets/i18n"
+python3 "$repo/scripts/check-active-webui-branding.py" "$repo/sources/truenas_webui" "$work/payload"
 python3 "$scan" "$repo/sources" --exclude-git --out "$report/sources.jsonl"
 sudo -n python3 "$scan" "$work/disc" --out "$report/disc.jsonl"
 sudo -n python3 "$scan" "$work/update" --out "$report/update.jsonl"

@@ -18,6 +18,7 @@ trap 'rm -rf -- "$recipe_input"' EXIT
 git -C "$repo" archive --prefix=recipe/ HEAD | tar -x -C "$recipe_input"
 python3 "$repo/scripts/scan-brand-provenance.py" "$recipe_input" --out "$report/recipe.jsonl"
 python3 "$repo/scripts/check-webui-brand-locales.py" "$repo/sources/truenas_webui/src/assets/i18n"
+python3 "$repo/scripts/check-active-webui-branding.py" "$repo/sources/truenas_webui"
 python3 "$repo/scripts/scan-brand-provenance.py" "$repo/sources" --exclude-git --out "$report/sources.jsonl"
 python3 "$repo/scripts/classify-brand-provenance.py" "$report/sources.jsonl" "$report/recipe.jsonl" --rules "$repo/scripts/brand-provenance-rules.json" --out "$report/classified.jsonl"
 sha256sum "$report"/*.jsonl > "$report/SHA256SUMS.txt"
