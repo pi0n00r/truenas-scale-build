@@ -20,7 +20,7 @@ with open(a.out,"w") as out:
   out.write(json.dumps({"path":os.path.relpath(error.filename,root),"kind":"error","error":str(error)})+"\n")
   counts["unreadable"]+=1
  for base, dirs, files in os.walk(root,followlinks=False,onerror=walk_error):
-  if a.exclude_git: dirs[:]=[d for d in dirs if d!=".git"]
+  if a.exclude_git: dirs[:]=[d for d in dirs if d not in {".git", "__pycache__"}]
   links=[d for d in dirs if (Path(base)/d).is_symlink()]
   for name in files+links:
    path=Path(base)/name
