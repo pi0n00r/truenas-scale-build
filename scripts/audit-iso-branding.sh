@@ -31,6 +31,7 @@ sudo -n mount -t iso9660 -o loop,ro "$iso" "$work/disc"
 sudo -n mount -t squashfs -o loop,ro "$work/disc/live/filesystem.squashfs" "$work/installer"
 sudo -n mount -t squashfs -o loop,ro "$work/disc/TrueNAS-SCALE.update" "$work/update"
 sudo -n mount -t squashfs -o loop,ro "$work/update/rootfs.squashfs" "$work/payload"
+python3 "$repo/scripts/check-admin-console-contract.py" image "$work/payload" "$work/installer"
 # The update manifest may name only the historical installer module and kernel
 # ABI. A newly added vendor-facing field is a release failure.
 python3 - "$work/update/manifest.json" <<'MANIFEST_PY'

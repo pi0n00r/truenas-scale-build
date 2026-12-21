@@ -6,10 +6,11 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "14c19e39fc4f4cca1e7ea0a47280b1dd38137eda"
-commit = "14c19e39fc4f4cca1e7ea0a47280b1dd38137eda"
+branch = "c674384cc5d20ac370f4f702220b83b38f9055e7"
+commit = "c674384cc5d20ac370f4f702220b83b38f9055e7"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
+  "src/freenas/debian/rules",
   "LICENSE.IX",
   "README.md",
   "debian/README",
@@ -393,10 +394,12 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "8e5aae8e592c7eccecd78c7994d79cec37ed24b8"
-commit = "8e5aae8e592c7eccecd78c7994d79cec37ed24b8"
+branch = "c4d749d16a69b4a4cadd457068397df9f5656e38"
+commit = "c4d749d16a69b4a4cadd457068397df9f5656e38"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
+  "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.ts",
+  "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.spec.ts",
   "CONTRIBUTING.md",
   "README.md",
   "TRANSLATING.md",
@@ -1016,8 +1019,8 @@ modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"
-branch = "918127a44b498cc64410e9cc33583539d3bfeae0"
-commit = "918127a44b498cc64410e9cc33583539d3bfeae0"
+branch = "26ea5b26bd36f031afdd7a73cc6a96da601a1cd2"
+commit = "26ea5b26bd36f031afdd7a73cc6a96da601a1cd2"
 baseline_commit = "390ee5aa69096cd35cbb11420dbc7b448595ca03"
 modified_paths = [
   "LICENSES/AGPL-3.0.txt",
@@ -1149,8 +1152,8 @@ version = "2.4.5"
 
 [midcli]
 repo = "https://github.com/pi0n00r/genasis-midcli"
-branch = "7bcf40d6972d206c9b4dc6f35296643f2393ea3e"
-commit = "7bcf40d6972d206c9b4dc6f35296643f2393ea3e"
+branch = "7eadf03a0755b8d783d2e29f68e1f84353506493"
+commit = "7eadf03a0755b8d783d2e29f68e1f84353506493"
 baseline_commit = "94cb9fe342fc4ef0af03e15c4e9438ad18fb673a"
 modified_paths = [
   "debian/control",
