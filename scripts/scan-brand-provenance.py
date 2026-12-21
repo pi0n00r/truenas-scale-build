@@ -12,9 +12,13 @@ P = argparse.ArgumentParser()
 P.add_argument("root")
 P.add_argument("--out", required=True)
 P.add_argument("--exclude-git", action="store_true")
+P.add_argument("--opaque", action="append", default=[], metavar="RELATIVE_PATH",
+               help="Skip bytes of an exact nested container only after its contents are extracted and scanned separately")
 a=P.parse_args()
 root=Path(a.root)
-counts={"files":0,"hit_files":0,"content_hits":0,"name_hits":0,"unreadable":0,"symlinks":0}
+opaque=set(a.opaque)
+seen_opaque=set()
+counts={"files":0,"hit_files":0,"content_hits":0,"name_hits":0,"unreadable":0,"symlinks":0,"opaque_containers":0}
 with open(a.out,"w") as out:
  def walk_error(error):
   out.write(json.dumps({"path":os.path.relpath(error.filename,root),"kind":"error","error":str(error)})+"\n")
@@ -30,6 +34,12 @@ with open(a.out,"w") as out:
    for nm in NAME.finditer(rel):
     out.write(json.dumps({"path":rel,"kind":"path","match":nm.group(),"offset":nm.start(),"segment":rel[nm.start():].split("/",1)[0]})+"\n")
     counts["name_hits"]+=1;found=True
+   if rel in opaque:
+    if is_link: raise SystemExit("Nested container must be a regular file: "+rel)
+    seen_opaque.add(rel)
+    counts["opaque_containers"]+=1
+    if found: counts["hit_files"]+=1
+    continue
    if is_link:
     counts["symlinks"]+=1
     try: target=os.readlink(path)
@@ -88,4 +98,5 @@ with open(a.out,"w") as out:
      counts["content_hits"]+=1;found=True
    if found: counts["hit_files"]+=1
 print(json.dumps(counts,sort_keys=True))
+if opaque-seen_opaque: raise SystemExit("Nested containers missing from scan: "+", ".join(sorted(opaque-seen_opaque)))
 if counts["unreadable"]:sys.exit(2)

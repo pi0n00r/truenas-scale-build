@@ -25,28 +25,12 @@
       "sha256": "^3df3c1f1015a45376ec1abf56d17fda4072db74cdf2dd350e51cf4d2bc825ef0$"
     },
     {
-      "id": "reviewed-2625-active-ui-fcf88559c2d773b9",
-      "classification": "upstream_dependency",
-      "rationale": "The inventory scanner names inherited brands as search patterns to detect residual references. Exact file SHA256 fcf88559c2d773b9c7c9374ee36f3619f34591cb2cfdf7a96d0c8ccf701e0069.",
-      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
-      "kind": "^content$",
-      "sha256": "^fcf88559c2d773b9c7c9374ee36f3619f34591cb2cfdf7a96d0c8ccf701e0069$"
-    },
-    {
       "id": "reviewed-2625-active-ui-5037b95f8ee7362a",
       "classification": "upstream_dependency",
       "rationale": "The preflight uses upstream source directory names solely to locate selected code. Exact file SHA256 5037b95f8ee7362a3bcfecbe6ca5a92b594adb6e4ae39c90ab0e6555a4f803a5.",
       "path": "^recipe/scripts/preflight\\-iso\\-branding\\.sh$",
       "kind": "^content$",
       "sha256": "^5037b95f8ee7362a3bcfecbe6ca5a92b594adb6e4ae39c90ab0e6555a4f803a5$"
-    },
-    {
-      "id": "reviewed-2625-active-ui-1dabe88a4e42a5bf",
-      "classification": "upstream_dependency",
-      "rationale": "The artifact audit uses upstream package and filesystem names to locate exact installed bytes. Exact file SHA256 1dabe88a4e42a5bfcea61ea6e91419e3acc7eb7adb115f9c8a9d60e5c2457533.",
-      "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
-      "kind": "^content$",
-      "sha256": "^1dabe88a4e42a5bfcea61ea6e91419e3acc7eb7adb115f9c8a9d60e5c2457533$"
     },
     {
       "id": "reviewed-2625-active-ui-91ff0fe4059922e5",
@@ -317,14 +301,6 @@
       "path": "^recipe/scale_build/utils/manifest\\.py$",
       "kind": "^content$",
       "sha256": "^065fc003f056b76eab1e7575ba939e1c20be2f70ea7757042acbbc2a7ca489bc$"
-    },
-    {
-      "id": "reviewed-2625-recipe-ea0e368da2319b71-content",
-      "classification": "upstream_dependency",
-      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 ea0e368da2319b714ffad98a69bcb819f66226cf7a304653b46f17d3ef1b5558.",
-      "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
-      "kind": "^content$",
-      "sha256": "^ea0e368da2319b714ffad98a69bcb819f66226cf7a304653b46f17d3ef1b5558$"
     },
     {
       "id": "reviewed-2625-recipe-a84291222ef3945e-content",
@@ -6851,42 +6827,6 @@
       "rationale": "Release audit policy records inherited names and exact reviewed contexts; this policy is build tooling, not appliance branding. Its own contents cannot be self-hash-bound."
     },
     {
-      "id": "cloud-scan-tool-4f5d8bf7a7b212b1",
-      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
-      "kind": "^content$",
-      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
-      "line_text": "^RX\\ =\\ re\\.compile\\(rb\"truenas\\|ixsystems\\|truecommand\\|truecloud\",\\ re\\.I\\)$",
-      "classification": "upstream_dependency",
-      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
-    },
-    {
-      "id": "cloud-scan-tool-6a957b1019297c76",
-      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
-      "kind": "^content$",
-      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
-      "line_text": "^NAME\\ =\\ re\\.compile\\(r\"truenas\\|ixsystems\\|truecommand\\|truecloud\",\\ re\\.I\\)$",
-      "classification": "upstream_dependency",
-      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
-    },
-    {
-      "id": "cloud-scan-tool-eb4b3b00e252c954",
-      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
-      "kind": "^content$",
-      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
-      "line_text": "^\\ \\ \\ \\ if\\ not\\ any\\(brand\\.encode\\(codec\\)\\ in\\ data\\.lower\\(\\)\\ for\\ brand\\ in\\ \\(\"truenas\",\"ixsystems\",\"truecommand\",\"truecloud\"\\)\\):\\ continue$",
-      "classification": "upstream_dependency",
-      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
-    },
-    {
-      "id": "cloud-scan-tool-66fd8897d2103e8c",
-      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
-      "kind": "^content$",
-      "sha256": "^bc40fbe95cafd7723008e32f9db4be5ca2fce4d41a16c9f816ef38dc111bf329$",
-      "line_text": "^\\ \\ \\ \\ for\\ m\\ in\\ re\\.finditer\\(r\"truenas\\|ixsystems\\|truecommand\\|truecloud\",decoded,re\\.I\\):$",
-      "classification": "upstream_dependency",
-      "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
-    },
-    {
       "id": "cloud-scan-tool-a9d5a0dff667b7e6",
       "path": "^recipe/scripts/check\\-webui\\-brand\\-locales\\.py$",
       "kind": "^content$",
@@ -7658,14 +7598,6 @@
       "kind": "^path$"
     },
     {
-      "id": "committed-2625-audit-script-format-paths",
-      "classification": "upstream_dependency",
-      "rationale": "Exact committed image-audit script names the legacy update member, selected source directory and installer package paths required to inspect the image; it is a build tool, not appliance UI. SHA256 f5c1652755f1762f18845b8fc7bd20f484172b95d0aed969beb78c9beab9f424.",
-      "path": "^recipe/scripts/audit-iso-branding\\.sh$",
-      "kind": "^content$",
-      "sha256": "^f5c1652755f1762f18845b8fc7bd20f484172b95d0aed969beb78c9beab9f424$"
-    },
-    {
       "id": "selected-ui-support-api",
       "classification": "upstream_dependency",
       "rationale": "The selected Support card uses the existing truenas.is_production and truenas.set_production middleware RPC names; its vendor ticket and proactive-support controls are removed. Exact SHA256 591fa21567f2952335d10e0762c63a4df2f0b50bba16ce3c88f5beeaaa81b7c3.",
@@ -7911,6 +7843,54 @@
       "path": "^recipe/scripts/check\\-version\\-package\\.py$",
       "kind": "^content$",
       "sha256": "^e222e6506aa602495bb9c7507c6eceb51d81fd0f860907b740b69923125be551$"
+    },
+    {
+      "id": "release-gate-audit-iso-branding",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed release-audit program identifies inherited brands to reject unreviewed appliance branding; build tooling only. SHA256 2c9c5512fc8ca79699f4f7149a17749dee66ba23833e4bb658a5796d3fc6e905.",
+      "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^2c9c5512fc8ca79699f4f7149a17749dee66ba23833e4bb658a5796d3fc6e905$"
+    },
+    {
+      "id": "release-gate-scan-brand-provenance",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed release-audit program identifies inherited brands to reject unreviewed appliance branding; build tooling only. SHA256 5ac32443e64a118cf2ea295207b221c10d7e007a5ccc5d6c6a53619fca32bacf.",
+      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
+      "kind": "^content$",
+      "sha256": "^5ac32443e64a118cf2ea295207b221c10d7e007a5ccc5d6c6a53619fca32bacf$"
+    },
+    {
+      "id": "update-manifest-structurally-verified-legacy-ids",
+      "classification": "upstream_dependency",
+      "rationale": "The ISO audit validates the update manifest schema and confines inherited names to installer checksums and the kernel ABI before classifying these values.",
+      "path": "^manifest\\.json$",
+      "kind": "^content$",
+      "token": "^truenas(?:_install)?$"
+    },
+    {
+      "id": "installed-loader-cache-library-abi",
+      "classification": "upstream_dependency",
+      "rationale": "Dynamic-loader cache entries identify the two installed legacy ABI library names; they are not UI copy.",
+      "path": "^var/cache/ldconfig/aux\\-cache$",
+      "kind": "^content$",
+      "token": "^libtruenas_(?:scram|pwenc)\\.so\\.1$"
+    },
+    {
+      "id": "installed-apt-state-selected-package-names",
+      "classification": "upstream_dependency",
+      "rationale": "APT auto-installed state uses selected Debian package identifiers and kernel ABI; anchored to the five observed package names.",
+      "path": "^var/lib/apt/extended_states$",
+      "kind": "^content$",
+      "line_text": "^Package: (?:python3-truenas-(?:verify|ipaclient|api-client)|truenas-binaries|openzfs-zfs-modules-[A-Za-z0-9.+_-]+\\+truenas)$"
+    },
+    {
+      "id": "initramfs-hardware-network-match",
+      "classification": "upstream_dependency",
+      "rationale": "The six extracted initramfs network link rules match the upstream F-series SMBIOS model to its NIC names; required for appliance hardware compatibility.",
+      "path": "^usr/lib/systemd/network/10-enp(?:141_s0f4d1_cxgb|141_s0f4_cxgb|135_s0f4d1_cxgb|135_s0f4_cxgb|135_141_s0f1np1_mlx|135_141_s0f0np0_mlx)\\.link$",
+      "kind": "^content$",
+      "line_text": "^Firmware=smbios\\-field\\(product_name\\ \\$=\\ \"TRUENAS\\-F\\*\"\\)$"
     }
   ]
 }
