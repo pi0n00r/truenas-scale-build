@@ -7703,7 +7703,7 @@
       "rationale": "The exact committed source lock records upstream repository, package and protocol filenames; it is a build recipe, not buyer UI. Exact SHA256 2f7515b364583372aec888ae8998336b408e9db9eaa1b4a33d0df18339c1736a.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^aac6148d280887454ecfe8b098bd5f76c0ae5e9ff9fd6c3c225373c6d4a4fffd$"
+      "sha256": "^cfa624bcac6bc168e41e7178c56dbe8210baf963a9b09d386a23095aa7ed4c35$"
     },
     {
       "id": "selected-recipe-build-manifest",
@@ -7711,7 +7711,15 @@
       "rationale": "The exact committed manifest records inherited package names, kernel ABI and source repository locations required for this build; it is a build recipe, not buyer UI. Exact SHA256 a06e5ea6c1bde793b4bbb4e683192813fb07c7fc4abc68864bf9484fba7c77ad.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^0b7d2ca250c033a9f7e262b90b610e330d5617182be15b544426336ba3c9d121$"
+      "sha256": "^71dea6fe48f7dfecb34e1f1b793b18689644828a03c230f34d8545ffbe84931c$"
+    },
+    {
+      "id": "selected-ui-production-no-sourcemaps",
+      "classification": "upstream_dependency",
+      "rationale": "Exact selected Angular project configuration retains upstream build target names while disabling production source maps; it is build metadata, not appliance presentation. SHA256 a0a1e2961f11c6ee14e38029a2370ba4391a879be6fa60a051233d0d9cee96e9.",
+      "path": "^truenas_webui/angular\\.json$",
+      "kind": "^content$",
+      "sha256": "^a0a1e2961f11c6ee14e38029a2370ba4391a879be6fa60a051233d0d9cee96e9$"
     }
   ]
 }

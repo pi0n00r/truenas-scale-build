@@ -393,13 +393,14 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "15c9e83665826c19c680d9a4e0e4774034101037"
-commit = "15c9e83665826c19c680d9a4e0e4774034101037"
+branch = "8e5aae8e592c7eccecd78c7994d79cec37ed24b8"
+commit = "8e5aae8e592c7eccecd78c7994d79cec37ed24b8"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
   "README.md",
   "TRANSLATING.md",
+  "angular.json",
   "debian/control",
   "debian/rules",
   "docker/nginx.conf",
