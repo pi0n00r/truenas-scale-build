@@ -1,6 +1,356 @@
 {
   "rules": [
     {
+      "id": "reviewed-2625-recipe-ca6d9ec2a81f8ad0-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed project document names the historical TrueNAS source baseline, original vendor, or upstream compatibility; it does not claim official association. File SHA256 ca6d9ec2a81f8ad03b36a573cbf76c144840ead419057fd116dc42015996b1b1.",
+      "path": "^recipe/FORK\\-BASELINE\\-24\\.10\\.2\\.4\\.md$",
+      "kind": "^content$",
+      "sha256": "^ca6d9ec2a81f8ad03b36a573cbf76c144840ead419057fd116dc42015996b1b1$"
+    },
+    {
+      "id": "reviewed-2625-recipe-27c625071efb0667-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed project document names the historical TrueNAS source baseline, original vendor, or upstream compatibility; it does not claim official association. File SHA256 27c625071efb0667989f0ef6b9811c82b5650f1f90ebd7fac112dd8c9d6e0a5e.",
+      "path": "^recipe/GOLDEN\\-GATE\\.md$",
+      "kind": "^content$",
+      "sha256": "^27c625071efb0667989f0ef6b9811c82b5650f1f90ebd7fac112dd8c9d6e0a5e$"
+    },
+    {
+      "id": "reviewed-2625-recipe-a5e65f397dd8e0fc-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 a5e65f397dd8e0fc0078c8a14adea6f0416be08cdd689ac1bb3e386742465ca8.",
+      "path": "^recipe/Makefile$",
+      "kind": "^content$",
+      "sha256": "^a5e65f397dd8e0fc0078c8a14adea6f0416be08cdd689ac1bb3e386742465ca8$"
+    },
+    {
+      "id": "reviewed-2625-recipe-bad3266669985f8a-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed project document names the historical TrueNAS source baseline, original vendor, or upstream compatibility; it does not claim official association. File SHA256 bad3266669985f8aa836c90690f15f4d94c17cf5588b3db09297178b15427a7a.",
+      "path": "^recipe/OPENZFS\\-2\\.3\\.9\\.md$",
+      "kind": "^content$",
+      "sha256": "^bad3266669985f8aa836c90690f15f4d94c17cf5588b3db09297178b15427a7a$"
+    },
+    {
+      "id": "reviewed-2625-recipe-21264839b383b8f0-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed project document names the historical TrueNAS source baseline, original vendor, or upstream compatibility; it does not claim official association. File SHA256 21264839b383b8f0ff6087f6fd6fc305f84b14351134f1fa523db935911cf7b1.",
+      "path": "^recipe/README\\.md$",
+      "kind": "^content$",
+      "sha256": "^21264839b383b8f0ff6087f6fd6fc305f84b14351134f1fa523db935911cf7b1$"
+    },
+    {
+      "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 27c8d05f5e523ba888a2dfa14451e225ade7b0f85adb0bdb0bc3a21ee57ee9c8.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^27c8d05f5e523ba888a2dfa14451e225ade7b0f85adb0bdb0bc3a21ee57ee9c8$"
+    },
+    {
+      "id": "reviewed-2625-recipe-2c19cf050432ebb3-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 2c19cf050432ebb3b85550021518d53dfd126139181c9968c989e4136255354b.",
+      "path": "^recipe/conf/cd\\-files/etc/avahi/services/TRUENAS_INSTALLER\\.service$",
+      "kind": "^path$"
+    },
+    {
+      "id": "reviewed-2625-recipe-2c19cf050432ebb3-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 2c19cf050432ebb3b85550021518d53dfd126139181c9968c989e4136255354b.",
+      "path": "^recipe/conf/cd\\-files/etc/avahi/services/TRUENAS_INSTALLER\\.service$",
+      "kind": "^content$",
+      "sha256": "^2c19cf050432ebb3b85550021518d53dfd126139181c9968c989e4136255354b$"
+    },
+    {
+      "id": "reviewed-2625-recipe-c77e3b1bd278283a-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 c77e3b1bd278283abddf072ca8bb0eee9a4b08a1022a5d19acb681bb0c8a2490.",
+      "path": "^recipe/conf/cd\\-files/root/\\.bash_profile$",
+      "kind": "^content$",
+      "sha256": "^c77e3b1bd278283abddf072ca8bb0eee9a4b08a1022a5d19acb681bb0c8a2490$"
+    },
+    {
+      "id": "reviewed-2625-recipe-d020ae46a72ca5f4-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 d020ae46a72ca5f466f51b299c7398b3ae2b5dd94f330e3961375fe43f4c7faf.",
+      "path": "^recipe/conf/cd\\-files/sbin/mount\\-cd$",
+      "kind": "^content$",
+      "sha256": "^d020ae46a72ca5f466f51b299c7398b3ae2b5dd94f330e3961375fe43f4c7faf$"
+    },
+    {
+      "id": "reviewed-2625-recipe-bede4cb4ac706afc-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 bede4cb4ac706afc3916a43d2e1f2d122f2f9341296b0da834ffac0a38837d47.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^bede4cb4ac706afc3916a43d2e1f2d122f2f9341296b0da834ffac0a38837d47$"
+    },
+    {
+      "id": "reviewed-2625-recipe-b77608eb8ddd7cd8-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build configuration retains source, package, kernel, APT key or installer discovery identifiers required by the selected recipe. File SHA256 b77608eb8ddd7cd8903cfdfb1c434d99d813abd7cdba4079883f150768b05483.",
+      "path": "^recipe/conf/upstream\\-source\\-revisions\\-25\\.04\\.2\\.6\\.txt$",
+      "kind": "^content$",
+      "sha256": "^b77608eb8ddd7cd8903cfdfb1c434d99d813abd7cdba4079883f150768b05483$"
+    },
+    {
+      "id": "reviewed-2625-recipe-7d1bb8524f4a6ed2-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 7d1bb8524f4a6ed2375e413dd43b0c66e70e5f2e41fd5f460e804ef26eec831b.",
+      "path": "^recipe/keys/truenas\\.gpg$",
+      "kind": "^path$"
+    },
+    {
+      "id": "reviewed-2625-recipe-c127174a397361af-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 c127174a397361af0790d46ae40c52c7307f38f668bea1d8f0700d4c006b64c0.",
+      "path": "^recipe/scale_build/config\\.py$",
+      "kind": "^content$",
+      "sha256": "^c127174a397361af0790d46ae40c52c7307f38f668bea1d8f0700d4c006b64c0$"
+    },
+    {
+      "id": "reviewed-2625-recipe-953a368a1b5495b5-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 953a368a1b5495b5596f0880a01a52b1502cf0e021a7ac0be7c24314905474a7.",
+      "path": "^recipe/scale_build/image/iso\\.py$",
+      "kind": "^content$",
+      "sha256": "^953a368a1b5495b5596f0880a01a52b1502cf0e021a7ac0be7c24314905474a7$"
+    },
+    {
+      "id": "reviewed-2625-recipe-f324e2557ba079d8-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 f324e2557ba079d8098bf9806d2a46e9bb868901f2e9c9fee61f6f972f5334e5.",
+      "path": "^recipe/scale_build/image/manifest\\.py$",
+      "kind": "^content$",
+      "sha256": "^f324e2557ba079d8098bf9806d2a46e9bb868901f2e9c9fee61f6f972f5334e5$"
+    },
+    {
+      "id": "reviewed-2625-recipe-99cb83e9ee8a2a0a-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 99cb83e9ee8a2a0af66219f48082e488c350e24a7e4d56aaff8b8e8ea8ff7a6a.",
+      "path": "^recipe/scale_build/image/mtree\\.py$",
+      "kind": "^content$",
+      "sha256": "^99cb83e9ee8a2a0af66219f48082e488c350e24a7e4d56aaff8b8e8ea8ff7a6a$"
+    },
+    {
+      "id": "reviewed-2625-recipe-ac145463610e8057-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 ac145463610e8057894450e2d192d9e2fede518bae7bdf78d090502146eb5f54.",
+      "path": "^recipe/scale_build/image/update\\.py$",
+      "kind": "^content$",
+      "sha256": "^ac145463610e8057894450e2d192d9e2fede518bae7bdf78d090502146eb5f54$"
+    },
+    {
+      "id": "reviewed-2625-recipe-2df120a75f2ca784-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 2df120a75f2ca7841aa832e6bc505c229cd273ca9d5bbb4d4a0edbacb55eebdb.",
+      "path": "^recipe/scale_build/iso\\.py$",
+      "kind": "^content$",
+      "sha256": "^2df120a75f2ca7841aa832e6bc505c229cd273ca9d5bbb4d4a0edbacb55eebdb$"
+    },
+    {
+      "id": "reviewed-2625-recipe-e7c2bee58664bd53-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 e7c2bee58664bd539aa3cd7e646294d3c25c6351df99687e9b19181840e9e8bb.",
+      "path": "^recipe/scale_build/packages/build\\.py$",
+      "kind": "^content$",
+      "sha256": "^e7c2bee58664bd539aa3cd7e646294d3c25c6351df99687e9b19181840e9e8bb$"
+    },
+    {
+      "id": "reviewed-2625-recipe-ac44a27cde19bf25-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 ac44a27cde19bf251eea66faae90d8edb076da8d35c8d1360b1f9c440188d114.",
+      "path": "^recipe/scale_build/packages/git\\.py$",
+      "kind": "^content$",
+      "sha256": "^ac44a27cde19bf251eea66faae90d8edb076da8d35c8d1360b1f9c440188d114$"
+    },
+    {
+      "id": "reviewed-2625-recipe-6fbc2ced2176889f-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 6fbc2ced2176889f21448d464f98a6d84329f864b5263b2e1367f4b0ec08436d.",
+      "path": "^recipe/scale_build/packages/package\\.py$",
+      "kind": "^content$",
+      "sha256": "^6fbc2ced2176889f21448d464f98a6d84329f864b5263b2e1367f4b0ec08436d$"
+    },
+    {
+      "id": "reviewed-2625-recipe-5f169b134bedc59d-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 5f169b134bedc59def8e2dfd8e0760ff72b1d4e2d5a86665cd856f21355e8023.",
+      "path": "^recipe/scale_build/tests/unit/assets/binary_packages$",
+      "kind": "^content$",
+      "sha256": "^5f169b134bedc59def8e2dfd8e0760ff72b1d4e2d5a86665cd856f21355e8023$"
+    },
+    {
+      "id": "reviewed-2625-recipe-2a63bcf6a29647b7-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 2a63bcf6a29647b737de071a454b9dc910eea9ffeebf112b4104fa6741443930.",
+      "path": "^recipe/scale_build/tests/unit/test_archived_source_checkout\\.py$",
+      "kind": "^content$",
+      "sha256": "^2a63bcf6a29647b737de071a454b9dc910eea9ffeebf112b4104fa6741443930$"
+    },
+    {
+      "id": "reviewed-2625-recipe-72632aaaf1ac9546-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 72632aaaf1ac9546caf0c0b349bf5d2bc61cf92cd8d1282287718f74386d3991.",
+      "path": "^recipe/scale_build/tests/unit/test_installer_efi_restore\\.py$",
+      "kind": "^content$",
+      "sha256": "^72632aaaf1ac9546caf0c0b349bf5d2bc61cf92cd8d1282287718f74386d3991$"
+    },
+    {
+      "id": "reviewed-2625-recipe-e8cfb0ca00be1bae-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 e8cfb0ca00be1baeda959dd93ea66fd17a8f99b3ec104f7122eec9646a6346cb.",
+      "path": "^recipe/scale_build/tests/unit/test_installer_kmip_precheck\\.py$",
+      "kind": "^content$",
+      "sha256": "^e8cfb0ca00be1baeda959dd93ea66fd17a8f99b3ec104f7122eec9646a6346cb$"
+    },
+    {
+      "id": "reviewed-2625-recipe-db329387c3ed7f09-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 db329387c3ed7f092684fc749809604e2f887f4daa4999604f1404e221f33c94.",
+      "path": "^recipe/scale_build/tests/unit/test_locked_fork_sources\\.py$",
+      "kind": "^content$",
+      "sha256": "^db329387c3ed7f092684fc749809604e2f887f4daa4999604f1404e221f33c94$"
+    },
+    {
+      "id": "reviewed-2625-recipe-2404c32686fda88e-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 2404c32686fda88eb7fe2ebef346863e9f7d7ecb0d5f29d899c0149516b18280.",
+      "path": "^recipe/scale_build/tests/unit/test_package_rebuild_logic\\.py$",
+      "kind": "^content$",
+      "sha256": "^2404c32686fda88eb7fe2ebef346863e9f7d7ecb0d5f29d899c0149516b18280$"
+    },
+    {
+      "id": "reviewed-2625-recipe-8714eb394a14222e-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 8714eb394a14222e5c786521a9c61fca13058e958fe48ce452c0db91dcbf3a49.",
+      "path": "^recipe/scale_build/upstream_package_updates\\.py$",
+      "kind": "^content$",
+      "sha256": "^8714eb394a14222e5c786521a9c61fca13058e958fe48ce452c0db91dcbf3a49$"
+    },
+    {
+      "id": "reviewed-2625-recipe-8b6fc850c7614ef2-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 8b6fc850c7614ef268e0efe8f504c3b4a8449a1f4a5d770ade4eec8f1b91c435.",
+      "path": "^recipe/scale_build/utils/kernel\\.py$",
+      "kind": "^content$",
+      "sha256": "^8b6fc850c7614ef268e0efe8f504c3b4a8449a1f4a5d770ade4eec8f1b91c435$"
+    },
+    {
+      "id": "reviewed-2625-recipe-065fc003f056b76e-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 065fc003f056b76eab1e7575ba939e1c20be2f70ea7757042acbbc2a7ca489bc.",
+      "path": "^recipe/scale_build/utils/manifest\\.py$",
+      "kind": "^content$",
+      "sha256": "^065fc003f056b76eab1e7575ba939e1c20be2f70ea7757042acbbc2a7ca489bc$"
+    },
+    {
+      "id": "reviewed-2625-recipe-ea0e368da2319b71-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 ea0e368da2319b714ffad98a69bcb819f66226cf7a304653b46f17d3ef1b5558.",
+      "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^ea0e368da2319b714ffad98a69bcb819f66226cf7a304653b46f17d3ef1b5558$"
+    },
+    {
+      "id": "reviewed-2625-recipe-a84291222ef3945e-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 a84291222ef3945eaba9581c89d70495b86ebf0f374c09e5122328d730350ce6.",
+      "path": "^recipe/scripts/check\\-25\\-04\\-surface\\-parity\\.py$",
+      "kind": "^content$",
+      "sha256": "^a84291222ef3945eaba9581c89d70495b86ebf0f374c09e5122328d730350ce6$"
+    },
+    {
+      "id": "reviewed-2625-recipe-bed5e0cf1c88551c-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 bed5e0cf1c88551c95781bbd25d61bff9f6ee83d6dac83ff5220b0c47ddc1348.",
+      "path": "^recipe/scripts/check\\-middleware\\-notice\\-boundary\\.py$",
+      "kind": "^content$",
+      "sha256": "^bed5e0cf1c88551c95781bbd25d61bff9f6ee83d6dac83ff5220b0c47ddc1348$"
+    },
+    {
+      "id": "reviewed-2625-recipe-556d17a4239851ff-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 556d17a4239851ff1519137263b1bafbdedf38ca4aaf259ed72bcc01854c7fb9.",
+      "path": "^recipe/scripts/check\\-source\\-revisions\\.py$",
+      "kind": "^content$",
+      "sha256": "^556d17a4239851ff1519137263b1bafbdedf38ca4aaf259ed72bcc01854c7fb9$"
+    },
+    {
+      "id": "reviewed-2625-recipe-21826e25f602ebc6-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 21826e25f602ebc6b8b059d6ba176efc3f725501ee246f221a8dd5275f8da25e.",
+      "path": "^recipe/scripts/check\\-vendor\\-payload\\.py$",
+      "kind": "^content$",
+      "sha256": "^21826e25f602ebc6b8b059d6ba176efc3f725501ee246f221a8dd5275f8da25e$"
+    },
+    {
+      "id": "reviewed-2625-recipe-fdcb508a1f8bb9ae-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 fdcb508a1f8bb9ae3d152100eae2407d549e77e7b7d045b9655b3be558173dce.",
+      "path": "^recipe/scripts/incus/170\\-genasis\\-os\\-identity\\.patch$",
+      "kind": "^content$",
+      "sha256": "^fdcb508a1f8bb9ae3d152100eae2407d549e77e7b7d045b9655b3be558173dce$"
+    },
+    {
+      "id": "reviewed-2625-recipe-e2fdb012e0880be6-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 e2fdb012e0880be62e98db5d388823b2324102f1c2f9c359904e69d8cc92e3a4.",
+      "path": "^recipe/scripts/incus/README\\.md$",
+      "kind": "^content$",
+      "sha256": "^e2fdb012e0880be62e98db5d388823b2324102f1c2f9c359904e69d8cc92e3a4$"
+    },
+    {
+      "id": "reviewed-2625-recipe-216f80e4502c2e2d-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 216f80e4502c2e2de321f7e4d68bb7973061315dffe281dd9fd8805ba49b4bab.",
+      "path": "^recipe/scripts/preflight\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^216f80e4502c2e2de321f7e4d68bb7973061315dffe281dd9fd8805ba49b4bab$"
+    },
+    {
+      "id": "reviewed-2625-recipe-2840d39b5587a8a3-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 2840d39b5587a8a3aac295babc011ade7d1816716a95cd4ef6b52cdaf5aa0614.",
+      "path": "^recipe/scripts/verify\\-fork\\-payload\\.py$",
+      "kind": "^content$",
+      "sha256": "^2840d39b5587a8a3aac295babc011ade7d1816716a95cd4ef6b52cdaf5aa0614$"
+    },
+    {
+      "id": "reviewed-2625-recipe-85859186daf9a387-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 85859186daf9a3878f8a891ded67c2bb175268083d0f81a9693fa0f242138b7b.",
+      "path": "^recipe/tests/test_brand_scan\\.py$",
+      "kind": "^content$",
+      "sha256": "^85859186daf9a3878f8a891ded67c2bb175268083d0f81a9693fa0f242138b7b$"
+    },
+    {
+      "id": "reviewed-2625-recipe-d49002bee68d388c-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 d49002bee68d388ca4293d51274f97c82d173d59fed0327f3a40090bfbdabfe8.",
+      "path": "^recipe/tests/test_ovmf_upgrade_precheck\\.py$",
+      "kind": "^content$",
+      "sha256": "^d49002bee68d388ca4293d51274f97c82d173d59fed0327f3a40090bfbdabfe8$"
+    },
+    {
+      "id": "reviewed-2625-recipe-dbf2003e562551c9-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installer source retains upstream module, boot dataset and migration identifiers required to operate or recognize prior versions. File SHA256 dbf2003e562551c9f9b416e23b8c64726c438ccae951a94b103536bcda841f5f.",
+      "path": "^recipe/truenas_install/__main__\\.py$",
+      "kind": "^content$",
+      "sha256": "^dbf2003e562551c9f9b416e23b8c64726c438ccae951a94b103536bcda841f5f$"
+    },
+    {
+      "id": "reviewed-2625-recipe-66ec19cf80673801-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installer source retains upstream module, boot dataset and migration identifiers required to operate or recognize prior versions. File SHA256 66ec19cf80673801542c3f4197df1454d4cd1cced4821e981078b9731e2496f8.",
+      "path": "^recipe/truenas_install/fhs\\.py$",
+      "kind": "^content$",
+      "sha256": "^66ec19cf80673801542c3f4197df1454d4cd1cced4821e981078b9731e2496f8$"
+    },
+    {
       "id": "reviewed-2625-source-9ffee6a2df65c67b3894",
       "classification": "mandatory_attribution",
       "rationale": "The login notice credits upstream iXsystems software while presenting geNASis as the appliance. This file hash is pinned.",
