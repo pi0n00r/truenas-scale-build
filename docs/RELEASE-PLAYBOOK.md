@@ -104,7 +104,17 @@ Record the prior version/configuration and the exact installed update hash.
 Exercise boot, sign-in, shell, complete configuration/backup downloads,
 dashboard, Apps/image management, existing backup tasks, mail edition text,
 certificate/SED controls and the edition's supported features. Confirm API/UI
-agreement: absent services must not retain broken controls.
+agreement: absent services must not retain broken controls. On a fresh install,
+check NVMe host NQN and target Base NQN after first boot, not only source text:
+both must use the geNASis default. On an upgrade, existing NQNs must remain
+unchanged because initiators refer to those exact identifiers.
+
+For NVMe-oF, exercise UI creation of a TCP port/subsystem, target service start,
+initiator discovery/connection and UI reload of the global setting while the
+port is active. A failed save must not silently persist a new setting. For
+NFS/RDMA and NVMe/RDMA, inspect the UI and API capability gate on a machine
+without a supported NIC; leave the controls disabled and verify rejected writes
+leave configuration unchanged. Physical data-path acceptance remains distinct.
 
 Compare pool features before and after. Verify the optional feature-upgrade UI
 and backend path without enabling new flags. Verify hardware and performance
