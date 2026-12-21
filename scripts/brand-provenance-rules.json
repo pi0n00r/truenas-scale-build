@@ -1,6 +1,18 @@
 {
   "rules": [
     {
+      "id": "installed-dpkg-package-ledger",
+      "classification": "upstream_dependency",
+      "rationale": "dpkg status and maintainer records preserve exact upstream package, dependency, source and service identifiers for package upgrades; these are internal package metadata, not appliance UI.",
+      "path": "^var/lib/dpkg/(?:status(?:-old)?|info/.*)$"
+    },
+    {
+      "id": "installed-apt-dpkg-transaction-logs",
+      "classification": "upstream_dependency",
+      "rationale": "APT and dpkg transaction logs record exact upstream package names and versions installed in this image; they are internal build history, not appliance UI.",
+      "path": "^var/log/(?:dpkg\\.log|apt/(?:history\\.log|term\\.log))$"
+    },
+    {
       "id": "installed-middleware-api-method-identifiers",
       "classification": "upstream_dependency",
       "rationale": "Generated middleware API reference retains the truenas service method namespace and link targets for wire compatibility; this rule covers identifiers only, not prose.",
