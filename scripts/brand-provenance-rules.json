@@ -1,6 +1,78 @@
 {
   "rules": [
     {
+      "id": "reviewed-2625-active-ui-3aabbc7a7306c3a0",
+      "classification": "upstream_dependency",
+      "rationale": "The selected helptext retains only source repository provenance; active vendor cloud tooltip was removed. Exact file SHA256 3aabbc7a7306c3a098254f121f142e2e17c1fbbc34994648c7167a5f2e7f74e3.",
+      "path": "^truenas_webui/src/app/helptext/topbar\\.ts$",
+      "kind": "^content$",
+      "sha256": "^3aabbc7a7306c3a098254f121f142e2e17c1fbbc34994648c7167a5f2e7f74e3$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-d39e8275352e08a8",
+      "classification": "upstream_dependency",
+      "rationale": "The selected top bar retains only a source repository AI-NOTICE identifier; inherited vendor cloud controls were removed. Exact file SHA256 d39e8275352e08a829236e4c3c1c3e039b049113576b28d7998755e89c80a8e2.",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/topbar\\.component\\.html$",
+      "kind": "^content$",
+      "sha256": "^d39e8275352e08a829236e4c3c1c3e039b049113576b28d7998755e89c80a8e2$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-3df3c1f1015a4537",
+      "classification": "upstream_dependency",
+      "rationale": "The selected top bar uses legacy internal component and repository identifiers; inherited vendor cloud controls were removed and the active UI gate rejects their return. Exact file SHA256 3df3c1f1015a45376ec1abf56d17fda4072db74cdf2dd350e51cf4d2bc825ef0.",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/topbar\\.component\\.ts$",
+      "kind": "^content$",
+      "sha256": "^3df3c1f1015a45376ec1abf56d17fda4072db74cdf2dd350e51cf4d2bc825ef0$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-fcf88559c2d773b9",
+      "classification": "upstream_dependency",
+      "rationale": "The inventory scanner names inherited brands as search patterns to detect residual references. Exact file SHA256 fcf88559c2d773b9c7c9374ee36f3619f34591cb2cfdf7a96d0c8ccf701e0069.",
+      "path": "^recipe/scripts/scan\\-brand\\-provenance\\.py$",
+      "kind": "^content$",
+      "sha256": "^fcf88559c2d773b9c7c9374ee36f3619f34591cb2cfdf7a96d0c8ccf701e0069$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-5037b95f8ee7362a",
+      "classification": "upstream_dependency",
+      "rationale": "The preflight uses upstream source directory names solely to locate selected code. Exact file SHA256 5037b95f8ee7362a3bcfecbe6ca5a92b594adb6e4ae39c90ab0e6555a4f803a5.",
+      "path": "^recipe/scripts/preflight\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^5037b95f8ee7362a3bcfecbe6ca5a92b594adb6e4ae39c90ab0e6555a4f803a5$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-1dabe88a4e42a5bf",
+      "classification": "upstream_dependency",
+      "rationale": "The artifact audit uses upstream package and filesystem names to locate exact installed bytes. Exact file SHA256 1dabe88a4e42a5bfcea61ea6e91419e3acc7eb7adb115f9c8a9d60e5c2457533.",
+      "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^1dabe88a4e42a5bfcea61ea6e91419e3acc7eb7adb115f9c8a9d60e5c2457533$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-91ff0fe4059922e5",
+      "classification": "upstream_dependency",
+      "rationale": "The release gate names forbidden vendor UI markers solely to reject their presence in selected source and installed output. Exact file SHA256 91ff0fe4059922e517255b06ded6d5b0e981ac5b38ccda752ee8624dbf50d3b5.",
+      "path": "^recipe/scripts/check\\-active\\-webui\\-branding\\.py$",
+      "kind": "^content$",
+      "sha256": "^91ff0fe4059922e517255b06ded6d5b0e981ac5b38ccda752ee8624dbf50d3b5$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-92ffa2497988d1a9",
+      "classification": "upstream_dependency",
+      "rationale": "The exact source lock names historical upstream paths and modified source files for provenance; it is not a buyer-facing control. Exact file SHA256 92ffa2497988d1a9a6927feb36baa5cff94dc35a16a598bc9babe20805858c20.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^92ffa2497988d1a9a6927feb36baa5cff94dc35a16a598bc9babe20805858c20$"
+    },
+    {
+      "id": "reviewed-2625-active-ui-a5658b0e87bac0b3",
+      "classification": "upstream_dependency",
+      "rationale": "The build manifest names historical upstream package and repository identifiers required to reproduce dependencies; it is not a buyer-facing control. Exact file SHA256 a5658b0e87bac0b37281bf31af25b8bc60e84ea3e2dc040fcf452c2e3d79788f.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^a5658b0e87bac0b37281bf31af25b8bc60e84ea3e2dc040fcf452c2e3d79788f$"
+    },
+    {
       "id": "reviewed-2625-recipe-ca6d9ec2a81f8ad0-content",
       "classification": "upstream_dependency",
       "rationale": "Exact reviewed project document names the historical TrueNAS source baseline, original vendor, or upstream compatibility; it does not claim official association. File SHA256 ca6d9ec2a81f8ad03b36a573cbf76c144840ead419057fd116dc42015996b1b1.",
