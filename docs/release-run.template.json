@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "version": null,
+  "edition": null,
+  "recipe_commit": null,
+  "component_manifest": null,
+  "builder": null,
+  "snapshot": null,
+  "nvidia_inputs": {
+    "directory": null,
+    "manifest_sha256": null
+  },
+  "stages": {
+    "preflight": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "packages": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "update": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "iso": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "artifact_audit": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "installed_acceptance": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "upgrade": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "cleanup_trim": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "source_delivery": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "publication": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "mirror": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "delivery_readback": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "builder_cleanup": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    }
+  },
+  "complete": false
+}

@@ -98,9 +98,9 @@ base-packages:
   install_recommends: true
 - name: htop
   install_recommends: true
-- name: incus
+- name: incus=6.0.4-2+deb13u12+genasis1
   install_recommends: false
-- name: incus-agent
+- name: incus-agent=6.0.4-2+deb13u12+genasis1
   # agent is required to get proper events in websockets and run commands on VMs
   install_recommends: false
 - name: ifstat
