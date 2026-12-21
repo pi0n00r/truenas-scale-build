@@ -91,10 +91,10 @@
     {
       "id": "reviewed-2625-recipe-a5e65f397dd8e0fc-content",
       "classification": "upstream_dependency",
-      "rationale": "Exact build script or test fixture retains upstream package, method or verification identifiers; it is not the installed appliance interface. File SHA256 a5e65f397dd8e0fc0078c8a14adea6f0416be08cdd689ac1bb3e386742465ca8.",
+      "rationale": "Exact 26.2.6 build script retains upstream package and method identifiers; it is not the installed appliance interface. File SHA256 8329d69dc3dab276c0ac9fdd93bc96055d313c8f2137956afb01a82264ef23a4.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^a5e65f397dd8e0fc0078c8a14adea6f0416be08cdd689ac1bb3e386742465ca8$"
+      "sha256": "^8329d69dc3dab276c0ac9fdd93bc96055d313c8f2137956afb01a82264ef23a4$"
     },
     {
       "id": "reviewed-2625-recipe-bad3266669985f8a-content",
