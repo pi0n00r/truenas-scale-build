@@ -7955,6 +7955,39 @@
       "path": "^usr/lib/systemd/network/10-enp(?:141_s0f4d1_cxgb|141_s0f4_cxgb|135_s0f4d1_cxgb|135_s0f4_cxgb|135_141_s0f1np1_mlx|135_141_s0f0np0_mlx)\\.link$",
       "kind": "^content$",
       "line_text": "^Firmware=smbios\\-field\\(product_name\\ \\$=\\ \"TRUENAS\\-F\\*\"\\)$"
+    },
+    {
+      "id": "installed-generated-installer-bytecode-internal-ids",
+      "classification": "upstream_dependency",
+      "rationale": "Python 3.13 bytecode for the installed truenas_installer module retains internal import and legacy administrator helper identifiers; these are not interface text. The extracted-image inventory remains fail closed for other tokens.",
+      "path": "^usr/lib/python3/dist-packages/truenas_installer/(?:__pycache__/installer_menu|server/api/__pycache__/install)\\.cpython-313\\.pyc$",
+      "kind": "^content$",
+      "token": "^(?:truenas_installer[._A-Za-z]*|_authentication_truenas_adminr|InstallerMenu\\._authentication_truenas_admin|truenas_adminzOEnter)$"
+    },
+    {
+      "id": "installed-generated-legacy-api-search-index",
+      "classification": "upstream_dependency",
+      "rationale": "The generated middleware API search index names the retained managed_by_truecommand compatibility method; it is not a product name or advertising text.",
+      "path": "^usr/share/middlewared/docs/(?:current|v25\\.04\\.[012])/searchindex\\.js$",
+      "kind": "^content$",
+      "token": "^managed_by_truecommand$"
+    },
+    {
+      "id": "installed-disabled-hardware-mock-identifiers",
+      "classification": "upstream_dependency",
+      "rationale": "The bundled enclosure test mock contains actual TrueNAS appliance model IDs and original manufacturer identity. Production environment.mockConfig.enabled is false; this mock is not selected for normal UI operation.",
+      "path": "^usr/share/truenas/webui/main-[A-Z0-9]+\\.js$",
+      "kind": "^content$",
+      "token": "^(?:TRUENAS-|iXsystems)$",
+      "context": "(?:config\\.controllerModel|s\\.model|system_manufacturer)"
+    },
+    {
+      "id": "installed-legacy-api-method-identifiers",
+      "classification": "upstream_dependency",
+      "rationale": "WebUI calls retained truenas namespace APIs for hardware and legacy license compatibility; method identifiers are required by the selected middleware, not displayed product branding.",
+      "path": "^usr/share/truenas/webui/main-[A-Z0-9]+\\.js$",
+      "kind": "^content$",
+      "token": "^truenas\\.(?:is_ix_hardware|get_eula|accept_eula|is_eula_accepted)$"
     }
   ]
 }
