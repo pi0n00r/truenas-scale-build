@@ -1,6 +1,142 @@
 {
   "rules": [
     {
+      "id": "reviewed-2625-source-9ffee6a2df65c67b3894",
+      "classification": "mandatory_attribution",
+      "rationale": "The login notice credits upstream iXsystems software while presenting geNASis as the appliance. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/etc_files/motd\\.mako$",
+      "kind": "^content$",
+      "sha256": "^9ffee6a2df65c67b389469eea8594ef01cda688c6ed56219743769f09c814831$"
+    },
+    {
+      "id": "reviewed-2625-source-2b2e45fee15d138e0d80",
+      "classification": "mandatory_attribution",
+      "rationale": "Upstream iXsystems SPDX copyright is retained beside the fork copyright. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/fc/fc\\.py$",
+      "kind": "^content$",
+      "sha256": "^2b2e45fee15d138e0d80582091fece0025296082908f33b2b8aace78244457b9$"
+    },
+    {
+      "id": "reviewed-2625-source-acafecc955e21b5c9da6",
+      "classification": "mandatory_attribution",
+      "rationale": "Upstream iXsystems SPDX copyright is retained beside the fork copyright. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/fc/fc_host\\.py$",
+      "kind": "^content$",
+      "sha256": "^acafecc955e21b5c9da67728e8ff1c113b77a6cd7eb4911d946d28719c3dae79$"
+    },
+    {
+      "id": "reviewed-2625-source-3cd922531312681010b9",
+      "classification": "mandatory_attribution",
+      "rationale": "Upstream iXsystems SPDX copyright is retained beside the fork copyright. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/jbof/crud\\.py$",
+      "kind": "^content$",
+      "sha256": "^3cd922531312681010b93ec2598c3e80074605192e169043631c300eb51c68d1$"
+    },
+    {
+      "id": "reviewed-2625-source-a28a5fb065f693dccbd0",
+      "classification": "upstream_dependency",
+      "rationale": "The persisted NVMe NQN namespace is a protocol identifier, not product display text. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/nvmet/constants\\.py$",
+      "kind": "^content$",
+      "sha256": "^a28a5fb065f693dccbd04528eab5791fe14ff3ffb75e2dff217b4a5d771500e1$"
+    },
+    {
+      "id": "reviewed-2625-source-b344f6da927957fdf6e7",
+      "classification": "upstream_dependency",
+      "rationale": "Existing NVMe subsystem NQNs use the nqn.2011-06.com.truenas namespace; changing them would break initiator identity. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/nvmet/global\\.py$",
+      "kind": "^content$",
+      "sha256": "^b344f6da927957fdf6e76417302b0fff734bd987eb0b24fba599c44b261c5d23$"
+    },
+    {
+      "id": "reviewed-2625-source-7a262a391b0edc11a6a7",
+      "classification": "upstream_dependency",
+      "rationale": "The retained TRUENAS DMI prefix recognizes official appliance hardware; new generic NVMe model text uses geNASis. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/nvmet/subsys\\.py$",
+      "kind": "^content$",
+      "sha256": "^7a262a391b0edc11a6a76b90ffcaa6cadc96017a402b24c283d68e01d4a65a58$"
+    },
+    {
+      "id": "reviewed-2625-source-b37936a9b6fbc67fbb88",
+      "classification": "upstream_dependency",
+      "rationale": "The parser accepts older TrueNAS version strings for in-place upgrades; product output is checked separately. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/update\\.py$",
+      "kind": "^content$",
+      "sha256": "^b37936a9b6fbc67fbb88e17e26fa65e8454880bf827e71a6c35e4c3aa200f402$"
+    },
+    {
+      "id": "reviewed-2625-source-ce00ad67cb2a8b2a5111",
+      "classification": "upstream_dependency",
+      "rationale": "TRUENAS-MINI-R is a DMI hardware model used for bay detection and must match the actual appliance. This file hash is pinned.",
+      "path": "^truenas/src/middlewared/middlewared/utils/enclosure_sysfs\\.py$",
+      "kind": "^content$",
+      "sha256": "^ce00ad67cb2a8b2a51111a3d50136ffc31af1134ce97ab8cb9e814775a6a3890$"
+    },
+    {
+      "id": "reviewed-2625-source-1ab8f60b994e314f9d68",
+      "classification": "upstream_dependency",
+      "rationale": "The README names the retained truenas_installer Python module path; it is source documentation, not product branding. This file hash is pinned.",
+      "path": "^truenas_installer/README\\.md$",
+      "kind": "^content$",
+      "sha256": "^1ab8f60b994e314f9d683ed03d565a0375ff8256326d550c3907cd66c5dc2ed1$"
+    },
+    {
+      "id": "reviewed-2625-source-25b2e331f95ca0c97b92",
+      "classification": "upstream_dependency",
+      "rationale": "The HTML binds retained TypeScript method names; rendered control text is Generate Key. This file hash is pinned.",
+      "path": "^truenas_webui/src/app/pages/sharing/nvme\\-of/hosts/host\\-form/host\\-form\\.component\\.html$",
+      "kind": "^content$",
+      "sha256": "^25b2e331f95ca0c97b92dc119cc91a4f8ca6b94e8e2a2beb7e147c0d56488e8e$"
+    },
+    {
+      "id": "reviewed-2625-source-461d9e94e6ba3ee0e2bc",
+      "classification": "upstream_dependency",
+      "rationale": "TypeScript signal and method names retain upstream TrueNas spelling internally; the rendered button says Generate Key. This file hash is pinned.",
+      "path": "^truenas_webui/src/app/pages/sharing/nvme\\-of/hosts/host\\-form/host\\-form\\.component\\.ts$",
+      "kind": "^content$",
+      "sha256": "^461d9e94e6ba3ee0e2bcb54f94ca8bb029519fee5d46268808cc25d7b09cbec7$"
+    },
+    {
+      "id": "reviewed-2625-source-7462cbb7f7e4ad046eda",
+      "classification": "upstream_dependency",
+      "rationale": "The truenas.set_production method name is the retained middleware API contract. This file hash is pinned.",
+      "path": "^truenas_webui/src/app/pages/system/general\\-settings/support/support\\-card/support\\-card\\.component\\.ts$",
+      "kind": "^content$",
+      "sha256": "^7462cbb7f7e4ad046eda685594dbfb7033db9cc4fba7bc4274c476c24e252679$"
+    },
+    {
+      "id": "reviewed-2625-source-b0716a8ea9b4ad8255e6",
+      "classification": "mandatory_attribution",
+      "rationale": "Original upstream hardware illustration retains its SPDX iXsystems copyright notice; artwork and installed copy are reviewed separately. This file hash is pinned.",
+      "path": "^truenas_webui/src/assets/images/new\\-hardware/es102/es102\\-top\\.svg$",
+      "kind": "^content$",
+      "sha256": "^b0716a8ea9b4ad8255e69d1c5506b402b87d0f3b7a05bac708880021fcea11f8$"
+    },
+    {
+      "id": "reviewed-2625-source-69d9f8e63ab31f12bc24",
+      "classification": "mandatory_attribution",
+      "rationale": "Original upstream hardware illustration retains its SPDX iXsystems copyright notice; artwork and installed copy are reviewed separately. This file hash is pinned.",
+      "path": "^truenas_webui/src/assets/images/new\\-hardware/minis/mini\\-r\\-front\\.svg$",
+      "kind": "^content$",
+      "sha256": "^69d9f8e63ab31f12bc2461d3d72465ed68abc6c2480115aa660c9f23807e8fa5$"
+    },
+    {
+      "id": "reviewed-2625-source-408d9d175708c0ebfdda",
+      "classification": "mandatory_attribution",
+      "rationale": "Original upstream hardware illustration retains its SPDX iXsystems copyright notice; artwork and installed copy are reviewed separately. This file hash is pinned.",
+      "path": "^truenas_webui/src/assets/images/new\\-hardware/r10/r10\\-front\\.svg$",
+      "kind": "^content$",
+      "sha256": "^408d9d175708c0ebfdda62dc6e9f25b498e58e3922d83c827c87ced78b58abdb$"
+    },
+    {
+      "id": "reviewed-2625-source-1297827296198b06c899",
+      "classification": "mandatory_attribution",
+      "rationale": "Original upstream hardware illustration retains its SPDX iXsystems copyright notice; artwork and installed copy are reviewed separately. This file hash is pinned.",
+      "path": "^truenas_webui/src/assets/images/new\\-hardware/r30/r30\\-front\\.svg$",
+      "kind": "^content$",
+      "sha256": "^1297827296198b06c8996dc3298b28b46429ea9df35cc83a863a8bd096729280$"
+    },
+    {
       "id": "installed-dpkg-package-ledger",
       "classification": "upstream_dependency",
       "rationale": "dpkg status and maintainer records preserve exact upstream package, dependency, source and service identifiers for package upgrades; these are internal package metadata, not appliance UI.",
