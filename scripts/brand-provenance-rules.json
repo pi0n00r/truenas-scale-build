@@ -6640,11 +6640,11 @@
     {
       "id": "reviewed-remaining-169d09837dd2eaa6",
       "classification": "upstream_dependency",
-      "rationale": "Reference to external upstream documentation or a compatible remote implementation, not an appliance identity claim.",
+      "rationale": "Exact selected disk help text retains only geNASis content and source provenance after removing the inherited vendor documentation link. SHA256 7f113ff4a23f7537049bffa442c37fedda585dcc90fa9fd1d12cadae628899c6.",
       "kind": "^content$",
       "path": "^truenas_webui/src/app/helptext/storage/disks/disks\\.ts$",
       "line_text": "^\\ <a\\ href=\"https://www\\.truenas\\.com/docs/scale/scaleuireference/dataprotection/smarttestsscreensscale/\"\\ target=\"_blank\">SMART\\ monitoring\\ and\\ scheduled\\ SMART\\ tests</a>\\ \\\\$",
-      "sha256": "^201b8b38b38567c88462f6696561db138755ad148f89c0a564bf5f6cb291d91d$"
+      "sha256": "^7f113ff4a23f7537049bffa442c37fedda585dcc90fa9fd1d12cadae628899c6$"
     },
     {
       "id": "reviewed-remaining-172d689147d0ab41",
@@ -7703,7 +7703,7 @@
       "rationale": "The exact committed source lock records upstream repository, package and protocol filenames; it is a build recipe, not buyer UI. Exact SHA256 2f7515b364583372aec888ae8998336b408e9db9eaa1b4a33d0df18339c1736a.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^bb40f90921483be2f4b1c15987cdeb45368560faf8b4a8a33e85bb9b3b7829e0$"
+      "sha256": "^aac6148d280887454ecfe8b098bd5f76c0ae5e9ff9fd6c3c225373c6d4a4fffd$"
     },
     {
       "id": "selected-recipe-build-manifest",
@@ -7711,7 +7711,7 @@
       "rationale": "The exact committed manifest records inherited package names, kernel ABI and source repository locations required for this build; it is a build recipe, not buyer UI. Exact SHA256 a06e5ea6c1bde793b4bbb4e683192813fb07c7fc4abc68864bf9484fba7c77ad.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^33496078805357ad8cddce9d4ec12414fe6a5b64f38ee6280e27c127f048d699$"
+      "sha256": "^0b7d2ca250c033a9f7e262b90b610e330d5617182be15b544426336ba3c9d121$"
     }
   ]
 }
