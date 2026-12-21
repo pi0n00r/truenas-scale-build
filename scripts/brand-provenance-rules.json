@@ -1011,7 +1011,7 @@
       "classification": "mandatory_attribution",
       "path": "^truenas/src/middlewared/middlewared/etc_files/motd.mako$",
       "kind": "^content$",
-      "line_text": "^\\s*Includes software © iXsystems, Inc. and other contributors\\.$",
+      "line_text": "^\\s*Includes software \u00a9 iXsystems, Inc. and other contributors\\.$",
       "rationale": "Required attribution beneath the geNASis product identity."
     },
     {
@@ -1084,7 +1084,7 @@
       "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
       "path": "^zettarepl/README\\.md$",
       "kind": "^content$",
-      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World’s\\ \\#1\\ data\\ storage\\ solution$",
+      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World\u2019s\\ \\#1\\ data\\ storage\\ solution$",
       "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
     },
     {
@@ -4681,7 +4681,7 @@
       "rationale": "Required upstream copyright attribution is preserved alongside fork authorship.",
       "kind": "^content$",
       "path": "^truenas_webui/src/app/modules/layout/copyright\\-line/copyright\\-line\\.component\\.html$",
-      "line_text": "^Portions\\ of\\ this\\ software\\ ©\\ iXsystems,\\ Inc\\.$",
+      "line_text": "^Portions\\ of\\ this\\ software\\ \u00a9\\ iXsystems,\\ Inc\\.$",
       "sha256": "^a6a7619849973db9863efc959cd861fd18153bffb8bf077832251ed44c4fff65$"
     },
     {
@@ -6993,6 +6993,606 @@
       "sha256": "^f305987ec625d8585db7f014adbd470f81551bc6b29ff9849b9ceb322ab64f1d$",
       "classification": "upstream_dependency",
       "rationale": "Exact list of external-service translation keys reviewed by the locale gate; tooling rather than appliance identity."
+    },
+    {
+      "id": "installed-samba-sssd-debug-identifiers",
+      "classification": "upstream_dependency",
+      "rationale": "Binary strings are upstream Samba or SSSD debug file names and the private Samba ABI symbol retained by the exact selected packages, not appliance-facing branding.",
+      "path": "^usr/(?:lib|libexec)/.*\\.so$",
+      "kind": "^content$",
+      "token": "^(?:truenas-samba\\.debug|truenas-sssd\\.debug|SAMBA_4\\.22\\.10_TRUENAS_PRIVATE_SAMBA)$"
+    },
+    {
+      "id": "installed-samba-audit-source-symbols",
+      "classification": "upstream_dependency",
+      "rationale": "Compiled Samba VFS audit C source and symbol names required for the existing audit module ABI.",
+      "path": "^usr/lib/x86_64-linux-gnu/samba/.*\\.so$",
+      "kind": "^content$",
+      "token": "^vfs_truenas_audit(?:_utils|_rw)?\\.c$"
+    },
+    {
+      "id": "installed-pam-source-symbols",
+      "classification": "upstream_dependency",
+      "rationale": "Compiled PAM module C source and exported symbol names retained for existing authentication ABI.",
+      "path": "^usr/lib/security/pam_truenas\\.so$",
+      "kind": "^content$",
+      "token": "^(?:pam_truenas(?:_auth|_ctx|_session)?\\.c|truenas_pam_conv|PAM_TRUENAS.*)$"
+    },
+    {
+      "id": "installed-reviewed-native-05701ec709f7a2dd",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 05701ec709f7a2dd543d39483c126a900b9f4d80191ed08228e053f252cfe2f4.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/vfs/truenas_audit\\.so$",
+      "kind": "^content$",
+      "sha256": "^05701ec709f7a2dd543d39483c126a900b9f4d80191ed08228e053f252cfe2f4$"
+    },
+    {
+      "id": "installed-reviewed-native-ae7715b29d826bfc",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 ae7715b29d826bfc7fd7062d788a3d5dfe460e7467c8c2bb295bdc841efd3284.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pylibzfs\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^ae7715b29d826bfc7fd7062d788a3d5dfe460e7467c8c2bb295bdc841efd3284$"
+    },
+    {
+      "id": "installed-reviewed-native-115000f179fcdce8",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 115000f179fcdce83917dbe6e1adc9c86b93f0719b9d227a26951d361adf52e2.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^115000f179fcdce83917dbe6e1adc9c86b93f0719b9d227a26951d361adf52e2$"
+    },
+    {
+      "id": "installed-reviewed-native-dfb4758438abf867",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 dfb4758438abf8674c7ba5495ae48230addd4612564c36a6e62c0f4d9301e548.",
+      "path": "^usr/lib/security/pam_truenas\\.so$",
+      "kind": "^content$",
+      "sha256": "^dfb4758438abf8674c7ba5495ae48230addd4612564c36a6e62c0f4d9301e548$"
+    },
+    {
+      "id": "installed-reviewed-native-cd9feec4df98a9ae",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 cd9feec4df98a9aefd30de750fa94904d48e411e1ace749b5fb0ce4962d692c8.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_keyring\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^cd9feec4df98a9aefd30de750fa94904d48e411e1ace749b5fb0ce4962d692c8$"
+    },
+    {
+      "id": "installed-reviewed-native-e6dde08ed42f555d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 e6dde08ed42f555dc8fe2407d9f6d15bc15e8e698f1df246091bf472181d9276.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypam\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^e6dde08ed42f555dc8fe2407d9f6d15bc15e8e698f1df246091bf472181d9276$"
+    },
+    {
+      "id": "installed-reviewed-native-1ccd633b4bff1472",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 1ccd633b4bff14727fe4fb401ac255ee43d956ea06cc94a8f98eee34f79013b9.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pyscram\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^1ccd633b4bff14727fe4fb401ac255ee43d956ea06cc94a8f98eee34f79013b9$"
+    },
+    {
+      "id": "installed-reviewed-native-d6a614de67508a1f",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 d6a614de67508a1fe626f57d03947b26bee5297cd87eeb55d148ce5149acee5d.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypwenc\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^d6a614de67508a1fe626f57d03947b26bee5297cd87eeb55d148ce5149acee5d$"
+    },
+    {
+      "id": "installed-reviewed-native-76c4bc6b414fd83f",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed compiled native extension/module retains internal API, C source, debug, and short module docstring identifiers; no appliance marketing or branding UI is supplied by this binary. SHA256 76c4bc6b414fd83f0528ed404f479c4603b68a119bf534e76a9aaae20c91b7e8.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pyfilter\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^76c4bc6b414fd83f0528ed404f479c4603b68a119bf534e76a9aaae20c91b7e8$"
+    },
+    {
+      "id": "installed-reviewed-webui-8a356769d2f1959b",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 8a356769d2f1959b2fdf46f344ecd0c05373ae0ae317b921fa69d867713fa99f.",
+      "path": "^usr/share/truenas/webui/chunk\\-AN5A7U4F\\.js$",
+      "kind": "^content$",
+      "sha256": "^8a356769d2f1959b2fdf46f344ecd0c05373ae0ae317b921fa69d867713fa99f$"
+    },
+    {
+      "id": "installed-reviewed-webui-bf1930a976b1b3ce",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 bf1930a976b1b3cea4e2cbd9d623db3a75670f2b308c57f6a75735097a4a72e5.",
+      "path": "^usr/share/truenas/webui/chunk\\-B5TUPFU4\\.js$",
+      "kind": "^content$",
+      "sha256": "^bf1930a976b1b3cea4e2cbd9d623db3a75670f2b308c57f6a75735097a4a72e5$"
+    },
+    {
+      "id": "installed-reviewed-webui-8a039aa39e7c7e6a",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 8a039aa39e7c7e6a84ed071ce01c5947a16c8dfc1ac920c3dd3fce16f35c6f37.",
+      "path": "^usr/share/truenas/webui/chunk\\-GAOOS56A\\.js$",
+      "kind": "^content$",
+      "sha256": "^8a039aa39e7c7e6a84ed071ce01c5947a16c8dfc1ac920c3dd3fce16f35c6f37$"
+    },
+    {
+      "id": "installed-reviewed-webui-08a2610c7fcc5ada",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 08a2610c7fcc5ada56380b4d7f71a82c1bf8777ea1d74ab11feaabd52418b97e.",
+      "path": "^usr/share/truenas/webui/chunk\\-GGKSMFVG\\.js$",
+      "kind": "^content$",
+      "sha256": "^08a2610c7fcc5ada56380b4d7f71a82c1bf8777ea1d74ab11feaabd52418b97e$"
+    },
+    {
+      "id": "installed-reviewed-webui-0146a334476881ad",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 0146a334476881ad2b3b624c497be83f71b4873f9d6c233f8f17306d84a5ef3b.",
+      "path": "^usr/share/truenas/webui/chunk\\-GLPSKDCG\\.js$",
+      "kind": "^content$",
+      "sha256": "^0146a334476881ad2b3b624c497be83f71b4873f9d6c233f8f17306d84a5ef3b$"
+    },
+    {
+      "id": "installed-reviewed-webui-7ee83c58768099ff",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 7ee83c58768099ffdbb9c231ad24dfa09d234640e756cfd7d5ea9a23431a3a59.",
+      "path": "^usr/share/truenas/webui/chunk\\-KA6VRDVC\\.js$",
+      "kind": "^content$",
+      "sha256": "^7ee83c58768099ffdbb9c231ad24dfa09d234640e756cfd7d5ea9a23431a3a59$"
+    },
+    {
+      "id": "installed-reviewed-webui-57480b52ba8ece6b",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 57480b52ba8ece6b72c62bfcfe5c830251837d4320920477c0ccbc25db77ba2b.",
+      "path": "^usr/share/truenas/webui/chunk\\-L4ZMH4C7\\.js$",
+      "kind": "^content$",
+      "sha256": "^57480b52ba8ece6b72c62bfcfe5c830251837d4320920477c0ccbc25db77ba2b$"
+    },
+    {
+      "id": "installed-reviewed-webui-8d211a21c208e0a6",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 8d211a21c208e0a64916483b2f10aa43d16340d384164f22dcd496fee2bde49f.",
+      "path": "^usr/share/truenas/webui/chunk\\-OVMBJZNK\\.js$",
+      "kind": "^content$",
+      "sha256": "^8d211a21c208e0a64916483b2f10aa43d16340d384164f22dcd496fee2bde49f$"
+    },
+    {
+      "id": "installed-reviewed-webui-ffcf7dce1704c2e5",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 ffcf7dce1704c2e5807c3d90f0fc7848148390ebb0b0d8e28b019acf5161679a.",
+      "path": "^usr/share/truenas/webui/chunk\\-T7JLWWC4\\.js$",
+      "kind": "^content$",
+      "sha256": "^ffcf7dce1704c2e5807c3d90f0fc7848148390ebb0b0d8e28b019acf5161679a$"
+    },
+    {
+      "id": "installed-reviewed-webui-51c27852b649622c",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 51c27852b649622c20ee9e1c00e354c07f1a1e1e546ebfa00553d74f10ed98b5.",
+      "path": "^usr/share/truenas/webui/chunk\\-TACSJA33\\.js$",
+      "kind": "^content$",
+      "sha256": "^51c27852b649622c20ee9e1c00e354c07f1a1e1e546ebfa00553d74f10ed98b5$"
+    },
+    {
+      "id": "installed-reviewed-webui-20f0839614ff7ed4",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 20f0839614ff7ed4220a6f1d2a01bf39c70fa9ad8f565ed184b0d3af89d8c5a5.",
+      "path": "^usr/share/truenas/webui/chunk\\-V2IVY6U3\\.js$",
+      "kind": "^content$",
+      "sha256": "^20f0839614ff7ed4220a6f1d2a01bf39c70fa9ad8f565ed184b0d3af89d8c5a5$"
+    },
+    {
+      "id": "installed-reviewed-webui-260c5fb14b1d488d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 260c5fb14b1d488d357ed34b67acc37bb349f0f848d7b64d2215d0260f82a91d.",
+      "path": "^usr/share/truenas/webui/chunk\\-V66M3YT3\\.js$",
+      "kind": "^content$",
+      "sha256": "^260c5fb14b1d488d357ed34b67acc37bb349f0f848d7b64d2215d0260f82a91d$"
+    },
+    {
+      "id": "installed-reviewed-webui-62cb5ddcc1ce1668",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 62cb5ddcc1ce16687fab48b41442561d1367122888dcef9a5c698d56dcc42393.",
+      "path": "^usr/share/truenas/webui/chunk\\-XGGDRDYJ\\.js$",
+      "kind": "^content$",
+      "sha256": "^62cb5ddcc1ce16687fab48b41442561d1367122888dcef9a5c698d56dcc42393$"
+    },
+    {
+      "id": "installed-reviewed-webui-9f006a11b4f5b266",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 9f006a11b4f5b266411e345c3f80fb990ce8d97c5e63233621d0bc0e5df06797.",
+      "path": "^usr/share/truenas/webui/chunk\\-YPUTCKI4\\.js$",
+      "kind": "^content$",
+      "sha256": "^9f006a11b4f5b266411e345c3f80fb990ce8d97c5e63233621d0bc0e5df06797$"
+    },
+    {
+      "id": "installed-reviewed-webui-fc1025eb005f9716",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 fc1025eb005f97168c808b446bfe714c2323b6250e1cbe284ec7fd3118cb0b61.",
+      "path": "^usr/share/truenas/webui/chunk\\-YYAMBBUD\\.js$",
+      "kind": "^content$",
+      "sha256": "^fc1025eb005f97168c808b446bfe714c2323b6250e1cbe284ec7fd3118cb0b61$"
+    },
+    {
+      "id": "installed-reviewed-webui-d5cfc03659f27075",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 d5cfc03659f27075ae95050552c21b8e4355abc3a68e43eb6e66a63a90e7ddd0.",
+      "path": "^usr/share/truenas/webui/main\\-T4GYEUXC\\.js$",
+      "kind": "^content$",
+      "sha256": "^d5cfc03659f27075ae95050552c21b8e4355abc3a68e43eb6e66a63a90e7ddd0$"
+    },
+    {
+      "id": "installed-reviewed-webui-0af9da1e7fc4b46d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 0af9da1e7fc4b46df9bfbac2427915405c4f7cc23ba0216fcd00f1dacc7de9e1.",
+      "path": "^usr/share/truenas/webui/styles\\-BFOZQF5X\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^0af9da1e7fc4b46df9bfbac2427915405c4f7cc23ba0216fcd00f1dacc7de9e1$"
+    },
+    {
+      "id": "installed-reviewed-webui-a4ad44195823c34d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 a4ad44195823c34d59d5cd4b6d2608a72fbb49e52f496dd029391d8074425ed8.",
+      "path": "^usr/share/truenas/webui/true\\-command\\-status\\.component\\-TXG64SDJ\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^a4ad44195823c34d59d5cd4b6d2608a72fbb49e52f496dd029391d8074425ed8$"
+    },
+    {
+      "id": "installed-reviewed-webui-274eb62775395156",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 274eb62775395156667f05f25009b33930098866808742ce7ada48caab2ac8d3.",
+      "path": "^usr/share/truenas/webui/truecommand\\-button\\.component\\-JYOLGRE2\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^274eb62775395156667f05f25009b33930098866808742ce7ada48caab2ac8d3$"
+    },
+    {
+      "id": "installed-reviewed-webui-01de31bb802ae9de",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 01de31bb802ae9de08baf7be2ba082a3129472beb4e915e6923455948dd7052e.",
+      "path": "^usr/share/truenas/webui/truecommand\\-connect\\-modal\\.component\\-TF5WWO2U\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^01de31bb802ae9de08baf7be2ba082a3129472beb4e915e6923455948dd7052e$"
+    },
+    {
+      "id": "installed-reviewed-webui-b36828e9beb6bac0",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 b36828e9beb6bac0556c253286ef3b67e8151628ccc230dfeeba7da5eca818f1.",
+      "path": "^usr/share/truenas/webui/truecommand\\-signup\\-modal\\.component\\-EHI5YQPO\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^b36828e9beb6bac0556c253286ef3b67e8151628ccc230dfeeba7da5eca818f1$"
+    },
+    {
+      "id": "installed-reviewed-webui-d757500b4e88e35a",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 d757500b4e88e35a6a29a7c123142e31a938854f5f4a2ddbad947e9c4f9dd492.",
+      "path": "^usr/share/truenas/webui/truecommand\\-status\\-modal\\.component\\-URRQQG5K\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^d757500b4e88e35a6a29a7c123142e31a938854f5f4a2ddbad947e9c4f9dd492$"
+    },
+    {
+      "id": "installed-reviewed-webui-218575180c8334c6",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 218575180c8334c6ebfe532ee1df946d8e373a08f213d66267b34048e65814e0.",
+      "path": "^usr/share/truenas/webui/truenas\\-connect\\-button\\.component\\-OB5IPYHS\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^218575180c8334c6ebfe532ee1df946d8e373a08f213d66267b34048e65814e0$"
+    },
+    {
+      "id": "installed-reviewed-webui-b7e7e6956f17dca7",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 b7e7e6956f17dca753bd989b441e076d13c85966dae0a1693cc964370354bdb7.",
+      "path": "^usr/share/truenas/webui/truenas\\-connect\\-modal\\.component\\-EPHPYDJI\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^b7e7e6956f17dca753bd989b441e076d13c85966dae0a1693cc964370354bdb7$"
+    },
+    {
+      "id": "installed-reviewed-webui-77f766e6b74e5beb",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 77f766e6b74e5beb67796e05702c4390180628d534b54c08ed0b823705736634.",
+      "path": "^usr/share/truenas/webui/truenas\\-connect\\-status\\-modal\\.component\\-2TQA4IPR\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^77f766e6b74e5beb67796e05702c4390180628d534b54c08ed0b823705736634$"
+    },
+    {
+      "id": "installed-reviewed-webui-8caa6aca5206c0b2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI asset from selected WebUI revision 63b4096; reviewed matches are named external TrueNAS Connect/TrueCommand services, upstream documentation/compatibility, Mini hardware identities, API identifiers or required attribution. It contains no old geNASis product header or help title. SHA256 8caa6aca5206c0b24d8e776cf7119f1e52ad79f2a543b37fac456d67e9dfc62a.",
+      "path": "^usr/share/truenas/webui/truenas\\-logo\\.component\\-WRW74MU5\\.css\\.map$",
+      "kind": "^content$",
+      "sha256": "^8caa6aca5206c0b24d8e776cf7119f1e52ad79f2a543b37fac456d67e9dfc62a$"
+    },
+    {
+      "id": "installed-reviewed-metadata-5de151946a4e6cc1",
+      "classification": "upstream_dependency",
+      "rationale": "Exact factory schema template retains legacy TrueNAS Connect and TrueCommand table/index names for 25.04 configuration compatibility. Read-only SQLite inspection found zero rows in both tables. SHA256 5de151946a4e6cc16c68b1333a49f39e510070dc1b52ff85512a37375b7545da.",
+      "path": "^data/factory\\-v1\\.db$",
+      "kind": "^content$",
+      "sha256": "^5de151946a4e6cc16c68b1333a49f39e510070dc1b52ff85512a37375b7545da$"
+    },
+    {
+      "id": "installed-reviewed-metadata-5de151946a4e6cc1",
+      "classification": "upstream_dependency",
+      "rationale": "Exact factory schema template retains legacy TrueNAS Connect and TrueCommand table/index names for 25.04 configuration compatibility. Read-only SQLite inspection found zero rows in both tables. SHA256 5de151946a4e6cc16c68b1333a49f39e510070dc1b52ff85512a37375b7545da.",
+      "path": "^data/freenas\\-v1\\.db$",
+      "kind": "^content$",
+      "sha256": "^5de151946a4e6cc16c68b1333a49f39e510070dc1b52ff85512a37375b7545da$"
+    },
+    {
+      "id": "installed-reviewed-metadata-fad07a8b4799416b",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 fad07a8b4799416b8012c343a5ad01fd95072f4b9b2f4590fd1f80558ccd5e6d.",
+      "path": "^usr/lib/python3/dist\\-packages/prompt_toolkit\\-3\\.0\\.37\\.dist\\-info/direct_url\\.json$",
+      "kind": "^content$",
+      "sha256": "^fad07a8b4799416b8012c343a5ad01fd95072f4b9b2f4590fd1f80558ccd5e6d$"
+    },
+    {
+      "id": "installed-reviewed-metadata-1b0306799d48f73d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 1b0306799d48f73df3b74132b127ce27a1e12cd4ce9db7fb94aaa80abbae959f.",
+      "path": "^usr/lib/python3/dist\\-packages/pyscstadmin\\-1\\.0\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^1b0306799d48f73df3b74132b127ce27a1e12cd4ce9db7fb94aaa80abbae959f$"
+    },
+    {
+      "id": "installed-reviewed-metadata-a92c7c2d4ce7d482",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 a92c7c2d4ce7d482bf118e06320c1ff25852fa8f369f55d2e1a73488bf3e9d67.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_keyring\\-0\\.1\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^a92c7c2d4ce7d482bf118e06320c1ff25852fa8f369f55d2e1a73488bf3e9d67$"
+    },
+    {
+      "id": "installed-reviewed-metadata-834b10cc899773e2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 834b10cc899773e200127fb7abbd49c2ab7724ce7f91f7aa892ec1226b1908df.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_keyring\\-0\\.1\\.0\\.dist\\-info/top_level\\.txt$",
+      "kind": "^content$",
+      "sha256": "^834b10cc899773e200127fb7abbd49c2ab7724ce7f91f7aa892ec1226b1908df$"
+    },
+    {
+      "id": "installed-reviewed-metadata-215263cfa9579865",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 215263cfa9579865beca7f4ab42f490b593ced5ebeeae3012eb02e625c9b0146.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os\\-0\\.1\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^215263cfa9579865beca7f4ab42f490b593ced5ebeeae3012eb02e625c9b0146$"
+    },
+    {
+      "id": "installed-reviewed-metadata-55251901e0a0da36",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 55251901e0a0da365a11346b14a936d0b94b54dafc5182fc12559c100d086c5a.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os\\-0\\.1\\.0\\.dist\\-info/entry_points\\.txt$",
+      "kind": "^content$",
+      "sha256": "^55251901e0a0da365a11346b14a936d0b94b54dafc5182fc12559c100d086c5a$"
+    },
+    {
+      "id": "installed-reviewed-metadata-dc825760de3549ac",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 dc825760de3549acf2367eabd11ef17a59b091adf3621025cd7729277def94de.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os\\-0\\.1\\.0\\.dist\\-info/top_level\\.txt$",
+      "kind": "^content$",
+      "sha256": "^dc825760de3549acf2367eabd11ef17a59b091adf3621025cd7729277def94de$"
+    },
+    {
+      "id": "installed-reviewed-metadata-dda081b4ef4e11af",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 dda081b4ef4e11aff90044d6cd33233a8f4bf2831f44aa203e13bbbcdb14f9b4.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pam_session\\-1\\.1\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^dda081b4ef4e11aff90044d6cd33233a8f4bf2831f44aa203e13bbbcdb14f9b4$"
+    },
+    {
+      "id": "installed-reviewed-metadata-37f37ff5112787e6",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 37f37ff5112787e697ce85d8bef869d13c1bb50b5e61906edb6051989914594e.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pam_session\\-1\\.1\\.0\\.dist\\-info/top_level\\.txt$",
+      "kind": "^content$",
+      "sha256": "^37f37ff5112787e697ce85d8bef869d13c1bb50b5e61906edb6051989914594e$"
+    },
+    {
+      "id": "installed-reviewed-metadata-5f6f3115cfc48211",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 5f6f3115cfc48211fb2a4ca4d48f37571995ed787629d5b7b86093c85c026311.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypam\\-0\\.1\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^5f6f3115cfc48211fb2a4ca4d48f37571995ed787629d5b7b86093c85c026311$"
+    },
+    {
+      "id": "installed-reviewed-metadata-8426d838f480a51d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 8426d838f480a51d1e21381bdf9ba5a6b8a72a9c097c5db86bb6d7694516ddad.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypam\\-0\\.1\\.0\\.dist\\-info/top_level\\.txt$",
+      "kind": "^content$",
+      "sha256": "^8426d838f480a51d1e21381bdf9ba5a6b8a72a9c097c5db86bb6d7694516ddad$"
+    },
+    {
+      "id": "installed-reviewed-metadata-d2eb95c45302988d",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 d2eb95c45302988dd5676e1c345380278a63c6deb4d75059cc740a31f3ebe303.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypwenc\\-0\\.1\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^d2eb95c45302988dd5676e1c345380278a63c6deb4d75059cc740a31f3ebe303$"
+    },
+    {
+      "id": "installed-reviewed-metadata-7a29128e371f507f",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 7a29128e371f507f96add6133dd724713efa943b06de45504cac38487b2d2908.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypwenc\\-0\\.1\\.0\\.dist\\-info/top_level\\.txt$",
+      "kind": "^content$",
+      "sha256": "^7a29128e371f507f96add6133dd724713efa943b06de45504cac38487b2d2908$"
+    },
+    {
+      "id": "installed-reviewed-metadata-31dee3b5aa3ee9dd",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 31dee3b5aa3ee9dd53ebae31eb07da270cf6cae7f2e18514d63121e47817ef18.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pyscram\\-0\\.1\\.0\\.dist\\-info/METADATA$",
+      "kind": "^content$",
+      "sha256": "^31dee3b5aa3ee9dd53ebae31eb07da270cf6cae7f2e18514d63121e47817ef18$"
+    },
+    {
+      "id": "installed-reviewed-metadata-fadfca396581b674",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python distribution metadata retains upstream package name, authorship and module entry points; it is package provenance, not appliance branding. SHA256 fadfca396581b674343a795fc585f56e8739bee46025ba49b651870a1d57c757.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pyscram\\-0\\.1\\.0\\.dist\\-info/top_level\\.txt$",
+      "kind": "^content$",
+      "sha256": "^fadfca396581b674343a795fc585f56e8739bee46025ba49b651870a1d57c757$"
+    },
+    {
+      "id": "installed-reviewed-metadata-ff87307590784518",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated manual-page index contains upstream command names, not product UI. SHA256 ff87307590784518a0a0671aadf59528ebed237669e157ed9421fcc8745dd42e.",
+      "path": "^var/cache/man/index\\.db$",
+      "kind": "^content$",
+      "sha256": "^ff87307590784518a0a0671aadf59528ebed237669e157ed9421fcc8745dd42e$"
+    },
+    {
+      "id": "installed-python-distribution-metadata-paths",
+      "classification": "upstream_dependency",
+      "rationale": "Python distribution-info directory names preserve the installed upstream module/package identity required by import and package tooling; they are not product-facing marks.",
+      "path": "^usr/lib/python3/dist-packages/[^/]+\\.dist-info/[^/]+$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-binary-and-build-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them. This rule is limited to 78 enumerated path(s) and 77 exact SHA256 value(s).",
+      "path": "^(?:opt/spdk/usr/bin/nvmf_tgt|opt/spdk/usr/bin/spdk_nvme_identify|root/\\.bash_profile|rootfs\\.squashfs|usr/bin/cifsdd|usr/bin/ctdb|usr/bin/dbwrap_tool|usr/bin/dumpmscat|usr/bin/gentest|usr/bin/grub\\-mkrescue|usr/bin/incus|usr/bin/ldbadd|usr/bin/ldbdel|usr/bin/ldbedit|usr/bin/ldbmodify|usr/bin/ldbrename|usr/bin/ldbsearch|usr/bin/locktest|usr/bin/ltdbtool|usr/bin/masktest|usr/bin/mdsearch|usr/bin/midclt|usr/bin/mvxattr|usr/bin/ndrdump|usr/bin/net|usr/bin/nmblookup|usr/bin/ntlm_auth|usr/bin/oLschema2ldif|usr/bin/pdbedit|usr/bin/perf|usr/bin/ping_pong|usr/bin/profiles|usr/bin/regdiff|usr/bin/regpatch|usr/bin/regshell|usr/bin/regtree|usr/bin/rpcclient|usr/bin/samba\\-regedit|usr/bin/sharesec|usr/bin/smbcacls|usr/bin/smbclient|usr/bin/smbcontrol|usr/bin/smbcquotas|usr/bin/smbget|usr/bin/smbpasswd|usr/bin/smbspool|usr/bin/smbstatus|usr/bin/smbtorture|usr/bin/smbtree|usr/bin/sss_ssh_authorizedkeys|usr/bin/sss_ssh_knownhostsproxy|usr/bin/tdbbackup|usr/bin/tdbdump|usr/bin/tdbrestore|usr/bin/tdbtool|usr/bin/testparm|usr/bin/trace|usr/bin/truenas_getfacl|usr/bin/truenas_setfacl|usr/bin/truenas_verify|usr/bin/wbinfo|usr/bin/wspsearch|usr/include/samba\\-4\\.0/samba/version\\.h|usr/local/sbin/ixnvdimm|usr/local/sbin/plx_eeprom|usr/sbin/ctdbd|usr/sbin/eventlogadm|usr/sbin/ipa\\-join|usr/sbin/ipa\\-rmkeytab|usr/sbin/mount\\-cd|usr/sbin/nmbd|usr/sbin/smbd|usr/sbin/sss_cache|usr/sbin/sss_override|usr/sbin/sss_seed|usr/sbin/sssctl|usr/sbin/sssd|usr/sbin/winbindd)$",
+      "kind": "^content$",
+      "sha256": "^(?:0263afba73a0a571b74700652982fb359aa4556286fcff555d107e6f2eeeced8|075a4a05d67f215580bbd93d31418b29b930da035d1b99ecb94411ee0d50ec37|08cc142127df0fbcf6212667dbf1b403725dd440de5842225dbf81470f926449|119456e4d9e99e1baa291d2e0d1b7eaf1bc507869ebf89b19fb4fa3bc964ec4c|11ba84f2700c1a9287c7d96be76f5fa07f6eb21bb5c1781b7cf154fe9dd2af8d|1620eb5db3f26a607f9c276782cc26fc33e7a4f6821d32226332abdec4672883|176b1ad47279f3955c5ad04381549e741da070a9186b09f8aede3f37a74e2dcc|1bb5db6a30a56abf7e0f2610d62356b3a9e32bb306be35835c539582c0485e03|2add310a784812d163b763b0f0d91c269766fb13991343f66eec67066c676508|2dca071672ddf0a33f72a21dcb9449e267a3aa0b9f2824c93a0dd32b87905f79|32cbb69f07132dd7dfca2d85c991c0af9c2915fff3f92590365d9b397c2f1046|40b2e198d44ccd00e5ac2d13d2a9b17f311b82d2a266598ed806faf04f55f199|42958d1adf808c6f67f03a0e7e5d63dfea2f37ee3b7ba818f32c90b626293c24|430390daa5b57215053ba95329110763dc5bbeca0a717200955a9fd62aac73a4|4465ddcd14a77830e45c48725a0e7d3ac576ed4ce9e919f7ebec54537b60edc4|4e9c0801ca6f1458936bb888de87ba9050c3f3a93e06e69ed42480d0a463e9ba|51807a0b329cbcc43cdc4e002d30b4e3a6812e10cb48ad24b2761efc3270af28|52fc7d2b9c7553a8d1a22c4d144d957fc86d5aaa11d3541bc34b127debede468|541a01011a5718d8f350048ff98a582364bc0bc37be37ad6a985295027590f28|54f54c971e6da9701c263ca496e6a7e4865e31929854238878f71ed2a3522390|570b906971f9f55bfb15b1c85bd599f7d38616a3a5587a6515fd60b39673da3a|5a44e793cd12a7d90befe05b5e2070c640cf35a7ffb805b2346de2fa01fdc4e6|5b81bae281457de668d0f4090aad273b4cdc8a7aaaf02337098031768ad6934a|5d5fafc0650557c96efae14946dc8438e6e61c2d27a8095b3318c9f8e3963e1d|5fdfd52dc8be5ab889aa6fb2954f16393deb7d0c43167f85dd6b94485db542e0|6aa3299bdc034e4e5a2cbb6c89c4a06c297aa1064fd3eea76f40cf3bed1459d7|6b376c39caf25b0cd6a3761a45b7ed4f50f0bf3b05ad98fa8b16f0bdb33ad99c|6ba8d0c4984ac880d8e1dc57fab652c4e696a0b390d993879ffad98e57b54a69|70c6236075f5167a4a85bf8a1ea90d87794a7b6052438ca03518968d2177896c|70dcd013997572000f14b44050bfb23ac96f2835ac9b203bdb8e033989b6957e|757e1d6037c3ea3a7543846f241b956c62b991ea5d359617d59a1704e28e9dc6|785ab7c3cc5bc1ad47fe7568ba8e0fddaedcfb4af9080e25dc81d9410bcf491a|792cd4b4188b42bbbb6f0e675e5b278668fe0111430e545e32f9c6526e44eaee|7b8079227c0ec272b0b4a0e6b7261ea51c9573b97dd42c62cbfa4f109f7e299b|7d620d2b7997a145fe3bace2729287bfb470eff1e18764cef1cfe90bb7ecc947|7d8d785451a03d6da675f1298e821d544e1ca2ae7c83c1c88d8f3056361eff5f|81b60373540a0bef08d1f39b0cdf6fdc7d884cf6e2540809a52ecf6c96ef8b04|82dfd84637f613ca3a1ca6683d921278b7c258bd2a54d16c2ad2d1d57e3c706c|85ffb46612d8f449e8d3e1962dec26f1cadc274f91bb31ba87a40cbe2f2b7530|88353882739e340b4300b0e0fd8241ad1acb5162d96a572f23dfdb672f95d508|8a5d0f8144f12d50d8f942d37db04ccc76bfafa4e29d9fa3b507691ec1636f95|8cb4d14c5f4b2b89538ec4fa8a1f9fa6165a56112b7ed3612c378747bf2d9750|8e641a9a951840cb54d56d580b96c5be2c7274a6d3677a50d360c4b9f5913114|91c0b098e6a026740b69ba52a61f0ed1e2598b6a24763e8b170a481b45d3040b|941b9f9be754fab38bb4aecc549afeb5616aaee86f087c5d3c1da2e91fc27292|95b5479183d99e389dcf49bfac274112db93e70b98fe7e9aa6eaf0831cfbbb4c|9602f4540ab100c36c3f6afb69c998db3bbb2d31983cd4f6e75555c8e3a491e8|9b160dab266c1b799d9cf68bc71e453b330aab0d4e39bec73b0d1a8daee75d56|9deb4b2e7cfbe22d3832defb00d8afb5f3e4947b6efb123962ceab27be252698|a567209ce5d8ea89865594c8a56219d25c4bdcea57f6848e2baf7803c7461c5c|a738c6f732919dba494026f562b49c816a9870375660e23075a44b9195ac7578|a7c25d7010ba6788c5065114ac34ad0f58349ebbed7c7146eeac29886b899d9f|add93a77dd37028542cf830615930f2f125b0308b5a78ac804af218088f12eae|b3fe23a1687c84b0e649355aa811247146756ad261761a949ad452c6b85c1445|b6cfb762434449a4146635583526fb1c34dae82b6c2fec2da25ad81a7bee910c|ba8db2985d7260be3402ab2279cdf56dd479cdcbea3c7ea60f16d7443af3cead|c19a7f064bee7e29cab5a023829a41f53bd20f88d7aa3fd4ddab8c33227f0015|c77e3b1bd278283abddf072ca8bb0eee9a4b08a1022a5d19acb681bb0c8a2490|c7fc17346c1f1dd1381631ddb5d22a30f06c5af8d9d20b61aab606fbe610967a|c9f10a57459de00c151774e702ed03735675e5e628e336877564bd9d13e8c17c|ca6e7749feda4f07c70880f8a3503e67347d1aba4bb1aa959625b4cfbf94eaf0|cb605e9c491003bb4e74d238169f2e3508345c122f4380059d0bce6cc5a041eb|cdcc8e457451aef9eedf6ecc80c3acb69cfce0205d84bf6a46931ce5fd093ed5|d020ae46a72ca5f466f51b299c7398b3ae2b5dd94f330e3961375fe43f4c7faf|d1502e6ad53737dadd9fdff95d4e328b86540efa9de9b3b7e0cd76bcfe70f2ff|d204310c0856ef4a305522d334d3605091d52aaf586471568a9384ca71232bed|d68e88286be96766c69b0e7ded16ea3fb4a24a448e34e384e96e264823045a3d|d6f1e32be7d6e1d1ac6cfc887ec25664eeacda6ded315b1042eaab128a0c0c82|dd1f1de92111a9b47d52ff0b64fbe3ce0c788cf6bde40ff9a2e3bb1ed38853b6|e1445d1ea23aed0215889bd085e4996b9bcdce825c3c86125ec6b0c48a99afae|e4298a22120d13b5fef8099444d86a96f31eb6804ed6d1649ba11fbd5fa88dc7|e7bd7217c83cff83489b994fb9562e649008a34408ed5b67bbc313419d08d69a|e9ab3d646370f06ca7b6552b9bdea82744760cd4f47dba2f2a75ad3702f20308|ea1d1e324b8f77af27b94baf6889af686373d72c5e72efd2113aafa40c101e0b|f2edf28fe8e7ed24cf3a2ac2e78e306620a1f203d58592930512f128a88ce6e1|f616b191fde4a603d7a4b89c71ea7a2e9c30733f5e7a8e043c93eaee375b909e|f706af7ae188deed0bde966b19456c675271d9f5150fb4e5339b4b686b96fa38)$"
+    },
+    {
+      "id": "installed-attested-2625-binary-and-build-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them. This rule is limited to 7 enumerated path(s).",
+      "path": "^(?:conf/audit_rules/truenas\\-community\\-edition\\.rules|conf/audit_rules/truenas\\.rules|usr/local/bin/truenas\\-autotune\\.py|usr/local/bin/truenas\\-grub\\.py|usr/local/bin/truenas\\-initrd\\.py|usr/local/bin/truenas\\-nvdimm\\.py|usr/local/bin/truenas\\-set\\-authentication\\-method\\.py)$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-boot-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel configuration, localversion and boot symlink names retain the selected 6.12.113 kernel/module ABI. They are not geNASis display branding. This rule is limited to 7 enumerated path(s) and 6 exact SHA256 value(s).",
+      "path": "^(?:boot/config\\-6\\.12\\.113\\-debug\\+truenas|boot/config\\-6\\.12\\.113\\-production\\+truenas|boot/initrd\\.img\\-6\\.12\\.113\\-debug\\+truenas|boot/initrd\\.img\\-6\\.12\\.113\\-production\\+truenas|boot/vmlinuz\\-6\\.12\\.113\\-debug\\+truenas|boot/vmlinuz\\-6\\.12\\.113\\-production\\+truenas|vmlinuz)$",
+      "kind": "^content$",
+      "sha256": "^(?:734fa1af59c2e7b795145b09d2b69cf49c7ab11197195c67a06274f0216eac10|9f289672a6fe928a3074fc1cde2730f58ce2cf8da86738786b8040270fb86bfd|a03dbefc37757f87b638e0b1a766b47415e26c98eb50e59744b36fd6c571afea|b0af8997dda858c29dc65924fe5fc7598ba6cd43719ea54a643e21a55ca5e7fc|dc25d3bcd452a7893cb0ff208fa98e190c56c5b5afaab3fa635f31008eb9a4bb|ecb4bc0cb32699d5476c4f4b2020d4302a20615cadf414620a37ab369b0d7c57)$"
+    },
+    {
+      "id": "installed-attested-2625-boot-symlink_target",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel configuration, localversion and boot symlink names retain the selected 6.12.113 kernel/module ABI. They are not geNASis display branding. This rule is limited to 4 enumerated path(s) and 4 exact SHA256 value(s).",
+      "path": "^(?:initrd\\.img|initrd\\.img\\.old|vmlinuz|vmlinuz\\.old)$",
+      "kind": "^symlink_target$",
+      "sha256": "^(?:225c47d3d4b7ae6c34eb4e28a4193828e310eaf7b77225e7af34d1056b90e323|858015fc23773c36fd3dd5281ba2f7a50232ad89597ef9dd4cf65fc3634c9dc7|af1a42d1bf21a19795e2872800e85aa104067222f88cfde05eaa6263b45cf465|b33de3fcec0f44615a0acace3cfbd4fe3df3262f19bdf5defe633d7448f52327)$"
+    },
+    {
+      "id": "installed-attested-2625-etc-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed APT origin/key, system service and GRUB configuration retain upstream package dependency and ABI names; these are not appliance-facing identity text. This rule is limited to 5 enumerated path(s) and 5 exact SHA256 value(s).",
+      "path": "^(?:etc/apt/keyrings/key\\-29cbbf86386d5577fb4ea74490d8df624045b1cb7fd7432495a0aa099c833017\\.gpg|etc/apt/keyrings/key\\-825dd883f49e774deff8a81f1fc609e4e0cfa5579b12d9ca78ca8357327dc0f5\\.gpg|etc/apt/sources\\.list|etc/avahi/services/TRUENAS_INSTALLER\\.service|etc/ld\\.so\\.cache)$",
+      "kind": "^content$",
+      "sha256": "^(?:2c19cf050432ebb3b85550021518d53dfd126139181c9968c989e4136255354b|72379651d4d402383127622b0d9d639d24cd84b53421a1080bdfbe4772523be2|ae6c4b2bbeab42b502899d23cc91a9b3783ee06d727213a84eb22f9a14df23cd|f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0|fec7dfc4ae34ceb0f4dcd34f3f606c1ae0d83e56ed7c1ee695ddab390543d566)$"
+    },
+    {
+      "id": "installed-attested-2625-etc-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed APT origin/key, system service and GRUB configuration retain upstream package dependency and ABI names; these are not appliance-facing identity text. This rule is limited to 8 enumerated path(s).",
+      "path": "^(?:etc/avahi/services/TRUENAS_INSTALLER\\.service|etc/logrotate\\.d/truenas\\-samba|etc/logrotate\\.d/truenas\\-sssd|etc/sysctl\\.d/10\\-truenas\\.conf|etc/syslog\\-ng/conf\\.d/truenas\\.conf|etc/systemd/system/multi\\-user\\.target\\.wants/truenas\\-installer\\.service|etc/systemd/system/truenas\\.target\\.wants/ix\\-postinit\\.service|etc/systemd/system/truenas\\.target\\.wants/ix\\-vendor\\.service)$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-etc-symlink_target",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed APT origin/key, system service and GRUB configuration retain upstream package dependency and ABI names; these are not appliance-facing identity text. This rule is limited to 2 enumerated path(s) and 2 exact SHA256 value(s).",
+      "path": "^(?:etc/systemd/system/default\\.target|etc/systemd/system/multi\\-user\\.target\\.wants/truenas\\-installer\\.service)$",
+      "kind": "^symlink_target$",
+      "sha256": "^(?:20a021efc4fda22c2a4386ea4cacdf6da09ee90ac6f9303d733862697a5be354|5391b3589b68730c25dab8c35498bea71e17c777afa42bc179ab44a6d6e837e1)$"
+    },
+    {
+      "id": "installed-attested-2625-image-format-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact ISO update member and manifest key names are required by the installer/update format and selected kernel ABI. This rule is limited to 2 enumerated path(s) and 2 exact SHA256 value(s).",
+      "path": "^(?:TrueNAS\\-SCALE\\.update|manifest\\.json)$",
+      "kind": "^content$",
+      "sha256": "^(?:8cd8a5e31827e23960f6c2223ff2aebc745d2c2e87bc495603f7da5adaa3237b|9d9961f0be236284e5ac4f41efe01552df187112c82fcdcb64786a419a05c8a1)$"
+    },
+    {
+      "id": "installed-attested-2625-image-format-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact ISO update member and manifest key names are required by the installer/update format and selected kernel ABI. This rule is limited to 1 enumerated path(s).",
+      "path": "^(?:TrueNAS\\-SCALE\\.update)$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-installer-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installer implementation retains inherited update format, boot property names and truthful historical TrueNAS CORE migration reference; it does not claim iXsystems association. This rule is limited to 4 enumerated path(s) and 2 exact SHA256 value(s).",
+      "path": "^(?:__main__\\.py|fhs\\.py|truenas_install/__main__\\.py|truenas_install/fhs\\.py)$",
+      "kind": "^content$",
+      "sha256": "^(?:66ec19cf80673801542c3f4197df1454d4cd1cced4821e981078b9731e2496f8|dbf2003e562551c9f9b416e23b8c64726c438ccae951a94b103536bcda841f5f)$"
+    },
+    {
+      "id": "installed-attested-2625-libraries-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility. This rule is limited to 94 enumerated path(s) and 94 exact SHA256 value(s).",
+      "path": "^(?:usr/lib/grub/x86_64\\-efi/monolithic/gcdx64\\.efi|usr/lib/grub/x86_64\\-efi/monolithic/grubnetx64\\-installer\\.efi|usr/lib/grub/x86_64\\-efi/monolithic/grubnetx64\\.efi|usr/lib/grub/x86_64\\-efi/monolithic/grubx64\\.efi|usr/lib/libtruenas_pwenc\\.so\\.1\\.0\\.0|usr/lib/libtruenas_scram\\.so\\.1\\.0\\.0|usr/lib/netdata/conf\\.d/go\\.d/snmp\\.profiles/default/ixsystems\\-truenas\\.yaml|usr/lib/security/pam_truenas\\.la|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-config|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-event|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-eventd|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-path|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_killtcp|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_lock_helper|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_mutex_fcntl_helper|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_recovery_helper|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_smnotify_helper|usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_takeover_helper|usr/lib/x86_64\\-linux\\-gnu/ctdb/statd_callout|usr/lib/x86_64\\-linux\\-gnu/ctdb/tdb_mutex_check|usr/lib/x86_64\\-linux\\-gnu/libdcerpc\\-binding\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libdcerpc\\-server\\-core\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libdcerpc\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libipa_hbac\\.so\\.0\\.1\\.0|usr/lib/x86_64\\-linux\\-gnu/libldb\\.so\\.2\\.11\\.0|usr/lib/x86_64\\-linux\\-gnu/libndr\\-krb5pac\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libndr\\-nbt\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libndr\\-standard\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libndr\\.so\\.6\\.0\\.0|usr/lib/x86_64\\-linux\\-gnu/libnetapi\\.so\\.1\\.0\\.0|usr/lib/x86_64\\-linux\\-gnu/libnss_sss\\.so\\.2|usr/lib/x86_64\\-linux\\-gnu/libnss_winbind\\.so\\.2|usr/lib/x86_64\\-linux\\-gnu/libnss_wins\\.so\\.2|usr/lib/x86_64\\-linux\\-gnu/libpytalloc\\-util\\.cpython\\-313\\-x86\\-64\\-linux\\-gnu\\.so\\.2\\.4\\.3|usr/lib/x86_64\\-linux\\-gnu/libsamba\\-credentials\\.so\\.1\\.0\\.0|usr/lib/x86_64\\-linux\\-gnu/libsamba\\-errors\\.so\\.1\\.0\\.0|usr/lib/x86_64\\-linux\\-gnu/libsamba\\-hostconfig\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libsamba\\-passdb\\.so\\.0\\.29\\.0|usr/lib/x86_64\\-linux\\-gnu/libsamba\\-policy\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libsamba\\-util\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libsamdb\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libsmbclient\\.so\\.0\\.8\\.0|usr/lib/x86_64\\-linux\\-gnu/libsmbconf\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libsmbldap\\.so\\.2\\.1\\.0|usr/lib/x86_64\\-linux\\-gnu/libsss_certmap\\.so\\.0\\.2\\.0|usr/lib/x86_64\\-linux\\-gnu/libsss_idmap\\.so\\.0\\.5\\.1|usr/lib/x86_64\\-linux\\-gnu/libsss_nss_idmap\\.so\\.0\\.6\\.0|usr/lib/x86_64\\-linux\\-gnu/libtalloc\\.so\\.2\\.4\\.3|usr/lib/x86_64\\-linux\\-gnu/libtdb\\.so\\.1\\.4\\.13|usr/lib/x86_64\\-linux\\-gnu/libtevent\\-util\\.so\\.0\\.0\\.1|usr/lib/x86_64\\-linux\\-gnu/libtevent\\.so\\.0\\.16\\.2|usr/lib/x86_64\\-linux\\-gnu/libwbclient\\.so\\.0\\.16|usr/lib/x86_64\\-linux\\-gnu/libze\\.so|usr/lib/x86_64\\-linux\\-gnu/libzfs\\.so\\.7\\.0\\.0|usr/lib/x86_64\\-linux\\-gnu/libzpool\\.so\\.7\\.0\\.0|usr/lib/x86_64\\-linux\\-gnu/samba/libcmdline\\-private\\-samba\\.so|usr/lib/x86_64\\-linux\\-gnu/samba/libcommon\\-auth\\-private\\-samba\\.so|usr/lib/x86_64\\-linux\\-gnu/samba/libgenrand\\-private\\-samba\\.so|usr/lib/x86_64\\-linux\\-gnu/samba/libsamdb\\-common\\-private\\-samba\\.so|usr/lib/x86_64\\-linux\\-gnu/samba/libsmbclient\\-raw\\-private\\-samba\\.so|usr/lib/x86_64\\-linux\\-gnu/samba/libsmbd\\-base\\-private\\-samba\\.so|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_classic|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_epmapper|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_fsrvp|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_lsad|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_mdssvc|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_spoolss|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_winreg|usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_witness|usr/lib/x86_64\\-linux\\-gnu/samba/samba\\-bgqd|usr/lib/x86_64\\-linux\\-gnu/samba/samba\\-dcerpcd|usr/lib/x86_64\\-linux\\-gnu/samba/vfs/ixnas\\.so|usr/libexec/incus/incus\\-agent|usr/libexec/incus/incus\\-user|usr/libexec/incus/incusd|usr/libexec/netdata/plugins\\.d/go\\.d\\.plugin|usr/libexec/sssd/gpo_child|usr/libexec/sssd/krb5_child|usr/libexec/sssd/ldap_child|usr/libexec/sssd/oidc_child|usr/libexec/sssd/p11_child|usr/libexec/sssd/passkey_child|usr/libexec/sssd/proxy_child|usr/libexec/sssd/selinux_child|usr/libexec/sssd/sss_signal|usr/libexec/sssd/sssd_autofs|usr/libexec/sssd/sssd_be|usr/libexec/sssd/sssd_check_socket_activated_responders|usr/libexec/sssd/sssd_ifp|usr/libexec/sssd/sssd_kcm|usr/libexec/sssd/sssd_nss|usr/libexec/sssd/sssd_pac|usr/libexec/sssd/sssd_pam|usr/libexec/sssd/sssd_ssh)$",
+      "kind": "^content$",
+      "sha256": "^(?:011c76da3a6b4d1108f760fd186e0fff0e784e4512c65be86accb5e1b0ef0a71|053b5f76d8f0bb47287fc3605d5ea9501697e871a5c58283a66f59e071f9c12d|090e417a41d96cdeb5b1f52b4e2c82dfdba9e3964e10ef1c36786b577472b37a|0e2e684151aee9994a3f2a534f4f25dff847b535241128b40a3a28f727ae51d2|11636c77e027ede1f12cd0aa9a3c9d6911c3f2301518f9952ada23b3c1af0648|172235daeeb1b62372d23dd7189e4c46be2e7c23d4e1d74dc121aab5ecab5fe9|1960f8942b755b6e0467274d56b06dc759b26543c3bbf388367cc3eb0971acc3|1e6c008d9c96a4fd440591669dbb6715b2802934b842536bb643381f96ae7ad5|213991fc74309c19da6efca477249663bdc5abfe63701a36abf727af26344fe0|281cc5d867b8afc0d18200d76314932581cf19c70fefdbcda1a88e3d9198d0cd|2a451021679d5982aea7c46636ea408488729908bcac66d415b3ca6d10f95755|2a4f202d88158bac28e8d71b98f86b64845bf7d923dfe568fa09274bdf7eaf36|2ec691ce149e490e5eb5ec163aec753b25dbad805225667afb032963ea3c1540|38192984217f4772b4beae334abcf9e43438eafd1e86bbc782df10d8d6bd9e23|38fb956d724709b6b79a76686eb8d704826c6f0ccac3b5cbc7235b27a97052ee|3c6ae3b36b53f3bd18ac6263088c840dcb77c3c07a10a77592d8b08faf2d767c|4066721a1b9ade0ea434392e7dbfb7ad83adb842ab17cc471c3fcf2342bb84e2|445177e4076d5253ac9610c7da4f6f6c3f1759477b7a0155017657074b4e4bdc|4510aa5d56d20d240ba888a27ada792c4ffba72c7cd5a8f2b891c740bd5f0f6b|4736a0719f50294a3faad67e610ebecd6709a23c8b25a6b7a6da679e75abf7dd|4b913317889171a95a2815dc05c08c3f63d31d4fd36f3c0bad51318cd1a10059|51974d2b2d496d38fe095bad6cb61aab49bb26691c284b99788039e4c2a4742f|51fff8769b87b15035fbbc0a788a8762f5dc650bb43ebad5a4faeb66e4553fcd|56c07028ae2f46c9de8cef63df0f518788f14571312559bfe174701bf47875ae|57f04730272c0a5872859a006f3173083baaf6ea540dde340aa33388b7da7273|58f074f68bbf10836ca1247b403f3a8a16f289ff17d49997b10cfc878e928eaa|5a86a911f14b9b6d96c24bde80d20b36de5848c75dc52bb76856f6c6aa43ff1b|5d1a5e4ec73321fd0703d262f93818a3a3d5eb9d42e9538b619611c15b802386|62330b910f77f60c528df1e69021d184b3549c560d1467efb8dfd57d4eb007b8|62dd1804d8959dfb01cf0def1827406b56aeded7139d8f169bf5568f68bdd74c|65e193db06bddbbb9c6f5b0457e53fdfa57f75fd0605df015ba03f912c7d4de3|680f640db91609fc116fd20f3f4ec9452a1c094ebea92bc61233020309b1e79e|685c333639ca14ac798db56bfe6c4ffcad4cbc87f0757d7ab590c97d5975a938|68f1e6a543be84f163cc37a7fff620af0e0174730374669bb583295390d93d2a|69836ca9d22ce152974b0a5b5c3bd8f9c1eff9c8f4d755421b50457a50bfe412|6affc8980c6f734c4046455955486241e3c00c19825eea9f6e7b22868efb77ff|742e9b966a304869764958ac0ddf6010d12a634dd17f7fa646f3c75ebf7c0f56|7680d0d1e026704933b1f60c4ed26e6e94705e2dbc2cec7f6a57e022e2067205|77c6da1c3a8a0e0969febe9916b46b7b2d0254b641ba555fac4116dd60c271c8|7b1021b8fc78dd39d8e285c5df62cecd52b20e1f43d6c338eb87a4a1c5d563ed|7e4c70b2122f5f6d8becced0c49760612b9096aac7d197e829fa69ec4a67689f|810ed1292fb1e608a0967824f276d3310831ada25335db614586f51e865fab96|82e9f88543fdcbb3f1360f447169ecd6f7bbc397d215370ef903897b097a4799|8ac3bb25a76012a6913d5705b2b43e01472181b4a38a2dcd209ffa5100998516|91199ba1a7c6bca1582c00a4977e640df0fc236209ac1ef9eee929d8ac7ada0f|93b73792c95635d06fe80a39fb63cd63ec35bf98077aa7dbe7f3edd25ba4a7f3|945913e523893b7e5fc2344cc67c21294da3b342354a1b443098869339905a90|94792df84864fd6750f33e0ddd3323ba6d826984cfa5dfe6e744a0f711551382|9c433e902a5d70f2f568f1cfd3a550e2cd3d0da960fdc83eb3abfca01bcd967e|9eaed6b9476563f1c4707d58a1cd13299e5918b6192121ef511611be8d21ec52|9eb8d596dede1d28b14f46c21337d79c64a67fea0d68ba75e245d3207a2f90d5|9fcd6b4f314f122015470b0ee9d752af197e21b783efaf5b01283e7c85bbc071|a5233836c9a34d7e33939c42b7fe91f132d251bc648f044e75e3a7ebf37525d8|a7302a8d9a2aa3ed714ff7094022ce2f51bd31c68a1a412399ecabccfe9353e8|a73fb9417264e3ee564fb8a16a9f3d15079d9fbb9e6e2b6192d9cec5afbea7c1|a7624d553e8ffe54bfe45746297d25778d4d9c21f6880876e8bea79d09211a9a|a846dbe30dd895f191655a6af11d383cf3eab61af80beea73aafddcbd212f165|a9530ecc11f7dedd1849e98ca226ab7204a202a9547a708a6fbceb67c64ca07f|ae3fab917c323c152ba5185b067a58db0a7cd06dac2a622f8e989429c389b88a|b0764474016e09e2a1ba066386892a53b4d9b935f0d1c2807758cddad49ac2b8|b1614ac1d73b248f347017ed3bc81b40216bf777e0ee769faa7a800cb226a7d3|b1a9d805882d40eff84ea197f902e3e79c540960f05f285236051251d469c0a9|b1e009776efca21dbec8b175ce7aee4f88f090658c0b1c92f88dfd88c5e9027c|b259bd2d8a8f3705caab622f224d01fe513e62359b1276bfa711d76781a41088|b4bdc4f5fbdd8cec2e42790e70b24d3c3a106b744ebe3aec80879e54408391c7|bb07151629d47cb6b6d90ef3cd96e995a76d5b63aa345ce2a51fff8764d1b9c9|bc3b96787670d53846c728eba790d424c05f802f820ba9f500f1903c34240b04|bd6d7e8fcb1a2aee324bfec4b46a93f6517d2ee0abcbea06d754b7157fa240d2|bd915f6403b11545d3f1951fa7399d7a0f81b91a61102525b71d3e40b2b7c4e9|be914839298b84a957806e76176050cf46937bc72240dd0c57925b85b992e484|bed0f9ff4bf1e50928c35727acb3fa1caebe9738a621d050a21e392132229d24|c55e77fccbb1be5b0a5ea1ba90b4d60d7533353e844993c35466b7ca925b6310|c8bc7705c2c06bb2f5a751fcb33d4cd8d215b02394bb25616999c6e4de67588c|c9461d63af6d17e54478dc1d4c53ddf7e24044f396adb8597f68ddbdd7061fb0|c9d92a1387d9031d4364e2bede3aabc364ab086937e64e799fdb4b275e645735|d0dd410cf6e30af8c7af3e549b515a799d5c4797b29022c2b7810351f5233421|d0e893dcc73f1e8188b7f01af5cc3cd0d1b988c74810f756755c0e51855b65c6|d49eb868e5f882fe5671931defe0f79975e44a1f4b14b56f590b6982c2407750|d833af1590f1b172b7b72f8e283f8716d25f917a111723d363ee6273558738b5|daa5df0fed0d3dde21eff963c6158c69a75a6cc3b86e3a4bc81f260207c07003|db6b279428d853dd64a9240d03478e056b6c8f67ddcf4ad210c3e9097733b6d7|dcc9e824a6ea08d394465c040a85d5f88c71b9b797fcd026b8e14eb72fa027d6|dcd2455c6e17de220064cbb5769d9839efb1db32f7e25d0cd7e3bf0d87f1084c|df4508d717fdfebcec7690c9fbdcb3954696df17ffc8a9e94fdaf6a84bac7208|dfe1a5ae3ae05a486d22ceab8d2e25de291ba65a4d55a753414a0f148e2aab0f|e25749ee20843fe7591525127e6df50ee0bf48ac04735921fde1dd34e8a06dab|e73463bf9ddc810b3b7eeb93c089f9b6e8716bf070447cdca945a555c3856c4a|e95b8e4acfa494f327b86bba863315b7876ae88274894068035ed87b84c8e1ac|ea995fa913d8ab1b87074ebefeef1152cb0bdd48fe61044bde4a28296083b0e3|f1ee586abac6c848349bd8b475b5441f24d4d2df78199893e9d8947f6ba7fd3d|f3ff73b9c48509a28414d9dfcc45373be7d7bf1464f686a01e46cef4d46f88a1|ff03b0709f68a9934a719256fca389244d23b7e56c0d4336e644e94747de9a09|ff6842f75ff0e2958ab89e79e4f6c2f19a36d021536942f5c5ffefedc4e54b0e|ffcf936fed100cad088137a0edd598668f48555855839c88421ed2f34ffd891a)$"
+    },
+    {
+      "id": "installed-attested-2625-libraries-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility. This rule is limited to 24 enumerated path(s).",
+      "path": "^(?:usr/lib/libtruenas_pwenc\\.so\\.1|usr/lib/libtruenas_pwenc\\.so\\.1\\.0\\.0|usr/lib/libtruenas_scram\\.so\\.1|usr/lib/libtruenas_scram\\.so\\.1\\.0\\.0|usr/lib/modprobe\\.d/truenas\\.conf|usr/lib/modules\\-load\\.d/truenas\\.conf|usr/lib/netdata/conf\\.d/go\\.d/snmp\\.profiles/default/ixsystems\\-truenas\\.yaml|usr/lib/netdata/python\\.d/truenas_arcstats\\.chart\\.py|usr/lib/netdata/python\\.d/truenas_cpu_usage\\.chart\\.py|usr/lib/netdata/python\\.d/truenas_disk_stats\\.chart\\.py|usr/lib/netdata/python\\.d/truenas_meminfo\\.chart\\.py|usr/lib/security/pam_truenas\\.la|usr/lib/security/pam_truenas\\.so|usr/lib/systemd/system\\-preset/10\\-truenas\\.preset|usr/lib/systemd/system/truenas\\-installer\\.service|usr/lib/systemd/system/truenas\\.target|usr/lib/tmpfiles\\.d/truenas\\-ipaclient\\.conf|usr/lib/udev/rules\\.d/61\\-truenas\\-pmem\\.rules|usr/lib/x86_64\\-linux\\-gnu/samba/vfs/truenas_audit\\.so|usr/libexec/netdata/python\\.d/truenas_arcstats\\.chart\\.py|usr/libexec/netdata/python\\.d/truenas_cpu_usage\\.chart\\.py|usr/libexec/netdata/python\\.d/truenas_disk_stats\\.chart\\.py|usr/libexec/netdata/python\\.d/truenas_meminfo\\.chart\\.py|usr/local/libexec/truenas_audit_handler\\.py)$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-libraries-symlink_target",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility. This rule is limited to 6 enumerated path(s) and 6 exact SHA256 value(s).",
+      "path": "^(?:usr/lib/libtruenas_pwenc\\.so\\.1|usr/lib/libtruenas_scram\\.so\\.1|usr/libexec/netdata/python\\.d/truenas_arcstats\\.chart\\.py|usr/libexec/netdata/python\\.d/truenas_cpu_usage\\.chart\\.py|usr/libexec/netdata/python\\.d/truenas_disk_stats\\.chart\\.py|usr/libexec/netdata/python\\.d/truenas_meminfo\\.chart\\.py)$",
+      "kind": "^symlink_target$",
+      "sha256": "^(?:22c8c75f6d08635a0a2950d48bf3f0ca94d605e2eee45ee24b0d1de4d5ef35a7|29bf4db0c4e32b80b1aa1710683e480713c6901c6527dc341ab24828a9177024|60fee688a58c78b92afb952f7225bd534b7291dca19272ae519de86ff5002e6b|c11a0cfa792f02b9af1d5404ae18e5b08c8709c496b402ea96e3d291a0663084|d76f4cf4f79ecfa3e0c0a655287886dc5dad5b23ea7d7362c8fa03afe4f92414|dd6ab997d8c162bdd964e567342b3ee36afb81a23bd27639ddcccfcb85dfb558)$"
+    },
+    {
+      "id": "installed-attested-2625-python-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately. This rule is limited to 46 enumerated path(s) and 46 exact SHA256 value(s).",
+      "path": "^(?:usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/apps_validation\\-0\\.1\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/fenced\\-0\\.0\\.4\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/ixdiagnose\\-0\\.1\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/ixhardware\\-1\\.0\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/ixhardware/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/ixhardware/__pycache__/chassis\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/licenselib\\-1\\.0\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/midcli/utils/truenas/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/midcli/utils/truenas/__pycache__/interface\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/acme_utils\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/urls\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/samba/_glue\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/samba/gpo\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_api_client\\-0\\.0\\.0\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_installer\\-1\\.0\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_installer\\-1\\.0\\.egg\\-info/top_level\\.txt|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/__main__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/dialog\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/disks\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/exception\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/install\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/installer\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/installer_menu\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/lock\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/network_interfaces\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/profile\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/serial\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/utils\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/doc\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/error\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/method\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/adoption\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/info\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/install\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/power\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_pylibzfs\\-0\\.1\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_pylibzfs\\-0\\.1\\.egg\\-info/top_level\\.txt|usr/lib/python3/dist\\-packages/truenas_verify\\-0\\.0\\.1\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_verify\\-0\\.0\\.1\\.egg\\-info/entry_points\\.txt|usr/lib/python3/dist\\-packages/zettarepl/truenas/__pycache__/__init__\\.cpython\\-313\\.pyc)$",
+      "kind": "^content$",
+      "sha256": "^(?:076ef61011dc6add84bce59a78d4389cb728472ff8225d94fc4c20142185f336|0baceb8dff35de4499930d8271ece8f39a502499dd59e7077563c8db0517dccc|0d51f14d922215050d9e36d9398568e581e1072d0b1895803f82fde99735dec2|0da0c6f4c0545d453cd5531419f11027ef81dba0d00b6f4f3ca45cbd3fcead97|12d4a558243e819aa4a556a9d26118c6ba2e2693b8ed8f4a59d159eb314baf93|1b6bd42dc3813b1edff765d6e49dc0d58f17c001f84d0786b9e24052c2c0192f|1ddb51f1a8dfbc25fe3b1eb31fdd66485fb8cbeb0ce632f28e244cd9d2d9b9ac|28b3747c0f5e1c1fe36aee1c4a999ddf1433f254ff1891864b9409c3436dd956|2c7bc263425813bfb6e8a56828f5226929baa921a36926432cf7197f8ee4b45b|35842168c834fc5c0c8e361e0d0f926a48f7f59424b84f8f4b66b0ee02912475|39e92da1b1154d4618182f1291e21ebf160b502acc9f8ec70d1d21c950f3a0af|39f3780af9829dde60873ef3a4ec2e131a86ad1a7c555dfdde3a6db12afa3573|3c46f4c859da5e18fc84c90c182ef85522b3ef70aa684310db09861ee02157df|3fa59cf1eba263d07d13f567a19e5b63b7aa0a8032a016bc03902e05bd4ca4d6|409b7e0682fe431f2a997695c27d350ca5f309fe9e6e84598efe8d34b56aabb3|41fdf7d099b0c9e185c8622ad30ccf9e9dc2b99c5ed5ea533ccccce625aea38d|46cc96b1a54b93f793c5f577b12050a92956f1d56a0ef96673ffec20f1578eb9|4e806fdafe191330ac31b2c2863c62376a6d5cee3a0a1157af06ceba5b8857cd|4ea0dfc84970d1280244615ed07abba4075a819871169822d7a0d27b886d3692|5df4c87558d5bc8eb74c84dd9f30d68598220280f82b5c880c3dcb20cfd45734|617269d5b4477c8f4f03a8c8fdee32c2fde6778151ab0d6cfbb323a6f9c1e2e7|66764473fff9aa995b2ce8f186e3c4df0718bdb07e78bdb6da8bb8205b6c0f46|690b326c46343292ef7de82536cd41903b421c01e509a4a94539983baa0f89a6|6942d4925c697918696c7139d2f169dad60ef97c551b863674ddbd3aebbe4379|72bcf47d69536942dca6c5d97c86283f4058af2881b18b48dff7c2533279659d|798b647ff5e1d6b545bd0e9da9b4a05da0d0df5b1b549542ae1fcb6dfcc0c306|7bc44b5e61e91a499643b1c01aa4a9573242d0dce6d4fcce12677c7ab6e63f07|7cc469d7ca720369c52136f5acccff73b7db11678239ee919787e11be23b99e3|826cf6d94193d8d8c24225a110ecd732cc17fb88111b8c459ddf347fcec52845|921ece717e21b2939791758000812de049bc7d8accf2f0c1a977d5279535162b|97516bdd4d69118859f380066f46b5491dee5a782660a5796b9a8cfea5be8c06|9bfc0c4269f373606d0b1282bf2f4277a5ac62124d105a4bcfbeb4402af38a46|aabc1f4a7a96bbff2867cb3a1acb06acc54f5629fc38a83cfb2169cf8e708c52|aaf720a4efe23325291cb16984e31123a55c5735d75fd377f0e136bbb039159c|b813f54c1c33d2eba4c792bddcde896745136f32863934751e8dc36928f08d00|b8e41a5bda734ca111932a25d2cdf65697b676fd23b69ec572ff8d99c7db8851|bbae78eb1a8a58c1109e90e961f57c0da07e9052dd2b2b95954e842ffbd510c9|c46635c1f80c80c1345445e2981a25fccbedcbf88f2dd332b4a1cd39336e41ad|c63228c0941b3ee12719276c01714ef4a12697e5bfceb9b378fcc572d143033a|cdae4d8d26ed81147e7a1886d127cc8751cdef8f926095e54e178d2315feb69e|dcae01ffbf9399563ae4aa9001a81e02e580c824f66adb2f76b956b9012a909e|de82c10dd9e9df2ba5c7f91ce3f77a75112e2844fde5b495cf6b57b85fc4d768|e3d6d50b6ff3e8e2d1aab8b4bf5922a6fd6e5411d76a20a4734dfa659d3b5ba5|ed45e8c3f6900ddc693da66953f4c6ee26d42426f92de1350dcf2ba1f9d9d7a6|ef669c380ccaa9eef15d18692fb8fd8ce17f534d05cfa5a29d38c1d0b98cd5e8|f51f70f05c660c3295bbbc7b39223adc442b1bf5443ab516dc5939539a6ae541)$"
+    },
+    {
+      "id": "installed-attested-2625-python-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately. This rule is limited to 111 enumerated path(s).",
+      "path": "^(?:usr/lib/python3/dist\\-packages/__pycache__/truenas_pam_faillog\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/__pycache__/truenas_pam_session\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/_truenas_os_scripts/__init__\\.py|usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/_getfacl\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/_interactive\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/_setfacl\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/_truenas_os_scripts/_getfacl\\.py|usr/lib/python3/dist\\-packages/_truenas_os_scripts/_interactive\\.py|usr/lib/python3/dist\\-packages/_truenas_os_scripts/_setfacl\\.py|usr/lib/python3/dist\\-packages/ixdiagnose/plugins/__pycache__/truenas_connect\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/ixdiagnose/plugins/truenas_connect\\.py|usr/lib/python3/dist\\-packages/middlewared/alembic/versions/12\\.0/2020\\-04\\-16_07\\-59_truecommand\\.py|usr/lib/python3/dist\\-packages/middlewared/alembic/versions/12\\.0/__pycache__/2020\\-04\\-16_07\\-59_truecommand\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/alembic/versions/25\\.04/2024\\-09\\-25_13\\-52_remove_truenas_customerinformation\\.py|usr/lib/python3/dist\\-packages/middlewared/alembic/versions/25\\.04/__pycache__/2024\\-09\\-25_13\\-52_remove_truenas_customerinformation\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/alert/source/__pycache__/truecommand\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/alert/source/__pycache__/truenas_connect\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/alert/source/__pycache__/truenas_verify\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/alert/source/truecommand\\.py|usr/lib/python3/dist\\-packages/middlewared/alert/source/truenas_connect\\.py|usr/lib/python3/dist\\-packages/middlewared/alert/source/truenas_verify\\.py|usr/lib/python3/dist\\-packages/middlewared/api/v25_04_0/__pycache__/truenas\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/api/v25_04_0/truenas\\.py|usr/lib/python3/dist\\-packages/middlewared/api/v25_04_1/__pycache__/truenas\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/api/v25_04_1/truenas\\.py|usr/lib/python3/dist\\-packages/middlewared/api/v25_04_2/__pycache__/truenas\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/api/v25_04_2/truenas\\.py|usr/lib/python3/dist\\-packages/middlewared/etc_files/__pycache__/truenas_nvdimm\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/etc_files/truenas_nvdimm\\.py|usr/lib/python3/dist\\-packages/middlewared/etc_files/wireguard/ix\\-truecommand\\.conf\\.mako|usr/lib/python3/dist\\-packages/middlewared/plugins/__pycache__/truenas\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/acme_protocol_/authenticators/__pycache__/truenas_connect\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/acme_protocol_/authenticators/truenas_connect\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/service_/services/__pycache__/truecommand\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/service_/services/truecommand\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__init__\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/connection\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/enums\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/portal\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/update\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/utils\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/__pycache__/wireguard\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/connection\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/enums\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/portal\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/update\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/utils\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truecommand/wireguard\\.py|usr/lib/python3/dist\\-packages/middlewared/plugins/truenas\\.py|usr/lib/python3/dist\\-packages/truenas_api_client\\-0\\.0\\.0\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_api_client\\-0\\.0\\.0\\.egg\\-info/dependency_links\\.txt|usr/lib/python3/dist\\-packages/truenas_api_client\\-0\\.0\\.0\\.egg\\-info/entry_points\\.txt|usr/lib/python3/dist\\-packages/truenas_api_client\\-0\\.0\\.0\\.egg\\-info/requires\\.txt|usr/lib/python3/dist\\-packages/truenas_api_client\\-0\\.0\\.0\\.egg\\-info/top_level\\.txt|usr/lib/python3/dist\\-packages/truenas_api_client/__init__\\.py|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/config\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/ejson\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/exc\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/jsonrpc\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/legacy\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/__pycache__/utils\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_client/config\\.py|usr/lib/python3/dist\\-packages/truenas_api_client/ejson\\.py|usr/lib/python3/dist\\-packages/truenas_api_client/exc\\.py|usr/lib/python3/dist\\-packages/truenas_api_client/jsonrpc\\.py|usr/lib/python3/dist\\-packages/truenas_api_client/legacy\\.py|usr/lib/python3/dist\\-packages/truenas_api_client/utils\\.py|usr/lib/python3/dist\\-packages/truenas_api_key/__init__\\.py|usr/lib/python3/dist\\-packages/truenas_api_key/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_key/__pycache__/constants\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_key/__pycache__/keyring\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_api_key/constants\\.py|usr/lib/python3/dist\\-packages/truenas_api_key/keyring\\.py|usr/lib/python3/dist\\-packages/truenas_api_key/py\\.typed|usr/lib/python3/dist\\-packages/truenas_installer\\-1\\.0\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_installer\\-1\\.0\\.egg\\-info/dependency_links\\.txt|usr/lib/python3/dist\\-packages/truenas_installer\\-1\\.0\\.egg\\-info/top_level\\.txt|usr/lib/python3/dist\\-packages/truenas_keyring\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_os\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_os_pyutils/__init__\\.py|usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/io\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/mount\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/namespace\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/io\\.py|usr/lib/python3/dist\\-packages/truenas_os_pyutils/mount\\.py|usr/lib/python3/dist\\-packages/truenas_os_pyutils/namespace\\.py|usr/lib/python3/dist\\-packages/truenas_os_pyutils/py\\.typed|usr/lib/python3/dist\\-packages/truenas_os_pyutils/truenas_shutil/__init__\\.py|usr/lib/python3/dist\\-packages/truenas_os_pyutils/truenas_shutil/__pycache__/__init__\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/truenas_shutil/__pycache__/copy\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/truenas_shutil/__pycache__/copytree\\.cpython\\-313\\.pyc|usr/lib/python3/dist\\-packages/truenas_os_pyutils/truenas_shutil/copy\\.py|usr/lib/python3/dist\\-packages/truenas_os_pyutils/truenas_shutil/copytree\\.py|usr/lib/python3/dist\\-packages/truenas_pam_faillog\\.py|usr/lib/python3/dist\\-packages/truenas_pam_session\\.py|usr/lib/python3/dist\\-packages/truenas_pyfilter\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_pylibzfs\\-0\\.1\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_pylibzfs\\-0\\.1\\.egg\\-info/dependency_links\\.txt|usr/lib/python3/dist\\-packages/truenas_pylibzfs\\-0\\.1\\.egg\\-info/top_level\\.txt|usr/lib/python3/dist\\-packages/truenas_pylibzfs\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_pypam\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_pypwenc\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_pyscram\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so|usr/lib/python3/dist\\-packages/truenas_verify\\-0\\.0\\.1\\.egg\\-info/PKG\\-INFO|usr/lib/python3/dist\\-packages/truenas_verify\\-0\\.0\\.1\\.egg\\-info/dependency_links\\.txt|usr/lib/python3/dist\\-packages/truenas_verify\\-0\\.0\\.1\\.egg\\-info/entry_points\\.txt|usr/lib/python3/dist\\-packages/truenas_verify\\-0\\.0\\.1\\.egg\\-info/top_level\\.txt)$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-share-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact upstream manuals, API docs, SNMP MIBs, Netdata dashboard OS icon catalog, and generated CSS/source-map references remain separate upstream documentation or implementation identifiers. geNASis WebUI generated JS is attested separately. This rule is limited to 18 enumerated path(s) and 13 exact SHA256 value(s).",
+      "path": "^(?:usr/share/middlewared/docs/current/_sources/api_methods_truenas\\.is_ix_hardware\\.rst\\.txt|usr/share/middlewared/docs/current/api_methods_truenas\\.is_ix_hardware\\.html|usr/share/middlewared/docs/current/searchindex\\.js|usr/share/middlewared/docs/v25\\.04\\.0/_sources/api_methods_truenas\\.is_ix_hardware\\.rst\\.txt|usr/share/middlewared/docs/v25\\.04\\.0/api_methods_truenas\\.is_ix_hardware\\.html|usr/share/middlewared/docs/v25\\.04\\.0/searchindex\\.js|usr/share/middlewared/docs/v25\\.04\\.1/_sources/api_methods_truenas\\.is_ix_hardware\\.rst\\.txt|usr/share/middlewared/docs/v25\\.04\\.1/api_methods_truenas\\.is_ix_hardware\\.html|usr/share/middlewared/docs/v25\\.04\\.1/searchindex\\.js|usr/share/middlewared/docs/v25\\.04\\.2/_sources/api_methods_truenas\\.is_ix_hardware\\.rst\\.txt|usr/share/middlewared/docs/v25\\.04\\.2/api_methods_truenas\\.is_ix_hardware\\.html|usr/share/middlewared/docs/v25\\.04\\.2/searchindex\\.js|usr/share/misc/enterprise\\-numbers\\.txt|usr/share/netdata/web/v3/allFiles\\.7\\.63\\.4\\.json|usr/share/netdata/web/v3/allFiles\\.7\\.json|usr/share/netdata/web/v3/sw\\.js|usr/share/py\\-libzfs/libzfs\\.c|usr/share/truenas/webui/styles\\-BFOZQF5X\\.css)$",
+      "kind": "^content$",
+      "sha256": "^(?:0823e2e940873832506c28f682d23e76846fced5d100270e1096b7b681f1e3b6|29b453921f2885fcac80fe4c4ab530dbf5c248ad63c16fc724797c2744e59df9|417d2dbf13b0c19900a37efe163add382ed071f290e094c2d21baf99390e71b8|5e696c31eecd08cc348f725f806e4ba57bdb234d950f496679d475973802dc23|6524c98e8a52c0f36e9d475dc8b0ea3de6901ebed791e4bbc1cbe88820b8a6b7|8e2c4b46dfba2a2ef13c9f8ffd7e74d3c3b5aeffeca4c5aaf278bf8e8ebdea72|95830894d4dab352722e8cebc75c1ff70036a12431bab83035ec2a0673a34197|a82e5110ac8d5d129dd94651da3044e508ee20a27340c57a5888b2861de389b7|be8854b1710c55f4b7313bb3b65d8e464b5b1929456c8ec847a0613928be366d|c35be74bd92d85a42aba96b6e3d9c9c65273e273b618a7a72733208c4a958beb|d5396165b0d4c2defbd8fb518509cb0de694004704b3d41b04a61dc047065e00|dd51ab8c60bced69d588afc87d5163195cd27023694c4629df7ca7215bb65999|f4d5fe9a4e5de1f346122c7b3b7ca13d7159f06fd4b44f247c07ce9c22f75685)$"
+    },
+    {
+      "id": "installed-attested-2625-share-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact upstream manuals, API docs, SNMP MIBs, Netdata dashboard OS icon catalog, and generated CSS/source-map references remain separate upstream documentation or implementation identifiers. geNASis WebUI generated JS is attested separately. This rule is limited to 22 enumerated path(s).",
+      "path": "^(?:usr/local/share/pysnmp/mibs/TRUENAS\\-MIB\\.py|usr/local/share/snmp/mibs/TRUENAS\\-MIB\\.txt|usr/share/lintian/overrides/truenas\\-audit\\-rules|usr/share/lintian/overrides/truenas\\-binaries|usr/share/lintian/overrides/truenas\\-files|usr/share/lintian/overrides/truenas\\-samba|usr/share/lintian/overrides/truenas\\-sssd|usr/share/lintian/overrides/truenas\\-webui|usr/share/man/man1/truenas_getfacl\\.1\\.gz|usr/share/man/man1/truenas_setfacl\\.1\\.gz|usr/share/man/man8/vfs_truenas_audit\\.8\\.gz|usr/share/netdata/web/v3/static/img/logos/os/truenas\\-scale\\.png|usr/share/netdata/web/v3/static/img/logos/os/truenas\\.png|usr/share/truenas/webui/truecommand\\-button\\.component\\-JYOLGRE2\\.css\\.map|usr/share/truenas/webui/truecommand\\-connect\\-modal\\.component\\-TF5WWO2U\\.css\\.map|usr/share/truenas/webui/truecommand\\-signup\\-modal\\.component\\-EHI5YQPO\\.css\\.map|usr/share/truenas/webui/truecommand\\-status\\-modal\\.component\\-URRQQG5K\\.css\\.map|usr/share/truenas/webui/truenas\\-connect\\-button\\.component\\-OB5IPYHS\\.css\\.map|usr/share/truenas/webui/truenas\\-connect\\-modal\\.component\\-EPHPYDJI\\.css\\.map|usr/share/truenas/webui/truenas\\-connect\\-status\\-modal\\.component\\-2TQA4IPR\\.css\\.map|usr/share/truenas/webui/truenas\\-logo\\.component\\-WRW74MU5\\.css\\.map|usr/share/zfs/compatibility\\.d/truenas\\-12\\.0)$",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-attested-2625-var-content",
+      "classification": "upstream_dependency",
+      "rationale": "Exact dpkg, APT and systemd bookkeeping retains installed upstream package and service identifiers for package integrity. This rule is limited to 7 enumerated path(s) and 7 exact SHA256 value(s).",
+      "path": "^(?:var/cache/ldconfig/aux\\-cache|var/lib/apt/extended_states|var/lib/dpkg/diversions|var/lib/dpkg/diversions\\-old|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/ix\\-postinit\\.service\\.dsh\\-also|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/ix\\-vendor\\.service\\.dsh\\-also|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\-installer\\.service\\.dsh\\-also)$",
+      "kind": "^content$",
+      "sha256": "^(?:092cb6437dc09db6296f17d674215f9fcdb212163e3316caa6cc59650955ba12|33e94aa4582266117eb2fe0478b12f63e2c48c8b81f75f1e28c1d564acd42279|6ad494f9f25414681e49691158fdec374fb459c4ca4bedc1a38f36f7552c2939|7fa93a4e401d943947570452a8900538e06ba40d5683513143be4c1d5389fd85|abe6b8e5ef1e0854a641bbb4f780820dd33008e72fd870fc03dbb7c285760ae2|e8c4b845fbd38bf3d6d2e87ced973ba41d3c17b524ff8f81d479317612a7c067|ed6ff7484894270e43eae33dafede3689807bd737656354ac61641e11a49cada)$"
+    },
+    {
+      "id": "installed-attested-2625-var-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact dpkg, APT and systemd bookkeeping retains installed upstream package and service identifiers for package integrity. This rule is limited to 4 enumerated path(s).",
+      "path": "^(?:var/lib/systemd/deb\\-systemd\\-helper\\-enabled/multi\\-user\\.target\\.wants/truenas\\-installer\\.service|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\-installer\\.service\\.dsh\\-also|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\.target\\.wants/ix\\-postinit\\.service|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\.target\\.wants/ix\\-vendor\\.service)$",
+      "kind": "^path$"
     }
   ]
 }

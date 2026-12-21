@@ -40,5 +40,5 @@ sudo -n python3 "$scan" "$work/payload" --out "$report/payload.jsonl"
 python3 "$repo/scripts/classify-brand-provenance.py" \
   "$report/sources.jsonl" "$report/installer.jsonl" "$report/disc.jsonl" "$report/update.jsonl" "$report/metadata.jsonl" \
   "$report/update-installer.jsonl" "$report/payload.jsonl" \
-  --rules "$policy" --out "$report/classified.jsonl"
+  --rules "$policy" --derive-source-bytes --out "$report/classified.jsonl"
 sha256sum "$report"/*.jsonl > "$report/INVENTORY-SHA256SUMS.txt"
