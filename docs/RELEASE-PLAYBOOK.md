@@ -43,7 +43,7 @@ Unknown status means inspect; it does not mean restart or clean.
 Relevant existing targets/scripts:
 `make verify_source_revisions`, `make verify_fork_payload`,
 `make check_middleware_notice_boundary`, `make check_25_04_surface_parity`,
-`scripts/preflight-iso-branding.sh`.
+`scripts/check-webui-brand-locales.py` on the source locale directory, followed by `scripts/audit-iso-branding.sh` on the exact assembled ISO.
 
 These names describe existing checks, not proof that every requirement is
 automated. Record manual evidence where no executable check exists.
@@ -143,3 +143,4 @@ round is implied by this playbook.
 Every newly discovered build failure must produce a recipe/preflight correction
 or an explicit run-record recovery entry before retrying. Avoid making the next
 operator rediscover the same missing input, ABI mismatch or stale artifact.
+
