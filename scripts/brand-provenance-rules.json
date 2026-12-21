@@ -7593,6 +7593,14 @@
       "rationale": "Exact dpkg, APT and systemd bookkeeping retains installed upstream package and service identifiers for package integrity. This rule is limited to 4 enumerated path(s).",
       "path": "^(?:var/lib/systemd/deb\\-systemd\\-helper\\-enabled/multi\\-user\\.target\\.wants/truenas\\-installer\\.service|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\-installer\\.service\\.dsh\\-also|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\.target\\.wants/ix\\-postinit\\.service|var/lib/systemd/deb\\-systemd\\-helper\\-enabled/truenas\\.target\\.wants/ix\\-vendor\\.service)$",
       "kind": "^path$"
+    },
+    {
+      "id": "committed-2625-audit-script-format-paths",
+      "classification": "upstream_dependency",
+      "rationale": "Exact committed image-audit script names the legacy update member, selected source directory and installer package paths required to inspect the image; it is a build tool, not appliance UI. SHA256 f5c1652755f1762f18845b8fc7bd20f484172b95d0aed969beb78c9beab9f424.",
+      "path": "^recipe/scripts/audit-iso-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^f5c1652755f1762f18845b8fc7bd20f484172b95d0aed969beb78c9beab9f424$"
     }
   ]
 }
