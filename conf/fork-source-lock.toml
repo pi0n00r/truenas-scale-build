@@ -393,8 +393,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "2df3864f7ec72a7b536eed651f444e5ed677955a"
-commit = "2df3864f7ec72a7b536eed651f444e5ed677955a"
+branch = "dc2d2884fa82460db6b248ccf840947bac5721f4"
+commit = "dc2d2884fa82460db6b248ccf840947bac5721f4"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "CONTRIBUTING.md",
