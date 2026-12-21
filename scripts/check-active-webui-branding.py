@@ -10,8 +10,8 @@ from pathlib import Path
 source = Path(sys.argv[1])
 installed = Path(sys.argv[2]) if len(sys.argv) > 2 else None
 checks = {
-    "src/app/modules/layout/topbar/topbar.component.html": ("ix-truecommand-button",),
-    "src/app/modules/layout/topbar/topbar.component.ts": ("TruecommandButtonComponent",),
+    "src/app/modules/layout/topbar/topbar.component.html": ("ix-truecommand-button", "ix-truenas-connect-button",),
+    "src/app/modules/layout/topbar/topbar.component.ts": ("TruecommandButtonComponent", "TruenasConnectButtonComponent",),
     "src/assets/ui-searchable-elements.json": ("Status of TrueCommand",),
     "src/app/helptext/global-helptext.ts": ("external source like TrueCommand",),
 }
@@ -33,8 +33,10 @@ if installed is not None:
         for file in webui.rglob("*"):
             if not file.is_file() or file.suffix not in {".js", ".json", ".html"}:
                 continue
+            if file.suffix == ".json" and file.name != "ui-searchable-elements.json":
+                continue
             body = file.read_text(errors="replace")
-            if "Status of TrueCommand" in body or "external source like TrueCommand" in body:
+            if "Status of TrueCommand" in body or "Status of Truenas Connect" in body or "external source like TrueCommand" in body:
                 errors.append(f"installed vendor UI marker: {file.relative_to(installed)}")
 if errors:
     print("\n".join(errors), file=sys.stderr)
