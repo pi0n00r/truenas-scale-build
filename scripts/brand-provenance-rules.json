@@ -91,10 +91,10 @@
     {
       "id": "reviewed-2625-recipe-a5e65f397dd8e0fc-content",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.6 build script retains upstream package and method identifiers; it is not the installed appliance interface. File SHA256 c71a78c4574e18c78e40ea3f356f3e8a490e8b1b571913c843399f1a1b89cea6.",
+      "rationale": "Exact 26.2.6 build script retains upstream package and method identifiers; it is not the installed appliance interface. File SHA256 e944b6dfe7044261efdb1deb9db65ffd56457863c89687d9f9351e58b2d6e8da.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^c71a78c4574e18c78e40ea3f356f3e8a490e8b1b571913c843399f1a1b89cea6$"
+      "sha256": "^e944b6dfe7044261efdb1deb9db65ffd56457863c89687d9f9351e58b2d6e8da$"
     },
     {
       "id": "reviewed-2625-recipe-bad3266669985f8a-content",
@@ -7903,6 +7903,14 @@
       "rationale": "The Debian package documentation path retains the upstream package name truenas-webui. It is package metadata, not appliance identity or a buyer-facing control.",
       "path": "^usr/share/doc/truenas\\-webui/changelog\\.gz$",
       "kind": "^path$"
+    },
+    {
+      "id": "reviewed-2626-version-package-gate",
+      "classification": "upstream_dependency",
+      "rationale": "This release gate names the historical truenas package solely to compare the installed /etc/version with the selected release version. Exact file SHA256 e222e6506aa602495bb9c7507c6eceb51d81fd0f860907b740b69923125be551.",
+      "path": "^recipe/scripts/check\\-version\\-package\\.py$",
+      "kind": "^content$",
+      "sha256": "^e222e6506aa602495bb9c7507c6eceb51d81fd0f860907b740b69923125be551$"
     }
   ]
 }
