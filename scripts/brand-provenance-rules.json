@@ -1,6 +1,70 @@
 {
   "rules": [
     {
+      "id": "reviewed-2627-ab227268a0ff8f80",
+      "classification": "upstream_dependency",
+      "rationale": "Build-only upstream package variable and ISO filename identifiers; no buyer-facing label. Exact reviewed file SHA256 ab227268a0ff8f8096227ff1d7f9ac166a8195b2ad02c34f3d193dc7f1eca3b6.",
+      "path": "^recipe/Makefile$",
+      "kind": "^content$",
+      "sha256": "^ab227268a0ff8f8096227ff1d7f9ac166a8195b2ad02c34f3d193dc7f1eca3b6$"
+    },
+    {
+      "id": "reviewed-2627-b0005c0422594fd2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact upstream-compatible source repository and package names for reproducible builds. Exact reviewed file SHA256 b0005c0422594fd21b518683de468a6000c638b35075b2c81f8a813006f8b36e.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^b0005c0422594fd21b518683de468a6000c638b35075b2c81f8a813006f8b36e$"
+    },
+    {
+      "id": "reviewed-2627-1c720fcfe60c9e7c",
+      "classification": "upstream_dependency",
+      "rationale": "Exact upstream-compatible source pins and path names for reproducible builds. Exact reviewed file SHA256 1c720fcfe60c9e7c67ba33d15d38eeaa187896084ac3b9f0a79d89ec69c00eda.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^1c720fcfe60c9e7c67ba33d15d38eeaa187896084ac3b9f0a79d89ec69c00eda$"
+    },
+    {
+      "id": "reviewed-2627-aea265bf24dee543",
+      "classification": "upstream_dependency",
+      "rationale": "Build-only selected-source paths used by the release-blocking branding and administrator checks. Exact reviewed file SHA256 aea265bf24dee543bfc1308d1fa06f4ff8c3ddd21cb3c469894b69aa89b2d27f.",
+      "path": "^recipe/scripts/preflight\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^aea265bf24dee543bfc1308d1fa06f4ff8c3ddd21cb3c469894b69aa89b2d27f$"
+    },
+    {
+      "id": "reviewed-2627-160ae7742f994079",
+      "classification": "upstream_dependency",
+      "rationale": "Build-only historical update filenames and path names; extracted-image audit remains mandatory. Exact reviewed file SHA256 160ae7742f994079215b69899367573f458b771581182746ade1ddc38998d513.",
+      "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
+      "kind": "^content$",
+      "sha256": "^160ae7742f994079215b69899367573f458b771581182746ade1ddc38998d513$"
+    },
+    {
+      "id": "reviewed-2627-a38c687b3bd92bda",
+      "classification": "upstream_dependency",
+      "rationale": "Build-only negative assertions for obsolete buyer-visible strings and historical internal package paths. Exact reviewed file SHA256 a38c687b3bd92bdad2d3d0ce867a391544c861ec1cf987ac2c8708b32c033251.",
+      "path": "^recipe/scripts/check\\-admin\\-console\\-contract\\.py$",
+      "kind": "^content$",
+      "sha256": "^a38c687b3bd92bdad2d3d0ce867a391544c861ec1cf987ac2c8708b32c033251$"
+    },
+    {
+      "id": "reviewed-2627-82a7de89bbcc2aea",
+      "classification": "upstream_dependency",
+      "rationale": "Historical authentication helper filename retained for internal compatibility; not a user-facing brand. Exact reviewed file SHA256 82a7de89bbcc2aeabf754535d62eb2c82bcc08c539d93efbf5e00d3a729cab30.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/account\\.py$",
+      "kind": "^content$",
+      "sha256": "^82a7de89bbcc2aeabf754535d62eb2c82bcc08c539d93efbf5e00d3a729cab30$"
+    },
+    {
+      "id": "reviewed-2627-e53319ff16cebe76",
+      "classification": "upstream_dependency",
+      "rationale": "Historical administrator SSH-key backup path retained so existing configuration restores; new identity is handled beside it. Exact reviewed file SHA256 e53319ff16cebe764c33f30aefa1317c4b136b05508d6d227e91c81b9cefefb1.",
+      "path": "^truenas/src/middlewared/middlewared/plugins/config\\.py$",
+      "kind": "^content$",
+      "sha256": "^e53319ff16cebe764c33f30aefa1317c4b136b05508d6d227e91c81b9cefefb1$"
+    },
+    {
       "id": "reviewed-2625-active-ui-3aabbc7a7306c3a0",
       "classification": "upstream_dependency",
       "rationale": "The selected helptext retains only source repository provenance; active vendor cloud tooltip was removed. Exact file SHA256 3aabbc7a7306c3a098254f121f142e2e17c1fbbc34994648c7167a5f2e7f74e3.",
