@@ -65,6 +65,8 @@ name and version with `/etc/version`; package presence alone is insufficient.
 
 1. Build only packages invalidated by source/dependency changes. Record the
    package manifest and hashes; inspect generated UI, translations and routes.
+   Run the package-content contract gate before assembling an update or ISO;
+   source revision checks alone do not establish what cached packages contain.
 2. Snapshot known-good package output before assembly or risky probes.
 3. Supply `GENASIS_NVIDIA_INPUT_DIR` explicitly in the privileged update
    invocation; sudo may remove inherited environment variables.
@@ -103,8 +105,11 @@ Record the prior version/configuration and the exact installed update hash.
 
 Exercise boot, sign-in, shell, complete configuration/backup downloads,
 dashboard, Apps/image management, existing backup tasks, mail edition text,
-certificate/SED controls and the edition's supported features. Confirm API/UI
-agreement: absent services must not retain broken controls. On a fresh install,
+certificate/SED controls and the edition's supported features. Capture the
+successful-boot console screen and inspect the boot journal or kernel messages.
+Inspect every post-boot menu label and exercise the setup path on a disposable
+installation, including the account identity that the backend actually accepts.
+Confirm API/UI agreement: absent services must not retain broken controls. On a fresh install,
 check NVMe host NQN and target Base NQN after first boot, not only source text:
 both must use the geNASis default. On an upgrade, existing NQNs must remain
 unchanged because initiators refer to those exact identifiers.
