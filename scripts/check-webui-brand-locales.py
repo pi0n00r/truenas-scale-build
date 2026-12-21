@@ -7,8 +7,9 @@
 import argparse, json, re, hashlib, sys
 from pathlib import Path
 MARK = re.compile(r"truenas|ixsystems|truecommand|truecloud", re.I)
-# These are names of external services/integrations, not the appliance identity.
-ALLOWED_KEYS = set(['<em>Warning:</em> The WireGuard service must be active on the client system to access the TrueCommand UI.', 'A system update is in progress. It might have been launched in another window or by an external source like TrueCommand.', 'Are you sure you want to deregister TrueCommand Cloud Service?', 'Are you sure you want to stop connecting to the TrueCommand Cloud Service?', 'Connect to TrueCommand Cloud', 'Connecting to TrueCommand', 'Deregister TrueCommand Cloud Service', 'Enable upstream iXsystems Proactive Support', 'Immediately connect to TrueCommand.', 'Managed by TrueCommand', 'Open TrueCommand User Interface', 'Status of TrueCommand', 'Status of Truenas Connect', 'Stop TrueCommand Cloud Connection', 'TrueCommand', 'TrueCommand Cloud Service', 'TrueCommand Cloud Service deregistered', 'TrueCommand Cloud Service has been deregistered.', 'TrueCommand Read', 'TrueCommand Write', 'TrueNAS Connect Read', 'TrueNAS Connect Write', 'TrueNAS Connect is configured', 'TrueNAS Connect is disabled', 'Truenas Connect Service', 'Update TrueCommand Settings', 'Waiting for registration with TrueNAS Connect to complete'])
+# Vendor cloud and support translation keys are obsolete in this edition.
+ALLOWED_KEYS = set()
+
 p=argparse.ArgumentParser()
 p.add_argument("source")
 p.add_argument("installed", nargs="?")

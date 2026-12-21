@@ -631,7 +631,7 @@
     {
       "id": "reviewed-webui-locale-keyset",
       "classification": "upstream_dependency",
-      "rationale": "Every source and installed locale is parsed by check-webui-brand-locales.py against an exact 27-key external-service allowlist, and the installed bytes must equal source.",
+      "rationale": "Every source and installed locale is parsed by check-webui-brand-locales.py; obsolete vendor cloud and support translation keys are absent, and installed bytes must equal source.",
       "kind": "^content$",
       "path": "^(?:truenas_webui/src/assets/i18n|usr/share/truenas/webui/assets/i18n)/[^/]+\\.json$"
     },
@@ -6890,7 +6890,7 @@
       "id": "cloud-scan-tool-a9d5a0dff667b7e6",
       "path": "^recipe/scripts/check\\-webui\\-brand\\-locales\\.py$",
       "kind": "^content$",
-      "sha256": "^f305987ec625d8585db7f014adbd470f81551bc6b29ff9849b9ceb322ab64f1d$",
+      "sha256": "^46610a26dd090b378dda11bf41e046e7d228159fc02196d095597e2ad7cb2df5$",
       "line_text": "^MARK\\ =\\ re\\.compile\\(r\"truenas\\|ixsystems\\|truecommand\\|truecloud\",\\ re\\.I\\)$",
       "classification": "upstream_dependency",
       "rationale": "Exact brand-detection expression or test fixture, used to reject inherited UI wording; not appliance presentation."
@@ -7056,15 +7056,6 @@
       "sha256": "^cbd0a46b673a3fc469ab6117d08cfb80164d6cbd40d097c6d8655727074f2190$",
       "classification": "upstream_dependency",
       "rationale": "Retained external-service and legacy API type identifiers; unchanged by removal of the absent KMIP API."
-    },
-    {
-      "id": "kmip-cleanup-context-49e0f937a9c560c9",
-      "path": "^recipe/scripts/check\\-webui\\-brand\\-locales\\.py$",
-      "kind": "^content$",
-      "line_text": "^ALLOWED_KEYS\\ =\\ set\\(\\['<em>Warning:</em>\\ The\\ WireGuard\\ service\\ must\\ be\\ active\\ on\\ the\\ client\\ system\\ to\\ access\\ the\\ TrueCommand\\ UI\\.',\\ 'A\\ system\\ update\\ is\\ in\\ progress\\.\\ It\\ might\\ have\\ been\\ launched\\ in\\ another\\ window\\ or\\ by\\ an\\ external\\ source\\ like\\ TrueCommand\\.',\\ 'Are\\ you\\ sure\\ you\\ want\\ to\\ deregister\\ TrueCommand\\ Cloud\\ Service\\?',\\ 'Are\\ you\\ sure\\ you\\ want\\ to\\ stop\\ connecting\\ to\\ the\\ TrueCommand\\ Cloud\\ Service\\?',\\ 'Connect\\ to\\ TrueCommand\\ Cloud',\\ 'Connecting\\ to\\ TrueCommand',\\ 'Deregister\\ TrueCommand\\ Cloud\\ Service',\\ 'Enable\\ upstre$",
-      "sha256": "^f305987ec625d8585db7f014adbd470f81551bc6b29ff9849b9ceb322ab64f1d$",
-      "classification": "upstream_dependency",
-      "rationale": "Exact list of external-service translation keys reviewed by the locale gate; tooling rather than appliance identity."
     },
     {
       "id": "installed-samba-sssd-debug-identifiers",
@@ -7712,7 +7703,7 @@
       "rationale": "The exact committed source lock records upstream repository, package and protocol filenames; it is a build recipe, not buyer UI. Exact SHA256 2f7515b364583372aec888ae8998336b408e9db9eaa1b4a33d0df18339c1736a.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^2f7515b364583372aec888ae8998336b408e9db9eaa1b4a33d0df18339c1736a$"
+      "sha256": "^bb40f90921483be2f4b1c15987cdeb45368560faf8b4a8a33e85bb9b3b7829e0$"
     },
     {
       "id": "selected-recipe-build-manifest",
@@ -7720,7 +7711,7 @@
       "rationale": "The exact committed manifest records inherited package names, kernel ABI and source repository locations required for this build; it is a build recipe, not buyer UI. Exact SHA256 a06e5ea6c1bde793b4bbb4e683192813fb07c7fc4abc68864bf9484fba7c77ad.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^a06e5ea6c1bde793b4bbb4e683192813fb07c7fc4abc68864bf9484fba7c77ad$"
+      "sha256": "^33496078805357ad8cddce9d4ec12414fe6a5b64f38ee6280e27c127f048d699$"
     }
   ]
 }
