@@ -1,6 +1,43 @@
 {
   "rules": [
     {
+      "id": "installed-middleware-api-method-identifiers",
+      "classification": "upstream_dependency",
+      "rationale": "Generated middleware API reference retains the truenas service method namespace and link targets for wire compatibility; this rule covers identifiers only, not prose.",
+      "path": "^usr/share/middlewared/docs/",
+      "kind": "^content$",
+      "token": "^(?:api_methods_)?truenas(?:[._-][A-Za-z0-9_.-]+)?(?:\\.html|\\.rst(?:\\.txt)?)?$"
+    },
+    {
+      "id": "installed-middleware-api-link-paths",
+      "classification": "upstream_dependency",
+      "rationale": "Generated middleware reference filenames encode the retained truenas API method namespace; their page contents are separately scanned.",
+      "path": "^usr/share/middlewared/docs/.*api_methods_truenas",
+      "kind": "^path$"
+    },
+    {
+      "id": "installed-middleware-docs-copyright",
+      "classification": "mandatory_attribution",
+      "rationale": "Generated documentation footer preserves upstream iXsystems copyright attribution.",
+      "path": "^usr/share/middlewared/docs/",
+      "kind": "^content$",
+      "context": "Copyright.*iXsystems.*TrueNAS"
+    },
+    {
+      "id": "installed-middleware-docs-external-truecommand",
+      "classification": "upstream_dependency",
+      "rationale": "Generated API documentation names the optional external TrueCommand integration and retained role constants.",
+      "path": "^usr/share/middlewared/docs/",
+      "kind": "^content$",
+      "token": "^(?:TrueCommand|truecommand|TRUENAS_CONNECT_(?:READ|WRITE))$"
+    },
+    {
+      "id": "installed-kernel-header-abi",
+      "classification": "upstream_dependency",
+      "rationale": "Installed kernel header package names, module ABI and CONFIG_TRUENAS identifiers must match the selected 6.12.113 kernel and built modules.",
+      "path": "^usr/src/linux-headers-truenas-(?:production|debug)-amd64/"
+    },
+    {
       "id": "selected-source-component-name",
       "classification": "upstream_dependency",
       "rationale": "The leading source checkout directory retains the upstream component identity used by the build manifest; nested filenames and content are classified separately.",
@@ -476,7 +513,7 @@
       "classification": "mandatory_attribution",
       "path": "^truenas/src/middlewared/middlewared/etc_files/motd.mako$",
       "kind": "^content$",
-      "line_text": "^\\s*Includes software \u00a9 iXsystems, Inc. and other contributors\\.$",
+      "line_text": "^\\s*Includes software © iXsystems, Inc. and other contributors\\.$",
       "rationale": "Required attribution beneath the geNASis product identity."
     },
     {
@@ -549,7 +586,7 @@
       "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
       "path": "^zettarepl/README\\.md$",
       "kind": "^content$",
-      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World\u2019s\\ \\#1\\ data\\ storage\\ solution$",
+      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World’s\\ \\#1\\ data\\ storage\\ solution$",
       "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
     },
     {
@@ -4146,7 +4183,7 @@
       "rationale": "Required upstream copyright attribution is preserved alongside fork authorship.",
       "kind": "^content$",
       "path": "^truenas_webui/src/app/modules/layout/copyright\\-line/copyright\\-line\\.component\\.html$",
-      "line_text": "^Portions\\ of\\ this\\ software\\ \u00a9\\ iXsystems,\\ Inc\\.$",
+      "line_text": "^Portions\\ of\\ this\\ software\\ ©\\ iXsystems,\\ Inc\\.$",
       "sha256": "^a6a7619849973db9863efc959cd861fd18153bffb8bf077832251ed44c4fff65$"
     },
     {
