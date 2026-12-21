@@ -51,10 +51,10 @@
     {
       "id": "reviewed-2625-active-ui-91ff0fe4059922e5",
       "classification": "upstream_dependency",
-      "rationale": "The release gate names forbidden vendor UI markers solely to reject their presence in selected source and installed output. Exact file SHA256 91ff0fe4059922e517255b06ded6d5b0e981ac5b38ccda752ee8624dbf50d3b5.",
+      "rationale": "The release gate names forbidden vendor UI markers solely to reject their presence in selected source and installed output. Exact file SHA256 a94592c24c42d5a892b4d1e5aacdaed223b447452ab270ff797971a04bd0e6eb.",
       "path": "^recipe/scripts/check\\-active\\-webui\\-branding\\.py$",
       "kind": "^content$",
-      "sha256": "^91ff0fe4059922e517255b06ded6d5b0e981ac5b38ccda752ee8624dbf50d3b5$"
+      "sha256": "^a94592c24c42d5a892b4d1e5aacdaed223b447452ab270ff797971a04bd0e6eb$"
     },
     {
       "id": "reviewed-2625-active-ui-92ffa2497988d1a9",
@@ -91,10 +91,10 @@
     {
       "id": "reviewed-2625-recipe-a5e65f397dd8e0fc-content",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.6 build script retains upstream package and method identifiers; it is not the installed appliance interface. File SHA256 8329d69dc3dab276c0ac9fdd93bc96055d313c8f2137956afb01a82264ef23a4.",
+      "rationale": "Exact 26.2.6 build script retains upstream package and method identifiers; it is not the installed appliance interface. File SHA256 c71a78c4574e18c78e40ea3f356f3e8a490e8b1b571913c843399f1a1b89cea6.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^8329d69dc3dab276c0ac9fdd93bc96055d313c8f2137956afb01a82264ef23a4$"
+      "sha256": "^c71a78c4574e18c78e40ea3f356f3e8a490e8b1b571913c843399f1a1b89cea6$"
     },
     {
       "id": "reviewed-2625-recipe-bad3266669985f8a-content",
@@ -1083,7 +1083,7 @@
       "classification": "mandatory_attribution",
       "path": "^truenas/src/middlewared/middlewared/etc_files/motd.mako$",
       "kind": "^content$",
-      "line_text": "^\\s*Includes software \u00a9 iXsystems, Inc. and other contributors\\.$",
+      "line_text": "^\\s*Includes software © iXsystems, Inc. and other contributors\\.$",
       "rationale": "Required attribution beneath the geNASis product identity."
     },
     {
@@ -1156,7 +1156,7 @@
       "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
       "path": "^zettarepl/README\\.md$",
       "kind": "^content$",
-      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World\u2019s\\ \\#1\\ data\\ storage\\ solution$",
+      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World’s\\ \\#1\\ data\\ storage\\ solution$",
       "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
     },
     {
@@ -4753,7 +4753,7 @@
       "rationale": "Required upstream copyright attribution is preserved alongside fork authorship.",
       "kind": "^content$",
       "path": "^truenas_webui/src/app/modules/layout/copyright\\-line/copyright\\-line\\.component\\.html$",
-      "line_text": "^Portions\\ of\\ this\\ software\\ \u00a9\\ iXsystems,\\ Inc\\.$",
+      "line_text": "^Portions\\ of\\ this\\ software\\ ©\\ iXsystems,\\ Inc\\.$",
       "sha256": "^a6a7619849973db9863efc959cd861fd18153bffb8bf077832251ed44c4fff65$"
     },
     {
@@ -7692,10 +7692,10 @@
     {
       "id": "selected-recipe-ui-gate",
       "classification": "upstream_dependency",
-      "rationale": "This release gate names forbidden vendor UI strings so it can reject them from source and compiled output. Exact SHA256 9a0e99200998a6a6a69d3a25f375f146915e00f12138e78460b60dd13b4336d3.",
+      "rationale": "The release gate names forbidden vendor UI markers solely to reject their presence in selected source and installed output. Exact file SHA256 a94592c24c42d5a892b4d1e5aacdaed223b447452ab270ff797971a04bd0e6eb.",
       "path": "^recipe/scripts/check\\-active\\-webui\\-branding\\.py$",
       "kind": "^content$",
-      "sha256": "^9a0e99200998a6a6a69d3a25f375f146915e00f12138e78460b60dd13b4336d3$"
+      "sha256": "^a94592c24c42d5a892b4d1e5aacdaed223b447452ab270ff797971a04bd0e6eb$"
     },
     {
       "id": "selected-recipe-source-lock",
@@ -7720,6 +7720,189 @@
       "path": "^truenas_webui/angular\\.json$",
       "kind": "^content$",
       "sha256": "^a0a1e2961f11c6ee14e38029a2370ba4391a879be6fa60a051233d0d9cee96e9$"
+    },
+    {
+      "id": "installed-2626-7ce4babfa03a2ac5",
+      "classification": "upstream_dependency",
+      "rationale": "Package changelog retains the upstream package name; this file is not appliance branding. Exact file SHA256 7ce4babfa03a2ac523750ab06b9203c9a74f1af4a730c1c8f90e83025a4b4fed.",
+      "path": "^usr/share/doc/truenas\\-webui/changelog\\.gz$",
+      "kind": "^content$",
+      "sha256": "^7ce4babfa03a2ac523750ab06b9203c9a74f1af4a730c1c8f90e83025a4b4fed$"
+    },
+    {
+      "id": "installed-2626-86594437f89dcb38",
+      "classification": "upstream_dependency",
+      "rationale": "Lintian overrides retain the installed package and path identifiers for package tooling. Exact file SHA256 86594437f89dcb387836aa67383f5caca571ce6b4f3c91f76d1b233c9d6f13ed.",
+      "path": "^usr/share/lintian/overrides/truenas\\-webui$",
+      "kind": "^content$",
+      "sha256": "^86594437f89dcb387836aa67383f5caca571ce6b4f3c91f76d1b233c9d6f13ed$"
+    },
+    {
+      "id": "installed-2626-1588180a30de7e47",
+      "classification": "mandatory_attribution",
+      "rationale": "Shipped third-party notice text retains the upstream product name as legal attribution. Exact file SHA256 1588180a30de7e470e17d4be8a67e7bacb3873f16923900c2464004733c6eed8.",
+      "path": "^usr/share/truenas/webui/assets/disclaimer\\.txt$",
+      "kind": "^content$",
+      "sha256": "^1588180a30de7e470e17d4be8a67e7bacb3873f16923900c2464004733c6eed8$"
+    },
+    {
+      "id": "installed-2626-b0716a8ea9b4ad82",
+      "classification": "mandatory_attribution",
+      "rationale": "Hardware illustration retains the original iXsystems copyright line alongside Transcend Spectrum attribution; the artwork depicts actual supported hardware. Exact file SHA256 b0716a8ea9b4ad8255e69d1c5506b402b87d0f3b7a05bac708880021fcea11f8.",
+      "path": "^usr/share/truenas/webui/assets/images/new\\-hardware/es102/es102\\-top\\.svg$",
+      "kind": "^content$",
+      "sha256": "^b0716a8ea9b4ad8255e69d1c5506b402b87d0f3b7a05bac708880021fcea11f8$"
+    },
+    {
+      "id": "installed-2626-69d9f8e63ab31f12",
+      "classification": "mandatory_attribution",
+      "rationale": "Hardware illustration retains the original iXsystems copyright line alongside Transcend Spectrum attribution; the artwork depicts actual supported hardware. Exact file SHA256 69d9f8e63ab31f12bc2461d3d72465ed68abc6c2480115aa660c9f23807e8fa5.",
+      "path": "^usr/share/truenas/webui/assets/images/new\\-hardware/minis/mini\\-r\\-front\\.svg$",
+      "kind": "^content$",
+      "sha256": "^69d9f8e63ab31f12bc2461d3d72465ed68abc6c2480115aa660c9f23807e8fa5$"
+    },
+    {
+      "id": "installed-2626-408d9d175708c0eb",
+      "classification": "mandatory_attribution",
+      "rationale": "Hardware illustration retains the original iXsystems copyright line alongside Transcend Spectrum attribution; the artwork depicts actual supported hardware. Exact file SHA256 408d9d175708c0ebfdda62dc6e9f25b498e58e3922d83c827c87ced78b58abdb.",
+      "path": "^usr/share/truenas/webui/assets/images/new\\-hardware/r10/r10\\-front\\.svg$",
+      "kind": "^content$",
+      "sha256": "^408d9d175708c0ebfdda62dc6e9f25b498e58e3922d83c827c87ced78b58abdb$"
+    },
+    {
+      "id": "installed-2626-1297827296198b06",
+      "classification": "mandatory_attribution",
+      "rationale": "Hardware illustration retains the original iXsystems copyright line alongside Transcend Spectrum attribution; the artwork depicts actual supported hardware. Exact file SHA256 1297827296198b06c8996dc3298b28b46429ea9df35cc83a863a8bd096729280.",
+      "path": "^usr/share/truenas/webui/assets/images/new\\-hardware/r30/r30\\-front\\.svg$",
+      "kind": "^content$",
+      "sha256": "^1297827296198b06c8996dc3298b28b46429ea9df35cc83a863a8bd096729280$"
+    },
+    {
+      "id": "installed-2626-7fc399be541859e5",
+      "classification": "upstream_dependency",
+      "rationale": "CSS selector uses an upstream-named logo component that renders the geNASis mark. Exact file SHA256 7fc399be541859e5bd9b3b32f8916badd2c573d67e8102924aabbf20a6d4742a.",
+      "path": "^usr/share/truenas/webui/assets/styles/other/_fn\\-styles\\.scss$",
+      "kind": "^content$",
+      "sha256": "^7fc399be541859e5bd9b3b32f8916badd2c573d67e8102924aabbf20a6d4742a$"
+    },
+    {
+      "id": "installed-2626-440636ce7e6276db",
+      "classification": "mandatory_attribution",
+      "rationale": "Independent-project disclaimer names iXsystems solely to disavow affiliation. Exact file SHA256 440636ce7e6276db73c7417d6ded7c0778a76207956b15149de3148c1f64c90b.",
+      "path": "^usr/share/truenas/webui/chunk\\-25IDZJPY\\.js$",
+      "kind": "^content$",
+      "sha256": "^440636ce7e6276db73c7417d6ded7c0778a76207956b15149de3148c1f64c90b$"
+    },
+    {
+      "id": "installed-2626-2ec637636a3c5376",
+      "classification": "upstream_dependency",
+      "rationale": "Internal NVMe key-generation method identifiers retain upstream spelling; visible control label is neutral. Exact file SHA256 2ec637636a3c5376c26dcf53d76a53dee5de5bfbee82206c769f5bfff295a4d0.",
+      "path": "^usr/share/truenas/webui/chunk\\-3RN3CTLO\\.js$",
+      "kind": "^content$",
+      "sha256": "^2ec637636a3c5376c26dcf53d76a53dee5de5bfbee82206c769f5bfff295a4d0$"
+    },
+    {
+      "id": "installed-2626-3f4510ab91bcf79a",
+      "classification": "upstream_dependency",
+      "rationale": "Middleware role identifiers retain protocol spelling; visible role labels are neutral. Exact file SHA256 3f4510ab91bcf79a51684f51013cd56cc7c3f1e32152cec7b8cb02dfac1777fa.",
+      "path": "^usr/share/truenas/webui/chunk\\-455MPLLH\\.js$",
+      "kind": "^content$",
+      "sha256": "^3f4510ab91bcf79a51684f51013cd56cc7c3f1e32152cec7b8cb02dfac1777fa$"
+    },
+    {
+      "id": "installed-2626-9bd6cdb1034c1562",
+      "classification": "upstream_dependency",
+      "rationale": "Angular test selectors and product-image component class retain implementation names, not buyer text. Exact file SHA256 9bd6cdb1034c15626b783c9c3d5a3cff9e3edd94940c0b3461a5cccdcbf707b8.",
+      "path": "^usr/share/truenas/webui/chunk\\-6Q3IECOU\\.js$",
+      "kind": "^content$",
+      "sha256": "^9bd6cdb1034c15626b783c9c3d5a3cff9e3edd94940c0b3461a5cccdcbf707b8$"
+    },
+    {
+      "id": "installed-2626-12e70ce8da695b42",
+      "classification": "upstream_dependency",
+      "rationale": "Snapshot help refers accurately to compatibility with TrueNAS 11.2 data. Exact file SHA256 12e70ce8da695b4261b7400999e298cd4607e792936aff5fc17020a3c97cf4ff.",
+      "path": "^usr/share/truenas/webui/chunk\\-7FGFSJMI\\.js$",
+      "kind": "^content$",
+      "sha256": "^12e70ce8da695b4261b7400999e298cd4607e792936aff5fc17020a3c97cf4ff$"
+    },
+    {
+      "id": "installed-2626-930150b2e68d41be",
+      "classification": "upstream_dependency",
+      "rationale": "External OAuth callback origin retains the upstream provider endpoint for existing integrations. Exact file SHA256 930150b2e68d41be4f8da7fcc1694118b77fe64c48e4180866c8b9c2643edfb1.",
+      "path": "^usr/share/truenas/webui/chunk\\-I54XVP6E\\.js$",
+      "kind": "^content$",
+      "sha256": "^930150b2e68d41be4f8da7fcc1694118b77fe64c48e4180866c8b9c2643edfb1$"
+    },
+    {
+      "id": "installed-2626-9d4552630bd8e225",
+      "classification": "upstream_dependency",
+      "rationale": "Existing Gmail/Outlook OAuth endpoints and middleware RPC names are functional integration identifiers. Exact file SHA256 9d4552630bd8e22522370d1b091334bd887c0df9ea32445670419ddf9dd463e8.",
+      "path": "^usr/share/truenas/webui/chunk\\-IVZZC32G\\.js$",
+      "kind": "^content$",
+      "sha256": "^9d4552630bd8e22522370d1b091334bd887c0df9ea32445670419ddf9dd463e8$"
+    },
+    {
+      "id": "installed-2626-c6e3e0caf7992e84",
+      "classification": "upstream_dependency",
+      "rationale": "Hardware model identifiers are required to recognize existing Mini appliance variants. Exact file SHA256 c6e3e0caf7992e84460d60fc2ce6bd197fbdef31549edd79f4088d3ca18228a5.",
+      "path": "^usr/share/truenas/webui/chunk\\-KA5YVNCL\\.js$",
+      "kind": "^content$",
+      "sha256": "^c6e3e0caf7992e84460d60fc2ce6bd197fbdef31549edd79f4088d3ca18228a5$"
+    },
+    {
+      "id": "installed-2626-f7fee4f26c406f4b",
+      "classification": "mandatory_attribution",
+      "rationale": "Legal copyright attribution remains visible in the About interface. Exact file SHA256 f7fee4f26c406f4b4a452ad3a53c286591d4f7a348c4b2ee3e2e8da9f52f06dd.",
+      "path": "^usr/share/truenas/webui/chunk\\-KX5PCE4L\\.js$",
+      "kind": "^content$",
+      "sha256": "^f7fee4f26c406f4b4a452ad3a53c286591d4f7a348c4b2ee3e2e8da9f52f06dd$"
+    },
+    {
+      "id": "installed-2626-6826ae4006c6c851",
+      "classification": "upstream_dependency",
+      "rationale": "Remote-system help names TrueNAS accurately as an interoperable peer. Exact file SHA256 6826ae4006c6c851338c7e2a02dc9e17ba3b4fe6d5107d1cf4dc5b0b8ae3f771.",
+      "path": "^usr/share/truenas/webui/chunk\\-SHPZTMZL\\.js$",
+      "kind": "^content$",
+      "sha256": "^6826ae4006c6c851338c7e2a02dc9e17ba3b4fe6d5107d1cf4dc5b0b8ae3f771$"
+    },
+    {
+      "id": "installed-2626-d4a82f0ffd60d564",
+      "classification": "upstream_dependency",
+      "rationale": "Alert enum values retain middleware protocol identifiers; no vendor support control is exposed. Exact file SHA256 d4a82f0ffd60d5644d3590ecac79a368fb0750a2b14f4c5aedcc935f3b85ebec.",
+      "path": "^usr/share/truenas/webui/chunk\\-SVS7TFSX\\.js$",
+      "kind": "^content$",
+      "sha256": "^d4a82f0ffd60d5644d3590ecac79a368fb0750a2b14f4c5aedcc935f3b85ebec$"
+    },
+    {
+      "id": "installed-2626-4994c756ad26e137",
+      "classification": "upstream_dependency",
+      "rationale": "Replication implementation retains encryption-key field names and a remote TrueNAS compatibility description. Exact file SHA256 4994c756ad26e13797f5aea5c969fa76d37bcd994349c4ce19468a60e34f1236.",
+      "path": "^usr/share/truenas/webui/chunk\\-UUAODCT3\\.js$",
+      "kind": "^content$",
+      "sha256": "^4994c756ad26e13797f5aea5c969fa76d37bcd994349c4ce19468a60e34f1236$"
+    },
+    {
+      "id": "installed-2626-6bf0ddd9b0221e06",
+      "classification": "upstream_dependency",
+      "rationale": "Production bundle retains mock appliance test data, hardware identifiers, and legacy EULA RPC names; normal appliance identity is derived from live system.info. Exact file SHA256 6bf0ddd9b0221e06f3879331a7a8f9ef77ea845066517b302ee22517f9963dd3.",
+      "path": "^usr/share/truenas/webui/main\\-257AODLL\\.js$",
+      "kind": "^content$",
+      "sha256": "^6bf0ddd9b0221e06f3879331a7a8f9ef77ea845066517b302ee22517f9963dd3$"
+    },
+    {
+      "id": "installed-2626-6485a496e35f6f8f",
+      "classification": "upstream_dependency",
+      "rationale": "CSS selector uses the upstream-named logo component that displays geNASis artwork. Exact file SHA256 6485a496e35f6f8fb74f81a7746bb49ef3c84574bf56f42d7de8f5afcb11115e.",
+      "path": "^usr/share/truenas/webui/styles\\-QLQUEUPC\\.css$",
+      "kind": "^content$",
+      "sha256": "^6485a496e35f6f8fb74f81a7746bb49ef3c84574bf56f42d7de8f5afcb11115e$"
+    },
+    {
+      "id": "installed-2626-package-changelog-path",
+      "classification": "upstream_dependency",
+      "rationale": "The Debian package documentation path retains the upstream package name truenas-webui. It is package metadata, not appliance identity or a buyer-facing control.",
+      "path": "^usr/share/doc/truenas\\-webui/changelog\\.gz$",
+      "kind": "^path$"
     }
   ]
 }

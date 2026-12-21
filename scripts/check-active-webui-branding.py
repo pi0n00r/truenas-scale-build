@@ -44,6 +44,9 @@ if installed is not None:
     if not webui.is_dir():
         errors.append(f"missing installed WebUI: {webui}")
     else:
+        source_maps = sorted(webui.glob("*.map"))
+        if source_maps:
+            errors.append(f"generated WebUI source maps shipped: {len(source_maps)}")
         for file in webui.rglob("*"):
             if not file.is_file() or file.suffix not in {".js", ".json", ".html"}:
                 continue
