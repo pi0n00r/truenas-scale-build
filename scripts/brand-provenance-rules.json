@@ -7673,6 +7673,54 @@
       "path": "^recipe/scripts/audit-iso-branding\\.sh$",
       "kind": "^content$",
       "sha256": "^f5c1652755f1762f18845b8fc7bd20f484172b95d0aed969beb78c9beab9f424$"
+    },
+    {
+      "id": "selected-ui-support-api",
+      "classification": "upstream_dependency",
+      "rationale": "The selected Support card uses the existing truenas.is_production and truenas.set_production middleware RPC names; its vendor ticket and proactive-support controls are removed. Exact SHA256 591fa21567f2952335d10e0762c63a4df2f0b50bba16ce3c88f5beeaaa81b7c3.",
+      "path": "^truenas_webui/src/app/pages/system/general\\-settings/support/support\\-card/support\\-card\\.component\\.ts$",
+      "kind": "^content$",
+      "sha256": "^591fa21567f2952335d10e0762c63a4df2f0b50bba16ce3c88f5beeaaa81b7c3$"
+    },
+    {
+      "id": "selected-ui-role-protocol",
+      "classification": "upstream_dependency",
+      "rationale": "The enum retains TrueNAS Connect and TrueCommand role identifiers for protocol compatibility while buyer-visible labels are neutral. Exact SHA256 d5c5c9ee455217fce3efba419ed5eae55bdac211dc47fff5a049cc459027e51a.",
+      "path": "^truenas_webui/src/app/enums/role\\.enum\\.ts$",
+      "kind": "^content$",
+      "sha256": "^d5c5c9ee455217fce3efba419ed5eae55bdac211dc47fff5a049cc459027e51a$"
+    },
+    {
+      "id": "selected-ui-topbar-component",
+      "classification": "upstream_dependency",
+      "rationale": "The component imports an upstream-named logo class that renders the geNASis logo; the vendor feedback entry point is removed. Exact SHA256 d30a7f27b289e022e8a61924235c9e5407064e09e8405fe808289a1ba8ca0168.",
+      "path": "^truenas_webui/src/app/modules/layout/topbar/topbar\\.component\\.ts$",
+      "kind": "^content$",
+      "sha256": "^d30a7f27b289e022e8a61924235c9e5407064e09e8405fe808289a1ba8ca0168$"
+    },
+    {
+      "id": "selected-recipe-ui-gate",
+      "classification": "upstream_dependency",
+      "rationale": "This release gate names forbidden vendor UI strings so it can reject them from source and compiled output. Exact SHA256 9a0e99200998a6a6a69d3a25f375f146915e00f12138e78460b60dd13b4336d3.",
+      "path": "^recipe/scripts/check\\-active\\-webui\\-branding\\.py$",
+      "kind": "^content$",
+      "sha256": "^9a0e99200998a6a6a69d3a25f375f146915e00f12138e78460b60dd13b4336d3$"
+    },
+    {
+      "id": "selected-recipe-source-lock",
+      "classification": "upstream_dependency",
+      "rationale": "The exact committed source lock records upstream repository, package and protocol filenames; it is a build recipe, not buyer UI. Exact SHA256 2f7515b364583372aec888ae8998336b408e9db9eaa1b4a33d0df18339c1736a.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^2f7515b364583372aec888ae8998336b408e9db9eaa1b4a33d0df18339c1736a$"
+    },
+    {
+      "id": "selected-recipe-build-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "The exact committed manifest records inherited package names, kernel ABI and source repository locations required for this build; it is a build recipe, not buyer UI. Exact SHA256 a06e5ea6c1bde793b4bbb4e683192813fb07c7fc4abc68864bf9484fba7c77ad.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^a06e5ea6c1bde793b4bbb4e683192813fb07c7fc4abc68864bf9484fba7c77ad$"
     }
   ]
 }
