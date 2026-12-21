@@ -259,6 +259,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/network.py",
   "src/middlewared/middlewared/plugins/network_/global_config.py",
   "src/middlewared/middlewared/plugins/nfs.py",
+  "src/middlewared/middlewared/plugins/nvme/host.py",
   "src/middlewared/middlewared/plugins/nvmet/__init__.py",
   "src/middlewared/middlewared/plugins/nvmet/constants.py",
   "src/middlewared/middlewared/plugins/nvmet/fs_attachment_delegate.py",
