@@ -142,6 +142,7 @@ modified_paths = [
   "src/middlewared/middlewared/etc_files/nscd.conf.mako",
   "src/middlewared/middlewared/etc_files/nvmet_kernel.py",
   "src/middlewared/middlewared/etc_files/pam.d/common-password.mako",
+  "src/middlewared/middlewared/etc_files/proftpd/proftpd.conf.mako",
   "src/middlewared/middlewared/etc_files/proftpd/proftpd.motd.mako",
   "src/middlewared/middlewared/etc_files/syslog-ng/conf.d/tnfilters.conf.mako",
   "src/middlewared/middlewared/main.py",
