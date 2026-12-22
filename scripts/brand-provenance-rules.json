@@ -8028,6 +8028,54 @@
       "path": "^truenas_installer/truenas_installer/server/api/install\\.py$",
       "kind": "^content$",
       "sha256": "^9490c7a13fcf2f8e1313ddab6c3ba7b73eca228c86685a5d4902c9da2b360c7a$"
+    },
+    {
+      "id": "installed-26281-attested-bytecode",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.2.8.1 image bytecode only: all 30 files were checked for code-object equality to recompilation of the shipped Python source and byte-equal selected reviewed source across six locked components. Header timestamps are not treated as behavior; each path and full-file SHA256 is bound.",
+      "path": "^(?:usr/lib/python3/dist-packages/_truenas_os_scripts/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/ixhardware/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/ixhardware/__pycache__/chassis\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/midcli/utils/truenas/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/midcli/utils/truenas/__pycache__/interface\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/middlewared/plugins/truenas_connect/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/middlewared/plugins/truenas_connect/__pycache__/acme_utils\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/middlewared/plugins/truenas_connect/__pycache__/urls\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/__main__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/dialog\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/disks\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/exception\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/install\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/installer\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/lock\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/network_interfaces\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/profile\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/serial\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/__pycache__/utils\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/__pycache__/doc\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/__pycache__/error\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/__pycache__/method\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/api/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/api/__pycache__/adoption\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/api/__pycache__/info\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_installer/server/api/__pycache__/power\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/truenas_os_pyutils/__pycache__/__init__\\.cpython-313\\.pyc|usr/lib/python3/dist-packages/zettarepl/truenas/__pycache__/__init__\\.cpython-313\\.pyc)$",
+      "kind": "^content$",
+      "sha256": "^(?:5ad208ff434dc5c94108a92ad8169c851a30c754f09834c06656822e9c3c08c5|3bb6c8fdedaf579b3c3737160ae8808d47ba895cde98c89284ad975c73656df9|251c5989f0fd6c7876b0bd415e8aaa7e61a4abec97771b30dab4cef31359d729|dcc4a7823e40bec522ce57db97f122ebc3493ab857062c9c770d0a5d8a17acef|62e3f14309f5b008b26c4ab2ffbf3db58d65bebeeee84e31bce67ad732752fce|4b6b725929e011704ed9624c931cab4ef41cbdc830bcc7cc383a2aa1b4e6b1c8|b1594932fdfab6921b865e0b1585b5bf510421b62fe21257bd849d714281a7e9|fbc28d87cf94b1bb7efd3f7ae528f42a23ef556cc287783f18486d5ec64bbc95|0d872d15703dedaabf586e079e9df0573e437fd87a3c310a0943291aca27c0a5|2cf8fe69cb71cb3a73363b0c69facb74aa996ab0df232fd22eaf1eb826a69c38|c7f97416cb551546c8f1a2c9f92c8fb82a8520f48eeaac46b8feb7604dae9826|9439b176a3d7665b8312f11fc77854e6550d5de24e521120b5174396d40dd054|0f2c8dfd3e649acf3711849b363a5c5ada84d61e90cf20f367e2da856c12c82a|0ae469b4d0c735730de8b69de8e7a9a7200d192c80c2cd9e620b53ffd23d1b99|3aec0a330e8eda89150d92f1fc08f3745071e4c1e41a5321cea52748d3bde5d1|83a91714552f69d72444eaa447d462e09cff30f545fe6f6bd29970ce4fbe9494|4ef87982e647d41862c0c6421629f84ec709db75dc9b38520a427347f9f7cea3|bfdcc51803b8418aa3131a730dedb7caef335caad94265537d7ee5f38a05d4c1|60004b9f36a4cba5776ed56f5793a2e0b1852c109798d02bdb06fb507d91a361|3867cf71e8eb39aa38333ec0d0b69fd5f4609986746263154607c832df59f1b8|34cb2651e90a9b29cbdb9615fc1d94b3c56be8787230687412c9bb1491478353|f9982cba6421995d96f797a143f0bf821fcfea36d9086ded881989a9c05a5535|de156efff6bff1f53858b2d4e72970f50f1fbe1c57e52e77ba21f011c22cae9f|bc8e8add80ab357f6e25a44a1bda3b73d1a6251de17e4f9f662d499ec8853acc|63da6978769d6e5b4ad7667839cc2ec3987475eabfe2d0148fdda79db86ee569|c6e0c3a4cfae555179b7cc3723bb93e0566779561254d812da72745b89cdd4c4|3733acf46a825544c398d54179d06e9dc08b8fa2b5ed6c723485c89c57eaa163|daec9275f07aa09519df78db37ba6dd8217278f011ccb1ce6a431b77264dd37f|9fd218ea5aa5c1e81a44ecbc430e3ada9db62947f6fe185230e4db4b7a576699|1c1435d8c7c6f087043bf3127cb7b45f331ccc2906c4923d1b3b8e2a47b88e00)$"
+    },
+    {
+      "id": "installed-26281-built-kernels",
+      "classification": "upstream_dependency",
+      "rationale": "Exact debug and production 6.12.113+truenas kernel bytes match the selected built Debian packages and extracted image. The ABI and inherited internal name are not buyer-facing product text.",
+      "path": "^(?:boot/vmlinuz-6\\.12\\.113-debug\\+truenas|boot/vmlinuz-6\\.12\\.113-production\\+truenas|vmlinuz)$",
+      "kind": "^content$",
+      "sha256": "^(?:cb4f893fbba99b006b5e4de556b9eaf24203225857d07d357d83cf94a23cb109|7d17cb22df19a4e67a3b6104eb865cf38074991945516751f98221f20c446d2d)$"
+    },
+    {
+      "id": "installed-26281-vendor-apt-keyrings",
+      "classification": "upstream_dependency",
+      "rationale": "Exact public TrueNAS CI signing key bytes, fingerprint 64F75CB93467E495243A27C031AAC6F320998A97, retained for inherited signed dependency repositories. These are not credentials or product branding.",
+      "path": "^(?:etc/apt/keyrings/key-332a745eb36e15768b9fb62bcbb28dfff2f4cf6839acf4de8ac76a737e0c8818\\.gpg|etc/apt/keyrings/key-aeb3727d426a0b0761f442988debe37cb1c1d143902078b8cf4cdb6d9d38527e\\.gpg)$",
+      "kind": "^content$",
+      "sha256": "^(?:f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0)$"
+    },
+    {
+      "id": "installed-26281-generated-apt-sources",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated installer and installed rootfs APT source lists retain signed Debian and upstream dependency repository locations. The two bytestrings were reviewed; neither is buyer-facing UI.",
+      "path": "^(?:etc/apt/sources\\.list)$",
+      "kind": "^content$",
+      "sha256": "^(?:262c2de5ed15f71faedfda004a8bfe447f42860d16a168f40b242e62acc6887f|f4d71d424eaa315a9017f4c633bd62e5c822c2fce1fc2f4deeb76157c0fb1bf1)$"
+    },
+    {
+      "id": "installed-26281-attested-incus",
+      "classification": "upstream_dependency",
+      "rationale": "Exact incusd bytes match the retained geNASis-patched Incus 6.0.4-2+deb13u12+genasis1 package. Installed /1.0 reports geNASis and the selected 26.2.8.1 version.",
+      "path": "^(?:usr/libexec/incus/incusd)$",
+      "kind": "^content$",
+      "sha256": "^(?:060fdec92031101c000846655b74e2d2fc5a217f84d155b24a67d1a6c4a5a2dd)$"
+    },
+    {
+      "id": "installed-26281-generated-man-index",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated GNU dbm manual-page cache contains inherited command names truenas_setfacl, truenas_getfacl and vfs_truenas_audit; no executable behavior or buyer-facing title.",
+      "path": "^(?:var/cache/man/index\\.db)$",
+      "kind": "^content$",
+      "sha256": "^(?:c4bcb55636c5727de3ea82bf0ddff17f0f53ca6d5e6925e37855e2cd434d5bc1)$"
     }
   ]
 }
