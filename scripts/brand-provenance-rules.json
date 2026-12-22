@@ -7992,26 +7992,26 @@
     {
       "id": "reviewed-2628-makefile",
       "classification": "upstream_dependency",
-      "rationale": "Selected 26.2.8 build recipe uses inherited TRUENAS_VERSION and TRUENAS_VENDOR build variable names and ISO path; the installed product label is geNASis.",
+      "rationale": "Exact reviewed 26.2.8.1 recipe file. Changes from the preceding recipe are the hotfix version, selected logrotate-repair middleware revision and, where needed, packaging-rules modified-path registration. Retained matches are build variables, upstream package/repository identifiers and compatibility paths, not new product wording. Approval is bound to these exact bytes.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^b467ac1b761f8646c507b96966d2cd08ff8bc5e3fb3e727ab8a553ebe029265b$"
+      "sha256": "^669b52b12437ee714e6b318c3cf2f54ab02c3cf882d4733b91fa84d15078a984$"
     },
     {
       "id": "reviewed-2628-manifest",
       "classification": "upstream_dependency",
-      "rationale": "Selected 26.2.8 build manifest uses inherited upstream package names and repository paths as build inputs, not buyer-facing branding.",
+      "rationale": "Exact reviewed 26.2.8.1 recipe file. Changes from the preceding recipe are the hotfix version, selected logrotate-repair middleware revision and, where needed, packaging-rules modified-path registration. Retained matches are build variables, upstream package/repository identifiers and compatibility paths, not new product wording. Approval is bound to these exact bytes.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^9fdae91ad49a4f281797e708cc1c53f5b674267e53babaa3ea5c0b78004cfac7$"
+      "sha256": "^1fbf2e505943cbd6c459c7c1fed65b19cb1c9a6024d7eb7d244d86142c5eac87$"
     },
     {
       "id": "reviewed-2628-lock",
       "classification": "upstream_dependency",
-      "rationale": "Selected 26.2.8 source lock records inherited upstream package names and paths as build provenance, not buyer-facing branding.",
+      "rationale": "Exact reviewed 26.2.8.1 recipe file. Changes from the preceding recipe are the hotfix version, selected logrotate-repair middleware revision and, where needed, packaging-rules modified-path registration. Retained matches are build variables, upstream package/repository identifiers and compatibility paths, not new product wording. Approval is bound to these exact bytes.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^9284c4f0f105d5cd7b83788041e69dd6969d0033880854046a1d46c4c94b4fe1$"
+      "sha256": "^05ad164d49b93ea828d787188d55dc25fe487a224355bf8f33627c3125c43038$"
     }
   ]
 }
