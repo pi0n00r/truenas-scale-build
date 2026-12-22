@@ -7704,10 +7704,10 @@
     {
       "id": "selected-recipe-build-manifest",
       "classification": "upstream_dependency",
-      "rationale": "The exact committed manifest records inherited package names, kernel ABI and source repository locations required for this build, plus a scoped rclone debuild Go-cache environment repair. It is a build recipe, not buyer UI. Exact SHA256 9a88680d5f8b55c72b989d3ad4e34f8f2a119a0882caa78854afbad07d056d65.",
+      "rationale": "The exact committed manifest records inherited package names, kernel ABI and source repository locations required for this build, plus a scoped rclone debuild Go-cache environment repair. It is a build recipe, not buyer UI. Exact SHA256 ef51427e8420911c58edf02154be5617a24fd4c4df1bbde85290fe3c818f28f8.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^9a88680d5f8b55c72b989d3ad4e34f8f2a119a0882caa78854afbad07d056d65$"
+      "sha256": "^ef51427e8420911c58edf02154be5617a24fd4c4df1bbde85290fe3c818f28f8$"
     },
     {
       "id": "selected-ui-production-no-sourcemaps",
