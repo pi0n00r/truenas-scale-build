@@ -32,8 +32,17 @@ Unknown status means inspect; it does not mean restart or clean.
   schedules to accommodate a build.
 - Verify a recoverable snapshot before changes that can invalidate package output.
   Record its identifier and rollback procedure. A backup is not a snapshot.
-- Record explicit NVIDIA input directory and hashes. Confirm it exists and
-  contains the inputs consumed by the selected recipe before update assembly.
+- Read the manifest's exact `incus` and `incus-agent` versions. For downstream
+  `+genasis` packages, verify both packages and the regenerated `Packages.gz`
+  exist in the local package repository before update assembly. If missing,
+  build from the exact Debian source with `scripts/incus/build.sh`, verify
+  `scripts/incus/SHA256SUMS.upstream`, and retain the source archives, build
+  log, `.changes` and `.buildinfo` for Corresponding Source. Inspect package
+  controls and hashes. Do not substitute upstream Incus.
+- Record `GENASIS_NVIDIA_INPUT_DIR` and its manifest hash. Run
+  `sha256sum -c SHA256SUMS` there before update assembly and verify the
+  selected driver and container-toolkit inputs. Missing or mismatched inputs
+  stop the build; never silently omit the extension or change driver version.
 - Preserve dependency inputs, package sources, licences, build scripts and
   submodules needed for corresponding-source delivery.
 - Run the recipe's revision, payload, notice-boundary, retained-surface and
@@ -68,6 +77,9 @@ name and version with `/etc/version`; package presence alone is insufficient.
    Run the package-content contract gate before assembling an update or ISO;
    source revision checks alone do not establish what cached packages contain.
 2. Snapshot known-good package output before assembly or risky probes.
+   Before `make update`, verify the pinned Incus packages are installable from
+   the local package index. Repair a missing input rather than rebuilding
+   unrelated packages after an update failure.
 3. Supply `GENASIS_NVIDIA_INPUT_DIR` explicitly in the privileged update
    invocation; sudo may remove inherited environment variables.
 4. Run update assembly, then ISO assembly. Record each terminal exit status.
@@ -87,15 +99,20 @@ metadata, paths and binary strings. Every hit needs a documented classification;
 unreadable files or unexplained hits fail this stage. Retain mandatory notices.
 
 Check NVIDIA inside the actual extension: driver version, all required modules,
-production-kernel vermagic, userspace/container tools and licences. A no-GPU
-builder cannot establish physical GPU operation. Debug kernels may coexist;
-match modules to the production kernel rather than assuming one kernel exists.
+production-kernel vermagic, userspace/container tools and licences. Record the
+extension hash and bind it to the exact ISO hash; an input-directory check
+alone does not prove the image contains the extension. A no-GPU builder cannot
+establish physical GPU operation. Debug kernels may coexist; match modules
+to the production kernel rather than assuming one kernel exists.
 
 Verify source-to-package provenance and corresponding source for the shipped
 components, dependencies and submodules. Include actual notice texts, not just
 an index of filenames. Bind all acceptance receipts to the exact artifact hash.
 A policy-only classification correction may re-use unchanged inventories with
 recorded hashes; any payload change requires a new artifact and its own checks.
+
+For a logrotate repair, inspect the built `truenas-files` `.deb` and require
+mode `0644` for each affected rule before accepting the image.
 
 ## 5. Installed acceptance and upgrade
 
@@ -120,6 +137,10 @@ port is active. A failed save must not silently persist a new setting. For
 NFS/RDMA and NVMe/RDMA, inspect the UI and API capability gate on a machine
 without a supported NIC; leave the controls disabled and verify rejected writes
 leave configuration unchanged. Physical data-path acceptance remains distinct.
+
+For a logrotate repair, verify the installed rule modes are `0644`,
+`logrotate -d` parses the configuration successfully, and the service succeeds
+on the disposable install. Do not infer installed behavior from staging alone.
 
 Compare pool features before and after. Verify the optional feature-upgrade UI
 and backend path without enabling new flags. Verify hardware and performance
