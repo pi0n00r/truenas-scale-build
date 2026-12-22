@@ -70,6 +70,12 @@ When Incus is selected, require the exact geNASis-patched `incus` and
 installation, read the local Incus `/1.0` environment and compare its product
 name and version with `/etc/version`; package presence alone is insufficient.
 
+Check the installer menu and backend account contract together: the destructive
+install path must say it erases the selected disk, upgrades must use the
+`.update` path, and the offered administrator identity must be accepted by the
+installed appliance. Do not infer these from source text alone; boot the exact
+ISO on a disposable VM.
+
 ## 3. Build in stages; preserve useful output
 
 1. Build only packages invalidated by source/dependency changes. Record the
