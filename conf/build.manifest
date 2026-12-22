@@ -773,6 +773,8 @@ sources:
   branch: 944689e94ed6fd701dd3a7d003b5aae7853169fa
   deoptions: nocheck
   generate_version: false
+  buildcmd:
+    - "DEB_BUILD_OPTIONS=nocheck debuild --set-envvar=GOPATH=/root/go --set-envvar=GOMODCACHE=/root/go/pkg/mod --no-lintian -j6 -us -uc -b"
 - name: restic
   repo: https://github.com/truenas/restic
   branch: bf7f84a520fbe6b7474b3e4d42d3d79490409fb8
