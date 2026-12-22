@@ -8000,18 +8000,34 @@
     {
       "id": "reviewed-2628-manifest",
       "classification": "upstream_dependency",
-      "rationale": "Exact reviewed 26.2.8.1 recipe file. Changes from the preceding recipe are the hotfix version, selected logrotate-repair middleware revision and, where needed, packaging-rules modified-path registration. Retained matches are build variables, upstream package/repository identifiers and compatibility paths, not new product wording. Approval is bound to these exact bytes.",
+      "rationale": "Reviewed exact hotfix recipe selecting logrotate repair and installer administrator/destructive-warning corrections. Retained matches identify upstream dependencies, package names and compatibility paths. Bound to exact reviewed bytes.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^1fbf2e505943cbd6c459c7c1fed65b19cb1c9a6024d7eb7d244d86142c5eac87$"
+      "sha256": "^69e24ee232b210c09ed93fd63f272dd2f2719b0dda584187ebe0ddac57afa7fc$"
     },
     {
       "id": "reviewed-2628-lock",
       "classification": "upstream_dependency",
-      "rationale": "Exact reviewed 26.2.8.1 recipe file. Changes from the preceding recipe are the hotfix version, selected logrotate-repair middleware revision and, where needed, packaging-rules modified-path registration. Retained matches are build variables, upstream package/repository identifiers and compatibility paths, not new product wording. Approval is bound to these exact bytes.",
+      "rationale": "Reviewed exact hotfix recipe selecting logrotate repair and installer administrator/destructive-warning corrections. Retained matches identify upstream dependencies, package names and compatibility paths. Bound to exact reviewed bytes.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^05ad164d49b93ea828d787188d55dc25fe487a224355bf8f33627c3125c43038$"
+      "sha256": "^fee6cfa7777f309481a757a96752718394ea4bd834ac121e9b86e425c4a7d43c$"
+    },
+    {
+      "id": "installer-safe-admin-26281-7fb3c8b37d31",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed selected installer source retains internal module names and legacy administrator compatibility. Interactive administrator is genasis_admin; destructive install label and configuration-loss/update-file warning are preserved. Exact source bytes only.",
+      "path": "^truenas_installer/truenas_installer/installer_menu\\.py$",
+      "kind": "^content$",
+      "sha256": "^7fb3c8b37d31d6ed6d75b68284e8d4fb1ccda5749589cbef76e974a3f13c2827$"
+    },
+    {
+      "id": "installer-safe-admin-26281-9490c7a13fcf",
+      "classification": "upstream_dependency",
+      "rationale": "Reviewed selected installer source retains internal module names and legacy administrator compatibility. Interactive administrator is genasis_admin; destructive install label and configuration-loss/update-file warning are preserved. Exact source bytes only.",
+      "path": "^truenas_installer/truenas_installer/server/api/install\\.py$",
+      "kind": "^content$",
+      "sha256": "^9490c7a13fcf2f8e1313ddab6c3ba7b73eca228c86685a5d4902c9da2b360c7a$"
     }
   ]
 }
