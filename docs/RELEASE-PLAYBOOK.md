@@ -57,10 +57,20 @@ Relevant existing targets/scripts:
 These names describe existing checks, not proof that every requirement is
 automated. Record manual evidence where no executable check exists.
 
+Compare the selected source and package inventory with the latest accepted
+build of each maintained train. Carry applicable fixes across, or record a
+specific reason for a deliberate difference. Check the installer menu and
+backend account contract together: the destructive install path must say it
+erases the selected disk, upgrades must use the `.update` path, and the offered
+administrator identity must be accepted by the installed appliance. Do not
+infer these from source text alone; boot the exact ISO on a disposable VM.
+
 ## 3. Build in stages; preserve useful output
 
 1. Build only packages invalidated by source/dependency changes. Record the
    package manifest and hashes; inspect generated UI, translations and routes.
+   Run the package-content gate before assembly; source pins do not prove what
+   cached packages contain.
 2. Snapshot known-good package output before assembly or risky probes.
    Before `make update`, verify the pinned Incus packages are installable from
    the local package index. Repair a missing input rather than rebuilding
