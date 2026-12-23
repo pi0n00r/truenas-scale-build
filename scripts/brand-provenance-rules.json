@@ -9,6 +9,22 @@
       "sha256": "^6153aa2df5fd9a86aff2f01c2ebc01ec86921e43352013c8e9ca9a40eecc33c7$"
     },
     {
+      "id": "reviewed-2629-iso-notice-access",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed ISO builder with documentation retained in the live image. The seven inherited matches in this file are temporary paths, archive names, kernel ABI paths and a commented historical label; none is new appliance display branding. Bound to exact source bytes.",
+      "path": "^recipe/scale_build/image/iso\\.py$",
+      "kind": "^content$",
+      "sha256": "^bd5291f2dceb16c79e85a740b347638b79d65f08f42122c5061e49553329a86e$"
+    },
+    {
+      "id": "reviewed-2629-update-notice-access",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed update builder with retained notice directories normalized to mode 0755. The two inherited matches in this file are a historical initrd reference and a retained compatibility path, not new appliance display branding. Bound to exact source bytes.",
+      "path": "^recipe/scale_build/image/update\\.py$",
+      "kind": "^content$",
+      "sha256": "^aa4624af289842b37b4068098bdce4499ceccce7572ce3c0a3962387afb61b27$"
+    },
+    {
       "id": "reviewed-2627-ab227268a0ff8f80",
       "classification": "upstream_dependency",
       "rationale": "Build-only upstream package variable and ISO filename identifiers; no buyer-facing label. Exact reviewed file SHA256 ab227268a0ff8f8096227ff1d7f9ac166a8195b2ad02c34f3d193dc7f1eca3b6.",
