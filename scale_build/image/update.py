@@ -233,12 +233,14 @@ def clean_rootfs():
                 continue
             target_dir = os.path.join(retained_notices, package.name)
             os.makedirs(target_dir)
+            os.chmod(target_dir, 0o755)
             shutil.copy2(notice, os.path.join(target_dir, 'copyright'))
             retained_count += 1
         if retained_count == 0:
             raise RuntimeError('No package copyright notices found in rootfs')
         shutil.rmtree(doc_root)
         shutil.copytree(retained_notices, doc_root)
+        os.chmod(doc_root, 0o755)
 
     for path in (
         os.path.join(CHROOT_BASEDIR, 'var/cache/apt'),

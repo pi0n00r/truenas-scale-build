@@ -230,7 +230,6 @@ def pruning_cd_basedir_contents():
         [
             'var/cache/apt',
             'var/lib/apt',
-            'usr/share/doc',
             'usr/share/man',
             'etc/resolv.conf',
         ], map(
