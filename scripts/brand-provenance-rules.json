@@ -1,6 +1,14 @@
 {
   "rules": [
     {
+      "id": "reviewed-2629-makefile",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.2.9 build recipe version. The inherited package and ISO identifiers remain build-only compatibility names; selected source and packages are unchanged except for notice accessibility and this version.",
+      "path": "^recipe/Makefile$",
+      "kind": "^content$",
+      "sha256": "^6153aa2df5fd9a86aff2f01c2ebc01ec86921e43352013c8e9ca9a40eecc33c7$"
+    },
+    {
       "id": "reviewed-2627-ab227268a0ff8f80",
       "classification": "upstream_dependency",
       "rationale": "Build-only upstream package variable and ISO filename identifiers; no buyer-facing label. Exact reviewed file SHA256 ab227268a0ff8f8096227ff1d7f9ac166a8195b2ad02c34f3d193dc7f1eca3b6.",
