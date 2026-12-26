@@ -8267,6 +8267,24 @@
       "path": "^(?:etc/apt/keyrings/key\\-b64fe42c0271f2c0eaeb8749853ecd35c8d06368e04fbdea0047a4e4b8b11b28\\.gpg|etc/apt/keyrings/key\\-ed5805d263473a3dc827c79fe52b0f411375979daa97163dba9dc2ad971ba274\\.gpg)$",
       "kind": "^content$",
       "sha256": "^(?:f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0)$"
+    },
+    {
+      "id": "installed-26210-mountfix-bootstrap-log",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installer-layer bootstrap.log in candidate ISO 1bbcb70add0a4a6edf7de8a03ce861c232c9ab8fba56eba33e3127d46ace146a, SHA256 aca98ee9e6a1bd420f7aad6f09bf88f87571faeac113c06df496a812dca45e33, has 113 inherited-name matches, all token truenas-scale-build in URL download lines naming the temporary build directory. This generated log is not buyer-facing product text.",
+      "path": "^var/log/bootstrap\\.log$",
+      "kind": "^content$",
+      "sha256": "^aca98ee9e6a1bd420f7aad6f09bf88f87571faeac113c06df496a812dca45e33$",
+      "token": "^truenas-scale-build$"
+    },
+    {
+      "id": "installed-26210-mountfix-man-index",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated manual-page index in candidate ISO 1bbcb70add0a4a6edf7de8a03ce861c232c9ab8fba56eba33e3127d46ace146a, SHA256 ebcd990899ef23acead3e606da101f51445e8ed5275bda12482430b10a382944, has only three inherited command-name matches: truenas_setfacl, vfs_truenas_audit and truenas_getfacl. These are package command identifiers, not buyer-facing branding.",
+      "path": "^var/cache/man/index\\.db$",
+      "kind": "^content$",
+      "sha256": "^ebcd990899ef23acead3e606da101f51445e8ed5275bda12482430b10a382944$",
+      "token": "^(?:truenas_setfacl|vfs_truenas_audit|truenas_getfacl)$"
     }
   ]
 }
