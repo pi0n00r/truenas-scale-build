@@ -64,6 +64,8 @@ not include this geNASis Nextcloud 34 catalog integration. The build system
 also contains x86-64-v2, x86-64-v3 and x86-64-v4 profiles. Artifacts for
 those instruction levels require separate reviewed builds on request.
 
+The table shows documented profiles; an explicit GCC `-march` target is
+accepted without a permission list, subject to compiler and build-host support.
 Other profile builds use Debian's `-O2` and generic x86-64 settings by default. This
 keeps the broad hardware compatibility described in the [TrueNAS 25.10 hardware guide](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalehardwareguide/). Other profiles are source build options, not universal
 release binaries:

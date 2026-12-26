@@ -17,6 +17,16 @@ from scale_build.utils import cpu_profile
 
 
 class TestCpuProfile(unittest.TestCase):
+    def test_explicit_v3_is_not_redirected(self):
+        self.assertEqual(cpu_profile.profile_flags('x86-64-v3'), '-march=x86-64-v3 -mtune=generic')
+
+    def test_compiler_target_is_not_permission_listed(self):
+        self.assertEqual(cpu_profile.profile_flags('znver4'), '-march=znver4 -mtune=generic')
+
+    def test_invalid_profile_syntax_fails(self):
+        with self.assertRaisesRegex(CallError, 'Invalid GENASIS_CPU_PROFILE syntax'):
+            cpu_profile.profile_flags('x86-64-v3 -O0')
+
     def test_v4_requires_supported_build_cpu(self):
         with patch.object(cpu_profile, 'CPU_PROFILE', 'x86-64-v4'):
             with patch.object(

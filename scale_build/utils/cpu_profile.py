@@ -11,19 +11,22 @@ import subprocess
 from scale_build.exceptions import CallError
 
 
-CPU_FLAGS = {
-    'generic': '',
-    'goldmont': '-mtune=goldmont',
-    'x86-64-v2': '-march=x86-64-v2 -mtune=generic',
-    'x86-64-v3': '-march=x86-64-v3 -mtune=generic',
-    'x86-64-v4': '-march=x86-64-v4 -mtune=generic',
-}
-
 CPU_PROFILE = os.environ.get('GENASIS_CPU_PROFILE', 'generic').strip().lower()
-if CPU_PROFILE not in CPU_FLAGS:
-    raise CallError(
-        f'Unsupported GENASIS_CPU_PROFILE={CPU_PROFILE!r}; choose one of {", ".join(CPU_FLAGS)}'
-    )
+
+
+def profile_flags(profile):
+    if profile == 'generic':
+        return ''
+    if profile == 'goldmont':
+        return '-mtune=goldmont'
+    # Profile names are GCC -march targets, not a permission list. Reject only
+    # characters that could break the build-epoch marker or become extra flags.
+    if not re.fullmatch(r'[a-z0-9][a-z0-9._+-]*', profile):
+        raise CallError(f'Invalid GENASIS_CPU_PROFILE syntax: {profile!r}')
+    return f'-march={profile} -mtune=generic'
+
+
+CPU_CFLAGS = profile_flags(CPU_PROFILE)
 
 
 def require_compatible_build_cpu():

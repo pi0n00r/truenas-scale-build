@@ -206,7 +206,7 @@
       "rationale": "Exact 26.2.10.1 source document describes Goldmont-default release with explicit profile selection, existing CPU profile options, and review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^0cd24d3becd1190778e7517927eefaa40c8374b0d20fea70791afa7bcfc9e8f7$"
+      "sha256": "^2504d7172c06d4cb9b4c5acdeb0835e2436a148c63ee6445cd995549533fb982$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",

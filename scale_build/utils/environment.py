@@ -6,7 +6,7 @@
 
 import os
 
-from .cpu_profile import CPU_FLAGS, CPU_PROFILE
+from .cpu_profile import CPU_CFLAGS, CPU_PROFILE
 
 
 APT_ENV = {
@@ -19,5 +19,5 @@ APT_ENV = {
 }
 
 # Debian already supplies -O2. The chosen profile replaces ambient append flags.
-APT_ENV['DEB_CFLAGS_APPEND'] = CPU_FLAGS[CPU_PROFILE]
-APT_ENV['DEB_CXXFLAGS_APPEND'] = CPU_FLAGS[CPU_PROFILE]
+APT_ENV['DEB_CFLAGS_APPEND'] = CPU_CFLAGS
+APT_ENV['DEB_CXXFLAGS_APPEND'] = CPU_CFLAGS

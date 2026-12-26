@@ -14,7 +14,8 @@ baseline; prebuilt Debian packages and build paths with their own flags retain
 their original code. Intel Atom C3000 lacks AVX2 and BMI2, so an x86-64-v3
 image can fail with illegal instructions on this hardware. The build system retains four
 tuned profiles from Goldmont through x86-64-v4; v2/v3/v4 artifacts require
-separate reviewed builds and compatible target CPUs.
+separate reviewed builds and compatible target CPUs. Other explicit GCC
+`-march` targets are not filtered by a profile permission list.
 
 geNASis 26.2.9 remains usable on its supported hardware. It does not carry
 this release's geNASis Nextcloud 34 catalog integration.
