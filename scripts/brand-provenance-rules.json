@@ -11,18 +11,18 @@
     {
       "id": "reviewed-26210-manifest",
       "classification": "upstream_dependency",
-      "rationale": "Exact candidate manifest changes only the selected middleware revision for the reviewed catalog-origin migration; inherited package names and repository identifiers remain build provenance.",
+      "rationale": "Exact 26.2.10 candidate manifest selects middleware 141cb4e122f0a79c13457a84c2ce1aaa6bba55c7 for the reviewed mountpoint-aware catalog migration. Its only new component changes are catalog/git_utils.py and the focused migration tests; inherited source and package names remain build provenance.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^5d697118f2f9a24f801d08a788f40d36d14291ca9c1350fa073d39438460caec$"
+      "sha256": "^e0976e36b41be45e95ee7b3b34f2db91d81e28b7dbcae95abaaf98422d02e3d5$"
     },
     {
       "id": "reviewed-26210-lock",
       "classification": "upstream_dependency",
-      "rationale": "Exact candidate source lock selects middleware 92d3ef7 and registers only its reviewed catalog origin migration and test paths; inherited source names remain build provenance.",
+      "rationale": "Exact 26.2.10 candidate source lock selects middleware 141cb4e122f0a79c13457a84c2ce1aaa6bba55c7 for the reviewed mountpoint-aware catalog migration. Its only new component changes are catalog/git_utils.py and the focused migration tests; inherited source and package names remain build provenance.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^71eeafbc1792df8496402c9cb1a61596a3080fc732b881aa345f11ef5ce6853c$"
+      "sha256": "^5c652fe5d285bbac663b082902b248d1e3692db9bad574c866ed229cf19a0c29$"
     },
     {
       "id": "reviewed-2629-makefile",
