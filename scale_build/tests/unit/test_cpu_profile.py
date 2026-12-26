@@ -18,17 +18,17 @@ from scale_build.utils import cpu_profile
 
 class TestCpuProfile(unittest.TestCase):
     def test_explicit_v3_is_not_redirected(self):
-        self.assertEqual(cpu_profile.profile_flags('x86-64-v3'), '-march=x86-64-v3 -mtune=generic')
+        self.assertEqual(cpu_profile.profile_flags('x86-64-v3'), '-march=x86-64-v3')
 
     def test_compiler_target_is_not_permission_listed(self):
-        self.assertEqual(cpu_profile.profile_flags('znver4'), '-march=znver4 -mtune=generic')
+        self.assertEqual(cpu_profile.profile_flags('znver4'), '-march=znver4')
 
     def test_explicit_compiler_flags_pass_unchanged(self):
         flags = '-march=x86-64-v3 -mtune=znver4'
         self.assertEqual(cpu_profile.profile_flags(flags), flags)
 
     def test_unrecognized_target_reaches_compiler(self):
-        self.assertEqual(cpu_profile.profile_flags('future-cpu'), '-march=future-cpu -mtune=generic')
+        self.assertEqual(cpu_profile.profile_flags('future-cpu'), '-march=future-cpu')
 
     def test_profile_change_refuses_cached_packages(self):
         with tempfile.TemporaryDirectory() as tmp:

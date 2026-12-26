@@ -17,7 +17,7 @@ def profile_flags(profile):
         return '-mtune=goldmont'
     if profile.startswith('-'):
         return profile
-    return f'-march={profile} -mtune=generic'
+    return f'-march={profile}'
 
 
 CPU_CFLAGS = profile_flags(CPU_PROFILE)
