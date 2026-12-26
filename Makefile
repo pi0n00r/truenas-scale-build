@@ -7,7 +7,7 @@
 # Makefile for building: geNASis
 #############################################################################
 PYTHON?=/usr/bin/python3
-export TRUENAS_VERSION ?= 26.2.9-GoldenGate
+export TRUENAS_VERSION ?= 26.2.10-GoldenGate
 export TRUENAS_VENDOR ?= geNASis
 COMMIT_HASH=$(shell git rev-parse --short HEAD)
 PACKAGES?=""

@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "0c1db717fe5b9392d6084dd84155749b991e911a"
-commit = "0c1db717fe5b9392d6084dd84155749b991e911a"
+branch = "92d3ef77a4e349b8fa7c2a9b77ac6f08a988997c"
+commit = "92d3ef77a4e349b8fa7c2a9b77ac6f08a988997c"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "src/freenas/debian/rules",
@@ -164,6 +164,7 @@ modified_paths = [
   "src/middlewared/middlewared/plugins/auth.py",
   "src/middlewared/middlewared/plugins/auth_/authenticate.py",
   "src/middlewared/middlewared/plugins/catalog/apps_util.py",
+  "src/middlewared/middlewared/plugins/catalog/git_utils.py",
   "src/middlewared/middlewared/plugins/catalog/update.py",
   "src/middlewared/middlewared/plugins/catalog/utils.py",
   "src/middlewared/middlewared/plugins/config.py",
@@ -329,6 +330,7 @@ modified_paths = [
   "src/middlewared/middlewared/pytest/unit/api/base/types/test_base.py",
   "src/middlewared/middlewared/pytest/unit/plugins/apps/test_normalize_gpu_options.py",
   "src/middlewared/middlewared/pytest/unit/plugins/audit/test_backend.py",
+  "src/middlewared/middlewared/pytest/unit/plugins/catalog/test_git_origin_migration.py",
   "src/middlewared/middlewared/pytest/unit/plugins/catalog/test_preferred_trains.py",
   "src/middlewared/middlewared/pytest/unit/plugins/config/test_external_kmip.py",
   "src/middlewared/middlewared/pytest/unit/plugins/docker/test_docker_license.py",
