@@ -5324,25 +5324,16 @@
     {
       "id": "reviewed-runtime-interface-10f40b9d50fae742",
       "classification": "upstream_dependency",
-      "rationale": "Catalog label, repository and synchronization description identify the upstream Apps catalog that the fork continues to use.",
+      "rationale": "The persisted TRUENAS catalog label remains the installed datastore and cache identity during the reviewed geNASis catalog-origin migration; changing it would break existing app metadata and same-train upgrade lookup.",
       "kind": "^content$",
       "path": "^truenas/src/middlewared/middlewared/plugins/catalog/utils\\.py$",
       "line_text": "^OFFICIAL_LABEL\\ =\\ 'TRUENAS'$",
-      "sha256": "^578715bb3783474e66f017cf4a94297f004a7830ef05ccc5faee1149e57c6aeb$"
-    },
-    {
-      "id": "reviewed-runtime-interface-b4f0bf1f391b3048",
-      "classification": "upstream_dependency",
-      "rationale": "Catalog label, repository and synchronization description identify the upstream Apps catalog that the fork continues to use.",
-      "kind": "^content$",
-      "path": "^truenas/src/middlewared/middlewared/plugins/catalog/utils\\.py$",
-      "line_text": "^OFFICIAL_CATALOG_REPO\\ =\\ 'https://github\\.com/truenas/apps'$",
-      "sha256": "^578715bb3783474e66f017cf4a94297f004a7830ef05ccc5faee1149e57c6aeb$"
+      "sha256": "^a122ba65b2e21b0d4a1985f910e910c7c75dcc97e20cb3724f6f2318075f09a0$"
     },
     {
       "id": "reviewed-runtime-interface-5ef2369cdb8191bf",
       "classification": "upstream_dependency",
-      "rationale": "Catalog label, repository and synchronization description identify the upstream Apps catalog that the fork continues to use.",
+      "rationale": "The legacy internal sync description retains the persisted TRUENAS catalog label for installed compatibility; the reviewed repository origin is the geNASis catalog fork.",
       "kind": "^content$",
       "path": "^truenas/src/middlewared/middlewared/plugins/catalog/sync\\.py$",
       "line_text": "^\\ \\ \\ \\ \\ \\ \\ \\ Sync\\ truenas\\ catalog\\ to\\ retrieve\\ latest\\ changes\\ from\\ upstream\\.$",
