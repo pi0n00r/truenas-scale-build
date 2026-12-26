@@ -56,8 +56,8 @@ and apply to every installation.
 ## CPU build profiles
 
 **26.2.10.1 is tuned for Goldmont-class CPUs, including Atom C3758.**
-Its Makefile fixes `GENASIS_CPU_PROFILE=goldmont` for package, update and ISO
-stages. This uses `-mtune=goldmont` without raising the x86-64 instruction
+Its Makefile defaults to `GENASIS_CPU_PROFILE=goldmont` for package, update
+and ISO stages. An explicit profile request is honored, never rewritten. This uses `-mtune=goldmont` without raising the x86-64 instruction
 baseline, so the image remains suitable for the documented Atom C3758 processor class.
 The existing 26.2.9 release remains usable on its supported hardware but does
 not include this geNASis Nextcloud 34 catalog integration. The build system
@@ -70,13 +70,13 @@ release binaries:
 
 | Profile | Build flag | Intended hardware |
 | --- | --- | --- |
-| `generic` (default) | Debian defaults (`-O2`, x86-64) | Intel or AMD x86-64 |
+| `generic` (framework default) | Debian defaults (`-O2`, x86-64) | Intel or AMD x86-64 |
 | `goldmont` | `-mtune=goldmont` | Mini R Atom C3758 tuning; remains x86-64 compatible |
 | `x86-64-v2` | `-march=x86-64-v2` | CPUs supporting the v2 instruction level |
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
 
-The 26.2.10.1 recipe fixes Goldmont tuning, so its normal build commands are:
+The 26.2.10.1 recipe defaults to Goldmont tuning. Its normal build commands are:
 
 ```sh
 sudo env PARALLEL_BUILDS=1 make packages
@@ -84,7 +84,10 @@ sudo env GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
 sudo make iso
 ```
 
-The build checks that its CPU supports v2, v3, or v4 before creating packages
+An explicit `GENASIS_CPU_PROFILE=x86-64-v3` request builds v3 artifacts; it
+never silently becomes Goldmont. Use a separate build directory and distinct
+artifact identity for another profile. The build checks that its CPU supports
+v2, v3, or v4 before creating packages
 and refuses to mix cached packages from different profiles. Use a separate
 clean build directory per profile and install an optimized image only on a
 target whose CPU supports that level. These flags apply to fork-built Debian
