@@ -3,20 +3,16 @@
 Status: source candidate. Publish these notes only after the exact ISO/update and
 disposable installation gates pass.
 
-## CPU requirement
+## CPU build policy
 
-This release is tuned for **Goldmont-class CPUs, including Atom C3758**.
-The build recipe has no CPU override: a plain build stays generic. The
-Atom C3758-class release artifact requires explicit `GENASIS_CPU_PROFILE=goldmont`
-at package, update and ISO stages. Other explicit profiles require separately
-identified, reviewed artifacts. Fork-built Debian C/C++
-packages that honor dpkg-buildflags receive `-mtune=goldmont` with a generic x86-64 instruction
-baseline; prebuilt Debian packages and build paths with their own flags retain
-their original code. Intel Atom C3000 lacks AVX2 and BMI2, so an x86-64-v3
-image can fail with illegal instructions on this hardware. The build system
-retains four tuned profiles from Goldmont through x86-64-v4; v2/v3/v4 artifacts require
-separate reviewed builds and compatible target CPUs. Other explicit GCC
-`-march` targets and complete flag strings pass through without a recipe filter; unsupported targets are reported by the compiler.
+The release artifact uses the build framework's generic x86-64 default for
+portability. The recipe does not override it. Explicit compiler targets and
+complete flag strings pass through without remapping or filtering; unsupported
+flags are reported by the compiler. Fork-built Debian packages that honor
+`dpkg-buildflags` receive those flags. Prebuilt packages and build paths with
+their own compiler settings retain their original code. Separate optimized
+artifacts require separate builds and a clear CPU requirement. In particular,
+Atom C3000 lacks the AVX2/BMI2 instructions required by x86-64-v3.
 
 geNASis 26.2.9 remains usable on its supported hardware. It does not carry
 this release's geNASis Nextcloud 34 catalog integration.
