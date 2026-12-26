@@ -55,15 +55,14 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.2.10.1 is published only for x86-64-v3 CPUs.** Its Makefile fixes
-`GENASIS_CPU_PROFILE=x86-64-v3` for package, update and ISO stages; a
-command-line or ambient override cannot change this release profile. The
-builder and installation target must support v3. The existing 26.2.9 release
-remains usable on its supported hardware but does not include this geNASis
-Nextcloud 34 catalog integration. The build system already contains four tuned
-profiles: Goldmont (Atom C3758 class), x86-64-v2, x86-64-v3 and
-x86-64-v4. Other profile artifacts can be separately built and reviewed on
-request.
+**26.2.10.1 is tuned for Goldmont-class CPUs, including Atom C3758.**
+Its Makefile fixes `GENASIS_CPU_PROFILE=goldmont` for package, update and ISO
+stages. This uses `-mtune=goldmont` without raising the x86-64 instruction
+baseline, so the image remains suitable for the documented Atom C3758 processor class.
+The existing 26.2.9 release remains usable on its supported hardware but does
+not include this geNASis Nextcloud 34 catalog integration. The build system
+also contains x86-64-v2, x86-64-v3 and x86-64-v4 profiles. Artifacts for
+those instruction levels require separate reviewed builds on request.
 
 Other profile builds use Debian's `-O2` and generic x86-64 settings by default. This
 keeps the broad hardware compatibility described in the [TrueNAS 25.10 hardware guide](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalehardwareguide/). Other profiles are source build options, not universal
@@ -77,7 +76,7 @@ release binaries:
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
 
-The 26.2.10.1 recipe fixes v3, so its normal build commands are:
+The 26.2.10.1 recipe fixes Goldmont tuning, so its normal build commands are:
 
 ```sh
 sudo env PARALLEL_BUILDS=1 make packages

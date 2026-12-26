@@ -5,15 +5,15 @@ disposable installation gates pass.
 
 ## CPU requirement
 
-This release is for **x86-64-v3 CPUs only**. The 26.2.10.1 build recipe fixes
-`GENASIS_CPU_PROFILE=x86-64-v3` for its package, update and ISO stages.
-Fork-built Debian C/C++ packages that honor dpkg-buildflags receive
-`-march=x86-64-v3 -mtune=generic`; prebuilt Debian packages and build paths
-with their own flags retain their original code. Builder and target hardware
-must support the v3 instruction level. Do not install this image on a CPU that
-does not support it. The build system already includes four tuned profiles from the Goldmont
-processor class through x86-64-v4. Non-v3 artifacts require a separate reviewed
-build and are available on request.
+This release is tuned for **Goldmont-class CPUs, including Atom C3758**.
+The 26.2.10.1 build recipe fixes `GENASIS_CPU_PROFILE=goldmont` for package,
+update and ISO stages. Fork-built Debian C/C++ packages that honor
+dpkg-buildflags receive `-mtune=goldmont` with a generic x86-64 instruction
+baseline; prebuilt Debian packages and build paths with their own flags retain
+their original code. Intel Atom C3000 lacks AVX2 and BMI2, so an x86-64-v3
+image can fail with illegal instructions on this hardware. The build system retains four
+tuned profiles from Goldmont through x86-64-v4; v2/v3/v4 artifacts require
+separate reviewed builds and compatible target CPUs.
 
 geNASis 26.2.9 remains usable on its supported hardware. It does not carry
 this release's geNASis Nextcloud 34 catalog integration.

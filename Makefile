@@ -9,8 +9,8 @@
 PYTHON?=/usr/bin/python3
 export TRUENAS_VERSION ?= 26.2.10.1-GoldenGate
 export TRUENAS_VENDOR ?= geNASis
-# 26.2.10.1 is the x86-64-v3 release; a different profile requires a separate reviewed build.
-override GENASIS_CPU_PROFILE := x86-64-v3
+# 26.2.10.1 targets Goldmont-class hardware; ISA remains generic x86-64.
+override GENASIS_CPU_PROFILE := goldmont
 export GENASIS_CPU_PROFILE
 COMMIT_HASH=$(shell git rev-parse --short HEAD)
 PACKAGES?=""

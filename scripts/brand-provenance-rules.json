@@ -3,10 +3,10 @@
     {
       "id": "reviewed-262101-makefile",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 version and fixed x86-64-v3 profile for package, update and ISO stages; inherited package and ISO identifiers are build provenance.",
+      "rationale": "Exact 26.2.10.1 version and fixed Goldmont tuning profile for package, update and ISO stages; inherited package and ISO identifiers are build provenance.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^deae4d7d7425ed9b2b1f302089d41eaf1da42666ff2bfb1e6ff22f0b9475e70d$"
+      "sha256": "^37244ab801926ee5f7c90dd81ed0bcea4cf714936e7f27907e6ae67000f0364b$"
     },
     {
       "id": "reviewed-26210-manifest",
