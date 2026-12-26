@@ -7,8 +7,11 @@
 # Makefile for building: geNASis
 #############################################################################
 PYTHON?=/usr/bin/python3
-export TRUENAS_VERSION ?= 26.2.10-GoldenGate
+export TRUENAS_VERSION ?= 26.2.10.1-GoldenGate
 export TRUENAS_VENDOR ?= geNASis
+# 26.2.10.1 is the x86-64-v3 release; a different profile requires a separate reviewed build.
+override GENASIS_CPU_PROFILE := x86-64-v3
+export GENASIS_CPU_PROFILE
 COMMIT_HASH=$(shell git rev-parse --short HEAD)
 PACKAGES?=""
 REPO_CHANGED=$(shell if [ -f "./venv-$(COMMIT_HASH)/.ready" ]; then git status --porcelain | grep -c "scale_build/"; else echo "1"; fi)

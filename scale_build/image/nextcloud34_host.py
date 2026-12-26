@@ -12,9 +12,9 @@ from pathlib import Path, PurePosixPath
 import tarfile
 import tempfile
 
-BUNDLE_SHA256 = '2df85326624ddcbe30de600be1d9863c89a5871746f6fa4a25ae3eb705a4ecde'
-LOCK_SHA256 = '4834f27f8303b97c64676aa86b7d660b84291ae4c583ae6859f69ec13f2b3e6a'
-TARGET = Path('usr/share/genasis/nextcloud34/1.2.7')
+BUNDLE_SHA256 = 'adb844b119bd0e826ff3930785eae46c68b85045cc8ca06455a338a79c679d09'
+LOCK_SHA256 = 'e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2'
+TARGET = Path('usr/share/genasis/nextcloud34/1.2.8')
 
 
 def stage(chroot_root, bundle_path):

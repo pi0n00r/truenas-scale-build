@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "141cb4e122f0a79c13457a84c2ce1aaa6bba55c7"
-commit = "141cb4e122f0a79c13457a84c2ce1aaa6bba55c7"
+branch = "81880179502634e4be697166b5be7990e6714a37"
+commit = "81880179502634e4be697166b5be7990e6714a37"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "src/freenas/debian/rules",
@@ -393,12 +393,14 @@ modified_paths = [
   "tests/unit/test_utmp.py",
   "tests/unit/test_webui_dashboard_supporter.py",
   "tests/unit/test_wtmpdb_y2038.py",
+  "src/middlewared/middlewared/alert/source/nextcloud34_suggestion.py",
+  "src/middlewared/middlewared/pytest/unit/alert/test_nextcloud34_suggestion.py",
 ]
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "c4d749d16a69b4a4cadd457068397df9f5656e38"
-commit = "c4d749d16a69b4a4cadd457068397df9f5656e38"
+branch = "93bde4a610ffe8836e0d07ddd112a4bc741f9b43"
+commit = "93bde4a610ffe8836e0d07ddd112a4bc741f9b43"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.ts",
@@ -1004,6 +1006,7 @@ modified_paths = [
   "src/environments/environment.interface.ts",
   "src/environments/environment.prod.ts",
   "src/index.html",
+  "src/app/enums/alert-class-name.enum.ts",
 ]
 
 [truenas_pyos]
@@ -1022,8 +1025,8 @@ modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"
-branch = "df5ea4838ec9ef34820231e6c36eb12c8225b3df"
-commit = "df5ea4838ec9ef34820231e6c36eb12c8225b3df"
+branch = "536ea8a6889e0140440326baf170cc2b717acca7"
+commit = "536ea8a6889e0140440326baf170cc2b717acca7"
 baseline_commit = "390ee5aa69096cd35cbb11420dbc7b448595ca03"
 modified_paths = [
   "LICENSES/AGPL-3.0.txt",

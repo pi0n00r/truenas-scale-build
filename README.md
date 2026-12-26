@@ -55,7 +55,17 @@ and apply to every installation.
 
 ## CPU build profiles
 
-The standard installer uses Debian's `-O2` and generic x86-64 settings. This
+**26.2.10.1 is published only for x86-64-v3 CPUs.** Its Makefile fixes
+`GENASIS_CPU_PROFILE=x86-64-v3` for package, update and ISO stages; a
+command-line or ambient override cannot change this release profile. The
+builder and installation target must support v3. The existing 26.2.9 release
+remains usable on its supported hardware but does not include this geNASis
+Nextcloud 34 catalog integration. The build system already contains four tuned
+profiles: Goldmont (Atom C3758 class), x86-64-v2, x86-64-v3 and
+x86-64-v4. Other profile artifacts can be separately built and reviewed on
+request.
+
+Other profile builds use Debian's `-O2` and generic x86-64 settings by default. This
 keeps the broad hardware compatibility described in the [TrueNAS 25.10 hardware guide](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalehardwareguide/). Other profiles are source build options, not universal
 release binaries:
 
@@ -67,13 +77,12 @@ release binaries:
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
 
-For an optional profile, set `GENASIS_CPU_PROFILE` consistently for package,
-update, and ISO creation. For example:
+The 26.2.10.1 recipe fixes v3, so its normal build commands are:
 
 ```sh
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
+sudo env PARALLEL_BUILDS=1 make packages
+sudo env GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo make iso
 ```
 
 The build checks that its CPU supports v2, v3, or v4 before creating packages
@@ -115,16 +124,24 @@ only when they match `conf/fork-source-lock.toml`. The single-package setting
 limits memory use on a 20 GB builder.
 
 
-### Nextcloud 34 host source candidate
+### Nextcloud 34 host source for 26.2.10.1
 
-The 26.2.10 candidate requires `GENASIS_NC34_HOST_BUNDLE` to point to the
-exact `genasis-nextcloud34-host-1.2.7-source.tar` from private
-`bajaj/genasis-nextcloud34` commit `67c8bc3aabfabc916a4c7027ed7b70f5c7e5e1de`.
+The 26.2.10.1 recipe requires `GENASIS_NC34_HOST_BUNDLE` to point to the
+exact `genasis-nextcloud34-host-1.2.8-source.tar` from private
+`bajaj/genasis-nextcloud34` commit `8c76d6423c133a3a7266fd4140a9fd4d2b1f7b5e`.
 The rootfs build checks SHA-256
-`2df85326624ddcbe30de600be1d9863c89a5871746f6fa4a25ae3eb705a4ecde`,
+`adb844b119bd0e826ff3930785eae46c68b85045cc8ca06455a338a79c679d09`,
 every internal member checksum, and deployment lock SHA-256
-`4834f27f8303b97c64676aa86b7d660b84291ae4c583ae6859f69ec13f2b3e6a`
+`e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2`
 before installing the inert source under
-`/usr/share/genasis/nextcloud34/1.2.7`. No lifecycle hook is enabled by
-this staging step. Installed catalog, OCR input validation and restart
-qualification remain separate gates.
+`/usr/share/genasis/nextcloud34/1.2.8`. No lifecycle hook is enabled by
+this staging step. The operator can select the published `stable` train and its distinct
+`genasis-nextcloud34` package (chart 1.2.8, Nextcloud 34.0.7) in the geNASis
+Apps catalog. This is an explicit selection; the installer's Optimize for
+Nextcloud marker stays passive and does not install, start, or upgrade an app.
+An existing custom `nextcloud` instance must be migrated under a separate
+backup and disposable-rollback contract before an operator invokes catalog
+installation with that same name. Catalog selection alone never replaces it.
+This bundle staging does not enable an automatic lifecycle hook or direct
+upgrade apply. Installed catalog, OCR input validation, runtime reconciliation,
+and same-name migration remain separate acceptance gates.
