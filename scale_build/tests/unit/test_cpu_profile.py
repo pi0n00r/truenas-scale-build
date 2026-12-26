@@ -23,18 +23,12 @@ class TestCpuProfile(unittest.TestCase):
     def test_compiler_target_is_not_permission_listed(self):
         self.assertEqual(cpu_profile.profile_flags('znver4'), '-march=znver4 -mtune=generic')
 
-    def test_invalid_profile_syntax_fails(self):
-        with self.assertRaisesRegex(CallError, 'Invalid GENASIS_CPU_PROFILE syntax'):
-            cpu_profile.profile_flags('x86-64-v3 -O0')
+    def test_explicit_compiler_flags_pass_unchanged(self):
+        flags = '-march=x86-64-v3 -mtune=znver4'
+        self.assertEqual(cpu_profile.profile_flags(flags), flags)
 
-    def test_v4_requires_supported_build_cpu(self):
-        with patch.object(cpu_profile, 'CPU_PROFILE', 'x86-64-v4'):
-            with patch.object(
-                cpu_profile.subprocess, 'check_output',
-                return_value='  x86-64-v4\n  x86-64-v3 (supported, searched)\n',
-            ):
-                with self.assertRaisesRegex(CallError, 'does not support x86-64-v4'):
-                    cpu_profile.require_compatible_build_cpu()
+    def test_unrecognized_target_reaches_compiler(self):
+        self.assertEqual(cpu_profile.profile_flags('future-cpu'), '-march=future-cpu -mtune=generic')
 
     def test_profile_change_refuses_cached_packages(self):
         with tempfile.TemporaryDirectory() as tmp:

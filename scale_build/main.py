@@ -21,7 +21,6 @@ from .iso import build_iso
 from .package import build_packages
 from .preflight import preflight_check
 from .update_image import build_update_image
-from .utils.cpu_profile import require_compatible_build_cpu
 from .utils.logger import ConsoleFilter, LogHandler
 from .utils.paths import LOG_DIR, SOURCES_DIR, TMP_DIR
 from .utils.manifest import get_manifest
@@ -90,17 +89,14 @@ def main():
     elif args.action == 'check_upstream_package_updates':
         check_upstream_package_updates()
     elif args.action == 'packages':
-        require_compatible_build_cpu()
         validate()
         check_epoch()
         build_packages(args.packages)
     elif args.action == 'update':
-        require_compatible_build_cpu()
         validate()
         check_epoch()
         build_update_image()
     elif args.action == 'iso':
-        require_compatible_build_cpu()
         validate()
         check_epoch()
         build_iso()

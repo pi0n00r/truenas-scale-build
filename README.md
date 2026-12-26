@@ -65,7 +65,10 @@ also contains x86-64-v2, x86-64-v3 and x86-64-v4 profiles. Artifacts for
 those instruction levels require separate reviewed builds on request.
 
 The table shows documented profiles; an explicit GCC `-march` target is
-accepted without a permission list, subject to compiler and build-host support.
+passed to the compiler without a profile filter. You can also supply complete
+compiler flags beginning with `-`; they pass through unchanged. The compiler
+reports unsupported options.
+
 Other profile builds use Debian's `-O2` and generic x86-64 settings by default. This
 keeps the broad hardware compatibility described in the [TrueNAS 25.10 hardware guide](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalehardwareguide/). Other profiles are source build options, not universal
 release binaries:
@@ -88,9 +91,7 @@ sudo make iso
 
 An explicit `GENASIS_CPU_PROFILE=x86-64-v3` request builds v3 artifacts; it
 never silently becomes Goldmont. Use a separate build directory and distinct
-artifact identity for another profile. The build checks that its CPU supports
-v2, v3, or v4 before creating packages
-and refuses to mix cached packages from different profiles. Use a separate
+artifact identity for another profile. The build refuses to mix cached packages from different profiles. Use a separate
 clean build directory per profile and install an optimized image only on a
 target whose CPU supports that level. These flags apply to fork-built Debian
 packages that honor `dpkg-buildflags`; prebuilt Debian packages and build
