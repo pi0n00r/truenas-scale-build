@@ -55,14 +55,13 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.2.10.1 is tuned for Goldmont-class CPUs, including Atom C3758.**
-Its Makefile defaults to `GENASIS_CPU_PROFILE=goldmont` for package, update
-and ISO stages. An explicit profile request is honored, never rewritten. This uses `-mtune=goldmont` without raising the x86-64 instruction
-baseline, so the image remains suitable for the documented Atom C3758 processor class.
-The existing 26.2.9 release remains usable on its supported hardware but does
-not include this geNASis Nextcloud 34 catalog integration. The build system
-also contains x86-64-v2, x86-64-v3 and x86-64-v4 profiles. Artifacts for
-those instruction levels require separate reviewed builds on request.
+**26.2.10.1 has no recipe-level CPU override.** With no profile in the environment or command line, a plain build uses the
+framework's generic x86-64 default. The intended Atom C3758-class release artifact
+is built with an explicit `GENASIS_CPU_PROFILE=goldmont` at every stage; that
+adds `-mtune=goldmont` without raising the instruction baseline. The existing
+26.2.9 release remains usable on its supported hardware but lacks this geNASis
+Nextcloud 34 catalog integration. x86-64-v2, v3 and v4 artifacts may be built
+separately on request with an explicit profile and their own artifact identity.
 
 The table shows documented profiles; an explicit GCC `-march` target is
 passed to the compiler without a profile filter. You can also supply complete
@@ -81,12 +80,12 @@ release binaries:
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
 
-The 26.2.10.1 recipe defaults to Goldmont tuning. Its normal build commands are:
+For the Goldmont-tuned 26.2.10.1 release artifact, pass the profile at each stage:
 
 ```sh
-sudo env PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
-sudo make iso
+sudo env GENASIS_CPU_PROFILE=goldmont PARALLEL_BUILDS=1 make packages
+sudo env GENASIS_CPU_PROFILE=goldmont GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo env GENASIS_CPU_PROFILE=goldmont make iso
 ```
 
 An explicit `GENASIS_CPU_PROFILE=x86-64-v3` request builds v3 artifacts; it
@@ -115,9 +114,9 @@ and package cache. The current build version defaults to
 make checkout
 make verify_fork_payload
 make verify_source_revisions
-sudo env PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
-sudo make iso
+sudo env GENASIS_CPU_PROFILE=goldmont PARALLEL_BUILDS=1 make packages
+sudo env GENASIS_CPU_PROFILE=goldmont GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo env GENASIS_CPU_PROFILE=goldmont make iso
 ```
 
 `make checkout` selects the package sources recorded in the build manifest.

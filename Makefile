@@ -9,9 +9,6 @@
 PYTHON?=/usr/bin/python3
 export TRUENAS_VERSION ?= 26.2.10.1-GoldenGate
 export TRUENAS_VENDOR ?= geNASis
-# Goldmont is the default for this release; explicit profile requests remain explicit.
-GENASIS_CPU_PROFILE ?= goldmont
-export GENASIS_CPU_PROFILE
 COMMIT_HASH=$(shell git rev-parse --short HEAD)
 PACKAGES?=""
 REPO_CHANGED=$(shell if [ -f "./venv-$(COMMIT_HASH)/.ready" ]; then git status --porcelain | grep -c "scale_build/"; else echo "1"; fi)

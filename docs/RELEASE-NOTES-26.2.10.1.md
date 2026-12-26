@@ -6,9 +6,10 @@ disposable installation gates pass.
 ## CPU requirement
 
 This release is tuned for **Goldmont-class CPUs, including Atom C3758**.
-The 26.2.10.1 build recipe defaults to `GENASIS_CPU_PROFILE=goldmont` for
-package, update and ISO stages. Explicit profile requests are honored and
-require separately identified, reviewed artifacts. Fork-built Debian C/C++
+The build recipe has no CPU override: a plain build stays generic. The
+Atom C3758-class release artifact requires explicit `GENASIS_CPU_PROFILE=goldmont`
+at package, update and ISO stages. Other explicit profiles require separately
+identified, reviewed artifacts. Fork-built Debian C/C++
 packages that honor dpkg-buildflags receive `-mtune=goldmont` with a generic x86-64 instruction
 baseline; prebuilt Debian packages and build paths with their own flags retain
 their original code. Intel Atom C3000 lacks AVX2 and BMI2, so an x86-64-v3

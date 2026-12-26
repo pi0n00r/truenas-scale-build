@@ -3,10 +3,10 @@
     {
       "id": "reviewed-262101-makefile",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 version and default Goldmont tuning profile with explicit profile override for package, update and ISO stages; inherited package and ISO identifiers are build provenance.",
+      "rationale": "Exact 26.2.10.1 version and unmodified framework default with explicit profile selection for package, update and ISO stages; inherited package and ISO identifiers are build provenance.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^36d90d2a5fe6383f0bbb668486a78b1fb73a796554aeb7f3f85cd838d8f73a28$"
+      "sha256": "^9fadecf82a7baa6043c537a2b22e35fb59417b6e00f143cc9551a4416f3d23bb$"
     },
     {
       "id": "reviewed-26210-manifest",
@@ -203,10 +203,10 @@
     {
       "id": "reviewed-2625-recipe-21264839b383b8f0-content",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 source document describes Goldmont-default release with explicit profile selection, existing CPU profile options, and review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
+      "rationale": "Exact 26.2.10.1 source document describes generic default and explicit Goldmont release profile, existing CPU profile options, and review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^85a2e10734b673b2bac85b10c9bfe069cebad06024fdcfb9a04802a14cf2b3ad$"
+      "sha256": "^d08b5829bac96f8b88cd6069f5663060ed5dcc4952e41daf34726e26522e5b4c$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
