@@ -203,10 +203,10 @@
     {
       "id": "reviewed-2625-recipe-21264839b383b8f0-content",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 source document describes fixed v3 release, existing CPU profile options, and review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
+      "rationale": "Exact 26.2.10.1 source document describes fixed Goldmont-tuned release, existing CPU profile options, and review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^ff31b37840426c270cd927d3cc812f0d6359792ab985a0be1f17c13928349dd8$"
+      "sha256": "^3edfccf6b2748f0865a1b20b1cd37c1cee6cd32eb4d3351b4fbd96b784a21a0c$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
