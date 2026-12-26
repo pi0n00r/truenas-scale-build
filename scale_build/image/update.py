@@ -21,6 +21,7 @@ from scale_build.utils.paths import CHROOT_BASEDIR, RELEASE_DIR, UPDATE_DIR
 
 from .bootstrap import umount_chroot_basedir
 from .manifest import build_manifest, build_release_manifest, get_version, update_file_path, update_file_checksum_path
+from .nextcloud34_host import stage as stage_nextcloud34_host
 from .mtree import generate_mtree
 from .utils import run_in_chroot
 
@@ -129,6 +130,12 @@ def install_rootfs_packages_impl():
 
     # Do any pruning of rootfs
     clean_rootfs()
+
+    # Source is present for later qualification; no app lifecycle hook is enabled.
+    bundle_path = os.environ.get('GENASIS_NC34_HOST_BUNDLE')
+    if not bundle_path:
+        raise RuntimeError('GENASIS_NC34_HOST_BUNDLE is required for this candidate image')
+    stage_nextcloud34_host(CHROOT_BASEDIR, bundle_path)
 
     build_extensions()
 

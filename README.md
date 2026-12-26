@@ -113,3 +113,18 @@ prerequisites of the package build.
 Package, update, and ISO targets require root; the pinned fork URLs are accepted
 only when they match `conf/fork-source-lock.toml`. The single-package setting
 limits memory use on a 20 GB builder.
+
+
+### Nextcloud 34 host source candidate
+
+The 26.2.10 candidate requires `GENASIS_NC34_HOST_BUNDLE` to point to the
+exact `genasis-nextcloud34-host-1.2.7-source.tar` from private
+`bajaj/genasis-nextcloud34` commit `67c8bc3aabfabc916a4c7027ed7b70f5c7e5e1de`.
+The rootfs build checks SHA-256
+`2df85326624ddcbe30de600be1d9863c89a5871746f6fa4a25ae3eb705a4ecde`,
+every internal member checksum, and deployment lock SHA-256
+`4834f27f8303b97c64676aa86b7d660b84291ae4c583ae6859f69ec13f2b3e6a`
+before installing the inert source under
+`/usr/share/genasis/nextcloud34/1.2.7`. No lifecycle hook is enabled by
+this staging step. Installed catalog, OCR input validation and restart
+qualification remain separate gates.
