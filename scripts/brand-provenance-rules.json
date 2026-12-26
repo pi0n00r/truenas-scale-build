@@ -206,7 +206,7 @@
       "rationale": "Exact 26.2.10.1 source document describes a generic release build and opt-in CPU profile options, alongside review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^fc9b2fc7e67dacd6c79f48a481cc2f4511034d1f6f561e55e2fcd9d920bfd29f$"
+      "sha256": "^d16a2f0ac5a81ccac7cf27df11175c051eeaf133ec884de02dcb1fe6741b3a9c$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
