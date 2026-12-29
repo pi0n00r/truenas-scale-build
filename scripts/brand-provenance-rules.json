@@ -22,7 +22,7 @@
       "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^60b9c0e46bdd3ec6b404d41e8eb606a5db820367b98dda859596cb1ef7b7b879$"
+      "sha256": "^1154ea6810ccdd8b93615911a97c2a4af0f999acea7e964ba44f8537d1dffd16$"
     },
     {
       "id": "reviewed-263-lock",
@@ -30,7 +30,7 @@
       "rationale": "Exact 26.3 candidate source lock binds reviewed B2/restic middleware and B2-first WebUI baseline-diff paths plus native ACL integration while preserving other selected sources; inherited repository and source-path names are provenance, not appliance branding.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^d6da978f103c28411b400a2c3293c0b95d22c16403f51498890219a63d1acd64$"
+      "sha256": "^2d90a438c9d510417ef2bd63c2f95ef5ea39a0eff04d0197c1e0b24b6403c02d$"
     },
     {
       "id": "reviewed-263-native-acl-contract",
@@ -127,6 +127,14 @@
       "path": "^recipe/scripts/audit\\-iso\\-branding\\.sh$",
       "kind": "^content$",
       "sha256": "^160ae7742f994079215b69899367573f458b771581182746ade1ddc38998d513$"
+    },
+    {
+      "id": "reviewed-263-admin-home-contract",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source, package and image checks enforce private numeric administrator-home ownership while retaining compatibility account names, dependency package paths and negative assertions for obsolete product strings. These are build-only contract identifiers.",
+      "path": "^recipe/scripts/check\\-admin\\-console\\-contract\\.py$",
+      "kind": "^content$",
+      "sha256": "^71aa190018ea1eac55131a2dbd273e7287e734eb1c615d1b2ceb21e1cfdcdcfa$"
     },
     {
       "id": "reviewed-2627-a38c687b3bd92bda",
