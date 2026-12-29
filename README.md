@@ -19,15 +19,15 @@ Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
 Read [GOLDEN-GATE.md](GOLDEN-GATE.md) for the source and pool-compatibility
 policy. The build uses Debian and selected upstream package repositories.
 
-## 26.3 candidate
+## 26.3.1 candidate
 
-26.3 combines Backblaze B2 Cloud Backup integration and safer restic dry runs
+26.3.1 retains the 26.3 Backblaze B2 Cloud Backup integration and safer restic dry runs
 with the Linux native NFSv4 ACL correction described in
 [issue 20](https://github.com/pi0n00r/genasis/issues/20).
 The ACL integration selects the reviewed TrueNAS OpenZFS 2.4.5 source and
 distinct `2.4.5-1genasis2` packages. The parallel 26.2.10.2 branch contains only
 the ACL source correction and produces no release deliverables.
-Read [the draft release notes](docs/RELEASE-NOTES-26.3.md) and
+Read [the 26.3.1 draft release notes](docs/RELEASE-NOTES-26.3.1.md) and
 [ACL qualification requirements](docs/NATIVE-NFSV4-ACL.md) before building or
 upgrading. Source selection does not claim installed or upgrade acceptance.
 
@@ -67,7 +67,7 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.3 uses the generic x86-64 baseline for portability.** Keep
+**26.3.1 uses the generic x86-64 baseline for portability.** Keep
 `GENASIS_CPU_PROFILE` unset in the build environment; the generic commands
 below enforce this with `env -u GENASIS_CPU_PROFILE`.
 Goldmont tuning is available only when explicitly requested; it adds
@@ -123,7 +123,7 @@ sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv 
 
 Build on an isolated host with enough additional space for the source checkouts
 and package cache. The current build version defaults to
-`26.3-GoldenGate`. This source candidate is not an accepted binary release.
+`26.3.1-GoldenGate`. This source candidate is not an accepted binary release.
 
 ```sh
 make checkout

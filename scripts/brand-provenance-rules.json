@@ -1,6 +1,38 @@
 {
   "rules": [
     {
+      "id": "reviewed-2631-makefile",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate makefile preserves inherited build paths, source URLs and compatibility names as provenance; the release selects the generic CPU baseline and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/Makefile$",
+      "kind": "^content$",
+      "sha256": "^60dc12c237d7b0b7b7801e695655ed85c233c45f2b4d01f9b0d0da3be4b8abbc$"
+    },
+    {
+      "id": "reviewed-2631-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate manifest preserves inherited build paths, source URLs and compatibility names as provenance; the release selects the generic CPU baseline and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^ddc2a9686d78c0710a6506ceea3c65f7adc447ec628e881637677898a9eb4654$"
+    },
+    {
+      "id": "reviewed-2631-source-lock",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate source-lock preserves inherited build paths, source URLs and compatibility names as provenance; the release selects the generic CPU baseline and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^aed2e56d1be053165bbf6d531d09fd78551453fa047fddc597acd2dd71c96cca$"
+    },
+    {
+      "id": "reviewed-2631-readme",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate readme preserves inherited build paths, source URLs and compatibility names as provenance; the release selects the generic CPU baseline and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/README\\.md$",
+      "kind": "^content$",
+      "sha256": "^874ddee91bb4d62c3832edd636c2a91a4734723b9bffbbda092987cfeff97ba8$"
+    },
+    {
       "id": "reviewed-263-pseudo-service-manifest",
       "classification": "upstream_dependency",
       "rationale": "Exact release manifest selects the reviewed pseudo-service startup correction. Inherited source repositories and package names are required build provenance, not product presentation.",
