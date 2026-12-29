@@ -21,21 +21,11 @@ from scale_build.utils.paths import CHROOT_BASEDIR, RELEASE_DIR, UPDATE_DIR
 
 from .bootstrap import umount_chroot_basedir
 from .manifest import build_manifest, build_release_manifest, get_version, update_file_path, update_file_checksum_path
-from .nextcloud34_host import stage as stage_nextcloud34_host
 from .mtree import generate_mtree
 from .utils import run_in_chroot
 
 
 logger = logging.getLogger(__name__)
-
-
-def stage_requested_nextcloud34_host(chroot_root):
-    bundle_path = os.environ.get('GENASIS_NC34_HOST_BUNDLE')
-    if bundle_path is None:
-        return False
-    # An explicitly supplied value must be checked, including an empty one.
-    stage_nextcloud34_host(chroot_root, bundle_path)
-    return True
 
 
 def build_rootfs_image():
@@ -139,9 +129,6 @@ def install_rootfs_packages_impl():
 
     # Do any pruning of rootfs
     clean_rootfs()
-
-    # NC34 host source is an explicit optional input, not an OS build dependency.
-    stage_requested_nextcloud34_host(CHROOT_BASEDIR)
 
     build_extensions()
 

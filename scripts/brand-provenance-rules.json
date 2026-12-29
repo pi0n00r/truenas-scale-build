@@ -316,10 +316,10 @@
     {
       "id": "reviewed-263-readme",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.3 source document preserves the upstream baseline and non-affiliation notice while describing the candidate B2/native ACL scope, generic CPU default and unchanged stable NC34 bundle; inherited names remain attribution and build provenance.",
+      "rationale": "Exact reviewed source README preserves the upstream baseline and non-affiliation notice while describing B2/native ACL scope, generic CPU behaviour and a generic catalog; inherited names remain attribution and build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^49e18fe4426166dfc48c239838cb4ec58d9fed1b78415d3e392618acbb193e02$"
+      "sha256": "^4db816ca5e80222054b5dc26697c5bf950da640ec565becddca9626f72b03a57$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
@@ -8803,132 +8803,6 @@
       "kind": "^content$",
       "sha256": "^5863453cba10171b2a5f63e32197394c6b4e197b816352930cc038889519730b$",
       "token": "^(?:truenasINCUS_INSECURE_TLSMigrating)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-046",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/MANIFEST\\.sha256$",
-      "kind": "^content$",
-      "sha256": "^f8833fdde736f49aa3eedfa7f606de3b9b7fe99e0a3949cd395618be9438ad08$",
-      "token": "^(?:truenas_client\\.py)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-047",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/app\\-packages\\.lock\\.yaml$",
-      "kind": "^content$",
-      "sha256": "^3d27e358fb29058fa7270a38639bcd964bd43c7cd8342e3cab8ee2a9209b0f9d$",
-      "token": "^(?:truenas)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-048",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/deployment\\.lock\\.yaml$",
-      "kind": "^content$",
-      "sha256": "^e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2$",
-      "token": "^(?:truenas)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-049",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/app\\.yaml$",
-      "kind": "^content$",
-      "sha256": "^67695b9d8b5a7ce68c7b93cb92bccd6ce90872e8d79e15da3b3cc8dc9fed0781$",
-      "token": "^(?:media\\.sys\\.truenas\\.net|truenas)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-050",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/ix_values\\.yaml$",
-      "kind": "^content$",
-      "sha256": "^2690d8426600cad70c6e83d802273bd166a2ceeab057a559ee57ec86d5e8e225$",
-      "token": "^(?:truenas)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-051",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/questions\\.yaml$",
-      "kind": "^content$",
-      "sha256": "^95b316c5f3320a6358eb00b63340804af65578ce4a7f1eaa3967c7b9ae731828$",
-      "token": "^(?:truenas)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-052",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/deps_cron\\.py$",
-      "kind": "^content$",
-      "sha256": "^ad8536db8d72a08bc5fba6c968d7703bc39483b039306c12f2816b32701a37eb$",
-      "token": "^(?:ixsystems|truenas)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-053",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/docker_client\\.py$",
-      "kind": "^content$",
-      "sha256": "^c83cf3b5ce27fb879625a0185fb17a668095592cb67d70837625b1488dda6ff2$",
-      "token": "^(?:TrueNAS)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-054",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/networks\\.py$",
-      "kind": "^content$",
-      "sha256": "^5514acd0bc3b267f81da02ad2de1fcc0fdd8f04ade18e3c89eebc539d78a67ca$",
-      "token": "^(?:TrueNAS)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-055",
-      "classification": "upstream_dependency",
-      "rationale": "Known exact immutable stable NC34 chart 1.2.8 library bytes include a rendered upstream Bug Reports URL in installed app notes (independent installed app readback), conditional enterprise tracker and upstream product wording. This is an explicit old-package exception pending a versioned chart support-link correction, not a claim these strings are invisible or a geNASis appliance brand. Do not change the embedded package or ISO bytes.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/notes\\.py$",
-      "kind": "^content$",
-      "sha256": "^2bd65b31c7c6bc9ff817ee94cc583c07312332b3671b8d5b7ec330ef73522396$",
-      "token": "^(?:TrueNAS|ixsystems\\.atlassian\\.net|truenas|truenas_api_access)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-056",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/ports\\.py$",
-      "kind": "^content$",
-      "sha256": "^2b1618355d33932d5e73783c426bdaead9cb362427a2d5cafde6977437d1bc16$",
-      "token": "^(?:TrueNAS)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-057",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/truenas_client\\.py$",
-      "kind": "^path$",
-      "match": "^truenas$",
-      "segment": "^truenas_client\\.py$"
-    },
-    {
-      "id": "reviewed-263-oldiso-058",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/truenas_client\\.py$",
-      "kind": "^content$",
-      "sha256": "^4f1facfd985a536504b4038b68106d0eaf4001c6202a50d4388b56ad8e11e2f7$",
-      "token": "^(?:TrueNAS|non\\-TrueNAS)$"
-    },
-    {
-      "id": "reviewed-263-oldiso-059",
-      "classification": "upstream_dependency",
-      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
-      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/validations\\.py$",
-      "kind": "^content$",
-      "sha256": "^2d4823dd163faeea5bf568c2960c96b2dcf0ab1e80dc7e1e5c479576540453c9$",
-      "token": "^(?:TrueNAS|truenas)$"
     },
     {
       "id": "reviewed-263-oldiso-060",

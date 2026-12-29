@@ -97,7 +97,7 @@ For a separately requested tuned build, pass the same explicit profile at each s
 
 ```sh
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_NC34_HOST_BUNDLE GENASIS_CPU_PROFILE=x86-64-v3 \
+sudo env GENASIS_CPU_PROFILE=x86-64-v3 \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
   make update
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
@@ -130,7 +130,7 @@ make checkout
 make verify_fork_payload
 make verify_source_revisions
 sudo env -u GENASIS_CPU_PROFILE PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_CPU_PROFILE -u GENASIS_NC34_HOST_BUNDLE \
+sudo env -u GENASIS_CPU_PROFILE \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
   make update
 sudo env -u GENASIS_CPU_PROFILE make iso
@@ -145,32 +145,17 @@ only when they match `conf/fork-source-lock.toml`. The single-package setting
 limits memory use on a 20 GB builder.
 
 
-### Nextcloud 34 host source for 26.3
+### Nextcloud 34 catalog package
 
-This successor source permits an ordinary geNASis update/ISO build with
-`GENASIS_NC34_HOST_BUNDLE` unset. NC34 is a separately selected catalog
-package. Its ExApp image can change independently; host source needs a
-separately qualified delivery path. An explicitly supplied bundle still
-passes the exact historical hash and member checks below, and a bad value
-fails the build. The published
-26.3 artifacts and their original input receipts are unchanged.
-
-The 26.3 recipe retains `GENASIS_NC34_HOST_BUNDLE` pointing to the
-exact `genasis-nextcloud34-host-1.2.8-source.tar` from private
-`bajaj/genasis-nextcloud34` commit `8c76d6423c133a3a7266fd4140a9fd4d2b1f7b5e`.
-The rootfs build checks SHA-256
-`adb844b119bd0e826ff3930785eae46c68b85045cc8ca06455a338a79c679d09`,
-every internal member checksum, and deployment lock SHA-256
-`e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2`
-before installing the inert source under
-`/usr/share/genasis/nextcloud34/1.2.8`. No lifecycle hook is enabled by
-this staging step. The operator can select the published `stable` train and its distinct
-`genasis-nextcloud34` package (chart 1.2.8, Nextcloud 34.0.7) in the geNASis
-Apps catalog. This is an explicit selection; the installer's Optimize for
-Nextcloud marker stays passive and does not install, start, or upgrade an app.
-An existing custom `nextcloud` instance must be migrated under a separate
-backup and disposable-rollback contract before an operator invokes catalog
-installation with that same name. Catalog selection alone never replaces it.
-This bundle staging does not enable an automatic lifecycle hook or direct
-upgrade apply. Installed catalog, OCR input validation, runtime reconciliation,
-and same-name migration remain separate acceptance gates.
+The geNASis image build contains the generic Apps catalog service. It does
+not take an NC34 host bundle as an input or install app-specific host source.
+An operator may separately select the published `stable` train's
+`genasis-nextcloud34` package through Apps. The installer's Optimize for
+Nextcloud marker does not install, start, or upgrade an app. Its separate
+one-time suggestion opens the current catalog listing for review, with the
+eligible package version supplied by the catalog at selection time.
+An existing custom `nextcloud` instance needs its own reviewed migration and
+rollback before replacement; catalog selection alone does not replace it.
+The NC34 host helper and Context Agent image are versioned and qualified in
+the NC34 product lane, independently of geNASis ISO and updater builds.
+Published 26.3 artifact bytes and their historical build receipts are unchanged.
