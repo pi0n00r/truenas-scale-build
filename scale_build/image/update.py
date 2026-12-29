@@ -29,6 +29,15 @@ from .utils import run_in_chroot
 logger = logging.getLogger(__name__)
 
 
+def stage_requested_nextcloud34_host(chroot_root):
+    bundle_path = os.environ.get('GENASIS_NC34_HOST_BUNDLE')
+    if bundle_path is None:
+        return False
+    # An explicitly supplied value must be checked, including an empty one.
+    stage_nextcloud34_host(chroot_root, bundle_path)
+    return True
+
+
 def build_rootfs_image():
     for f in glob.glob(os.path.join('./tmp/release', '*.update*')):
         os.unlink(f)
@@ -131,11 +140,8 @@ def install_rootfs_packages_impl():
     # Do any pruning of rootfs
     clean_rootfs()
 
-    # Source is present for later qualification; no app lifecycle hook is enabled.
-    bundle_path = os.environ.get('GENASIS_NC34_HOST_BUNDLE')
-    if not bundle_path:
-        raise RuntimeError('GENASIS_NC34_HOST_BUNDLE is required for this candidate image')
-    stage_nextcloud34_host(CHROOT_BASEDIR, bundle_path)
+    # NC34 host source is an explicit optional input, not an OS build dependency.
+    stage_requested_nextcloud34_host(CHROOT_BASEDIR)
 
     build_extensions()
 

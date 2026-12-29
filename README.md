@@ -97,9 +97,8 @@ For a separately requested tuned build, pass the same explicit profile at each s
 
 ```sh
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 \
+sudo env -u GENASIS_NC34_HOST_BUNDLE GENASIS_CPU_PROFILE=x86-64-v3 \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
-  GENASIS_NC34_HOST_BUNDLE=/path/to/genasis-nextcloud34-host-1.2.8-source.tar \
   make update
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
 ```
@@ -131,9 +130,8 @@ make checkout
 make verify_fork_payload
 make verify_source_revisions
 sudo env -u GENASIS_CPU_PROFILE PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_CPU_PROFILE \
+sudo env -u GENASIS_CPU_PROFILE -u GENASIS_NC34_HOST_BUNDLE \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
-  GENASIS_NC34_HOST_BUNDLE=/path/to/genasis-nextcloud34-host-1.2.8-source.tar \
   make update
 sudo env -u GENASIS_CPU_PROFILE make iso
 ```
@@ -148,6 +146,14 @@ limits memory use on a 20 GB builder.
 
 
 ### Nextcloud 34 host source for 26.3
+
+This successor source permits an ordinary geNASis update/ISO build with
+`GENASIS_NC34_HOST_BUNDLE` unset. NC34 is a separately selected catalog
+package. Its ExApp image can change independently; host source needs a
+separately qualified delivery path. An explicitly supplied bundle still
+passes the exact historical hash and member checks below, and a bad value
+fails the build. The published
+26.3 artifacts and their original input receipts are unchanged.
 
 The 26.3 recipe retains `GENASIS_NC34_HOST_BUNDLE` pointing to the
 exact `genasis-nextcloud34-host-1.2.8-source.tar` from private

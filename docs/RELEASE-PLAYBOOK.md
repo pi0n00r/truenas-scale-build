@@ -34,10 +34,11 @@ Unknown status means inspect; it does not mean restart or clean.
   Record its identifier and rollback procedure. A backup is not a snapshot.
 - Record explicit NVIDIA input directory and hashes. Confirm it exists and
   contains the inputs consumed by the selected recipe before update assembly.
-- For 26.3, stage the exact `genasis-nextcloud34-host-1.2.8-source.tar` and
-  record its absolute path as `GENASIS_NC34_HOST_BUNDLE`. Verify its archive,
-  internal-member and deployment-lock hashes against the selected recipe's
-  `scale_build/image/nextcloud34_host.py` before update assembly.
+- For a successor image, leave `GENASIS_NC34_HOST_BUNDLE` unset unless
+  intentionally including the historical 26.3 NC34 host source. If supplied,
+  record its absolute path and verify its archive, internal-member and lock
+  hashes against `scale_build/image/nextcloud34_host.py` before assembly.
+  Published 26.3 run receipts retain their original exact input.
 - For the generic release, keep `GENASIS_CPU_PROFILE` unset and use
   `sudo env -u GENASIS_CPU_PROFILE` at each privileged build stage.
 - Preserve dependency inputs, package sources, licences, build scripts and
@@ -54,8 +55,9 @@ Relevant existing targets/scripts:
 These names describe existing checks, not proof that every requirement is
 automated. Record manual evidence where no executable check exists.
 
-Run the exact host-bundle verifier on the isolated builder before assembly;
-this stages only inert source in a temporary directory, then removes it:
+When intentionally including the historical host bundle, run its exact
+verifier on the isolated builder before assembly; this stages only inert
+source in a temporary directory, then removes it:
 
 ```sh
 GENASIS_NC34_HOST_BUNDLE=/path/to/genasis-nextcloud34-host-1.2.8-source.tar python3 - <<'PY'
@@ -89,10 +91,10 @@ name and version with `/etc/version`; package presence alone is insufficient.
    Run the package-content contract gate before assembling an update or ISO;
    source revision checks alone do not establish what cached packages contain.
 2. Snapshot known-good package output before assembly or risky probes.
-3. Supply both `GENASIS_NVIDIA_INPUT_DIR` and `GENASIS_NC34_HOST_BUNDLE`
-   explicitly in the privileged update invocation, as shown in the README;
-   sudo may remove inherited environment variables. A successful unprivileged
-   preflight does not supply those variables to a later privileged command.
+3. Supply `GENASIS_NVIDIA_INPUT_DIR` explicitly in the privileged update
+   invocation. Supply `GENASIS_NC34_HOST_BUNDLE` only when intentionally
+   staging the historical host source; sudo may remove inherited variables.
+   A successful unprivileged preflight does not supply a variable later.
 4. Run update assembly, then ISO assembly. Record each terminal exit status.
    Inspect immediately after launch and during progress; do not launch and forget.
 5. An ISO command can create an image and then fail its audit. Distinguish
