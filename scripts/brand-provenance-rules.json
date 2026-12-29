@@ -1,6 +1,75 @@
 {
   "rules": [
     {
+      "id": "reviewed-2631-final-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 manifest retains upstream source URLs and compatibility names needed to reproduce the appliance; current geNASis catalog selection is separately resolved at runtime.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^da9afd0d80018024f6b15e4de225e98586cf9d3a469f94bbeadf3ac44a8be3ff$"
+    },
+    {
+      "id": "reviewed-2631-final-source-lock",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 lock records upstream source and path identities for reproducible provenance; its WebUI and middleware commits are the selected generic catalog offer sources.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^f2473a4577b01f10d9c7e976c1bc42eec110eedcf6163bf1e86252a293de2c02$"
+    },
+    {
+      "id": "reviewed-2631-generic-update-builder",
+      "classification": "upstream_dependency",
+      "rationale": "Exact update builder removes optional NC34 host-bundle staging. Remaining inherited TrueNAS package and compatibility names are build provenance, not appliance branding.",
+      "path": "^recipe/scale_build/image/update\\.py$",
+      "kind": "^content$",
+      "sha256": "^aa4624af289842b37b4068098bdce4499ceccce7572ce3c0a3962387afb61b27$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-1",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TrueNasVersionsMismatch\\ =\\ 'TrueNASVersionsMismatch',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandConnectionPending\\ =\\ 'TruecommandConnectionPending',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-3",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandConnectionDisabled\\ =\\ 'TruecommandConnectionDisabled',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-4",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandContainerHealth\\ =\\ 'TruecommandContainerHealth',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-5",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandConnectionHealth\\ =\\ 'TruecommandConnectionHealth',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
       "id": "reviewed-2631-makefile",
       "classification": "upstream_dependency",
       "rationale": "Exact 26.3.1 candidate makefile preserves inherited build paths, source URLs and compatibility names as provenance; the release selects the generic CPU baseline and catalog-resolved Nextcloud review without an embedded app bundle.",
