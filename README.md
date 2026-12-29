@@ -19,6 +19,16 @@ Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
 Read [GOLDEN-GATE.md](GOLDEN-GATE.md) for the source and pool-compatibility
 policy. The build uses Debian and selected upstream package repositories.
 
+## 26.2.10.2 source correction
+
+26.2.10.2 is a source-only correction for the Linux native NFSv4 ACL omission
+described in [issue 20](https://github.com/pi0n00r/genasis/issues/20).
+It selects the reviewed TrueNAS OpenZFS 2.4.5 integration and distinct
+`2.4.5-1genasis1` packages. No packages, update image, ISO, or other release
+deliverables are produced for this branch; 26.3 is the build and release target.
+Read [the ACL qualification requirements](docs/NATIVE-NFSV4-ACL.md) before
+building or upgrading a release that incorporates this source correction.
+
 The NVIDIA extension uses the 580.173.02 driver and open kernel modules.
 Set GENASIS_NVIDIA_INPUT_DIR to the archived, checksum-verified input
 directory when building an update. Keep the distributor's license and notices
@@ -108,7 +118,7 @@ sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv 
 
 Build on an isolated host with enough additional space for the source checkouts
 and package cache. The current build version defaults to
-`26.2.10.1-GoldenGate`.
+`26.2.10.2-GoldenGate`; this source-only branch is not a binary release.
 
 ```sh
 make checkout
