@@ -1151,10 +1151,11 @@ commit = "7f59ecdc77d358c675b01b832fed46870359e123"
 version = "03.00.00.0468-1"
 
 [openzfs]
-repo = "https://github.com/openzfs/zfs"
-branch = "443d76f01410fe4e9365039b6950292a6a1d6119"
-commit = "443d76f01410fe4e9365039b6950292a6a1d6119"
+repo = "https://github.com/truenas/zfs"
+branch = "2cd526551707770b70004f3c96f011c24c532b21"
+commit = "2cd526551707770b70004f3c96f011c24c532b21"
 version = "2.4.5"
+debian_version = "2.4.5-1genasis1"
 
 [midcli]
 repo = "https://github.com/pi0n00r/genasis-midcli"

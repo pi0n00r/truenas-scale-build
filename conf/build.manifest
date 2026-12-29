@@ -393,6 +393,7 @@ sources:
     - "./scripts/kconfig/merge_config.sh .config scripts/package/truenas/truenas.config"
     - "./scripts/kconfig/merge_config.sh .config scripts/package/truenas/tn-production.config"
     - "make syncconfig"
+    - "grep -qx CONFIG_TRUENAS=y .config"
     - "make archprepare"
     - "./scripts/package/mkdebian"
   buildcmd:
@@ -414,6 +415,7 @@ sources:
         - "./scripts/kconfig/merge_config.sh .config scripts/package/truenas/truenas.config"
         - "./scripts/kconfig/merge_config.sh .config scripts/package/truenas/tn-debug.config"
         - "make syncconfig"
+        - "grep -qx CONFIG_TRUENAS=y .config"
         - "make archprepare"
         - "./scripts/package/mkdebian"
       buildcmd:
@@ -423,9 +425,9 @@ sources:
   repo: https://github.com/truenas/nfs4xdr-acl-tools
   branch: c03960eaa743354243cbdfc3da703e339afd2504
 - name: openzfs
-  repo: https://github.com/openzfs/zfs
+  repo: https://github.com/truenas/zfs
   batch_priority: 0
-  branch: 443d76f01410fe4e9365039b6950292a6a1d6119
+  branch: 2cd526551707770b70004f3c96f011c24c532b21
   env:
     KVERS: "$(shell apt info linux-headers-truenas-production-amd64 | awk '/Source:/ { print $$2}' | sed 's/linux-//')"
     KSRC: "/usr/src/linux-headers-truenas-production-amd64"
@@ -433,9 +435,9 @@ sources:
   predepscmd:
     - "cp -r contrib/debian debian"
     - "sed -i 's/libtool,/libtool, linux-image-truenas-production-amd64, linux-headers-truenas-production-amd64,/' debian/control"
-    - "sed -i 's/^Provides: openzfsutils$/Provides: openzfsutils, openzfs/' debian/control"
   deps_path: contrib/debian
   prebuildcmd:
+    - "sed -i '1s/(@VERSION@-1)/(2.4.5-1genasis1)/' contrib/debian/changelog.in"
     - "sh autogen.sh"
     - "./configure"
     - "cp contrib/debian/changelog debian/changelog"
@@ -461,6 +463,7 @@ sources:
         - "sed -i 's/libtool,/libtool, linux-image-truenas-debug-amd64, linux-headers-truenas-debug-amd64,/' debian/control"
       deps_path: contrib/debian
       prebuildcmd:
+        - "sed -i '1s/(@VERSION@-1)/(2.4.5-1genasis1)/' contrib/debian/changelog.in"
         - "sh autogen.sh"
         - "./configure"
         - "cp contrib/debian/changelog debian/changelog"
