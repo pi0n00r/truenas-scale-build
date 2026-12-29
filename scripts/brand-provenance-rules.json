@@ -1,6 +1,23 @@
 {
   "rules": [
     {
+      "id": "reviewed-263-admin-home-packaging-test-path",
+      "classification": "upstream_dependency",
+      "rationale": "Exact selected-source regression-test filename identifies the inherited package ownership contract, not appliance display branding. Reviewed test content SHA256 fdd3a94fdca093c2756dcdf0def9d302788aab493949bfb6d712d8d66ced0a69; PATH inventory carries the exact path, matched token and segment rather than a file hash.",
+      "path": "^truenas/tests/unit/test_truenas_files_packaging\\.py$",
+      "kind": "^path$",
+      "match": "^truenas$",
+      "segment": "^truenas_files_packaging\\.py$"
+    },
+    {
+      "id": "reviewed-263-pool-property-source-revisions",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source-revision checker maps the bounded pool-property binding fork to its upstream repository for ancestry verification; repository and component identifiers are required source provenance, not appliance display branding.",
+      "path": "^recipe/scripts/check\\-source\\-revisions\\.py$",
+      "kind": "^content$",
+      "sha256": "^5bfa81774586a48eb0763fc86841fbcfef7058e370534969bf1e4049825fd938$"
+    },
+    {
       "id": "reviewed-263-explicit-debian-version-0",
       "classification": "upstream_dependency",
       "rationale": "Exact reviewed package-version correction preserves inherited package identifiers, source provenance, distribution and changelog labels; these are build compatibility metadata and regression-test expectations, not appliance display branding.",
@@ -38,7 +55,7 @@
       "rationale": "Exact source preflight verifies the effective OpenZFS utilities aliases and library ABI after reviewed metadata preparation; inherited component paths, package names and API identifiers remain required integration checks rather than appliance branding.",
       "path": "^recipe/scripts/verify\\-fork\\-payload\\.py$",
       "kind": "^content$",
-      "sha256": "^5e88fc4a6b03b5e2934f87d84e477b52fc5682e6305df4af59800173f9d08926$"
+      "sha256": "^1748a7771ec1dd3ce5e55b3c6be0964b32a1d19cac17b7e8f36949309c71b029$"
     },
     {
       "id": "reviewed-263-makefile",
@@ -51,34 +68,34 @@
     {
       "id": "reviewed-263-manifest",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance.",
+      "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance. The bounded Python binding backport preserves the selected downstream pool-property ABI.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^7ec1af56467661632cb4a8d98cfcfb486dcef7cc64734028a95dcf25360c8c2b$"
+      "sha256": "^510573f08e799fd8521d3b829ee7814a54b4d2836caefbd939a6e8708dd434cf$"
     },
     {
       "id": "reviewed-263-lock",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.3 candidate source lock binds reviewed B2/restic middleware and B2-first WebUI baseline-diff paths plus native ACL integration while preserving other selected sources; inherited repository and source-path names are provenance, not appliance branding.",
+      "rationale": "Exact 26.3 candidate source lock binds reviewed B2/restic middleware and B2-first WebUI baseline-diff paths plus native ACL integration while preserving other selected sources; inherited repository and source-path names are provenance, not appliance branding. The Python binding lock records the exact upstream baseline and two reviewed backport paths.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^9d50c702ebed39b27bd16a5f39b6fddfd7c42a2bbb3aa18ae9b6ce5d3695ba87$"
+      "sha256": "^69fcab616121f94bb9b402824105ed02725c790e0f0ce1835c7b599889a79ee7$"
     },
     {
       "id": "reviewed-263-native-acl-contract",
       "classification": "upstream_dependency",
-      "rationale": "Exact native ACL source guard checks the downstream source repositories, CONFIG_TRUENAS and kernel configuration paths; these identifiers enforce integration compatibility and are not display branding.",
+      "rationale": "Exact native ACL source guard checks the downstream source repositories, CONFIG_TRUENAS and kernel configuration paths; these identifiers enforce integration compatibility and are not display branding. Complete ordered pool-property symbols, values, public names and the terminal assertion are required binding compatibility checks.",
       "path": "^recipe/scripts/check\\-native\\-acl\\-contract\\.py$",
       "kind": "^content$",
-      "sha256": "^e70c22d1271142cba8a8c74aa774aba0bdc69d95a6279c5a52c1c55610d6b5cc$"
+      "sha256": "^0b3692e431db18224c7e05838c6aa437f19a04fab06d2c3966a02f3b896cf5d4$"
     },
     {
       "id": "reviewed-263-native-acl-contract-tests",
       "classification": "upstream_dependency",
-      "rationale": "Exact native ACL regression tests use upstream branch and kernel configuration identifiers in test fixtures and rejection assertions; no appliance branding is introduced.",
+      "rationale": "Exact native ACL regression tests use upstream branch and kernel configuration identifiers in test fixtures and rejection assertions; no appliance branding is introduced. Negative fixtures reject incomplete, reordered or renamed pool-property tables and suppressed completeness assertions.",
       "path": "^recipe/scale_build/tests/unit/test_native_acl_contract\\.py$",
       "kind": "^content$",
-      "sha256": "^f3f4074bea6b16a20f60ec6f2cf95bd2bbe2d013aa7f6ac6c58712452014a707$"
+      "sha256": "^7c887ec0c8db829f4729fd66158f4b99933ce655ea43e92eb3cd8eac38c7df2a$"
     },
     {
       "id": "reviewed-263-native-acl-qualification",

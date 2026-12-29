@@ -63,6 +63,7 @@ def check_recipe(manifest, lock):
     sources = {source['name']: source for source in manifest['sources']}
     for name, repo in (
         ('openzfs', 'https://github.com/truenas/zfs'),
+        ('truenas_pylibzfs', 'https://github.com/pi0n00r/truenas_pylibzfs'),
         ('kernel', 'https://github.com/truenas/linux'),
         ('nfs4xdr_acl_tools', 'https://github.com/truenas/nfs4xdr-acl-tools'),
     ):
@@ -73,6 +74,15 @@ def check_recipe(manifest, lock):
             and re.fullmatch(r'[0-9a-f]{40}', source['branch']),
             f'{name}: manifest and source lock must select the same exact commit',
         )
+
+    binding = lock['truenas_pylibzfs']
+    require(
+        binding.get('baseline_commit') == 'c078ae2f212a801fc26cda3fb26047c991a6c668'
+        and binding.get('modified_paths') == [
+            'src/truenas_pylibzfs_enums.h', 'tests/test_zpool_property_enum.py',
+        ],
+        'Python binding must retain the bounded pool-property backport',
+    )
 
     kernel = sources['kernel']
     for package in (kernel, *kernel['subpackages']):
@@ -105,6 +115,66 @@ def check_recipe(manifest, lock):
 
     packages = {package['name'] for package in manifest['base-packages']}
     require('nfs4xdr-acl-tools' in packages, 'native ACL tools must be installed')
+
+
+def check_binding_pool_properties(binding_header, zfs_header):
+    binding_header = re.sub(r'/\*.*?\*/|//[^\n]*', '', binding_header, flags=re.S)
+    zfs_header = re.sub(r'/\*.*?\*/|//[^\n]*', '', zfs_header, flags=re.S)
+    enumeration = re.search(r'typedef\s+enum\s*\{([^}]+)\}\s*zpool_prop_t\s*;', zfs_header, re.S)
+    require(enumeration is not None, 'OpenZFS pool property enum is missing')
+    properties = []
+    value = -1
+    for declaration in enumeration[1].split(','):
+        if not declaration.strip():
+            continue
+        member = re.fullmatch(
+            r'\s*(ZPOOL_PROP_[A-Z0-9_]+|ZPOOL_NUM_PROPS)(?:\s*=\s*(-?(?:0[xX][0-9a-fA-F]+|[0-9]+)))?\s*',
+            declaration,
+        )
+        require(member is not None, 'OpenZFS pool property declaration is unsupported')
+        value = int(member[2], 0) if member[2] is not None else value + 1
+        properties.append((member[1], value))
+    require(
+        properties and properties[0] == ('ZPOOL_PROP_INVAL', -1)
+        and properties[-1] == ('ZPOOL_NUM_PROPS', len(properties) - 2)
+        and [value for symbol, value in properties] == list(range(-1, len(properties) - 1)),
+        'OpenZFS pool property values must form the complete ordered enum',
+    )
+    properties = properties[:-1]
+    symbols = [symbol for symbol, value in properties]
+    require(len(set(symbols)) == len(symbols), 'OpenZFS pool property symbols must be unique')
+    table = re.search(r'zpool_prop_table\[\]\s*=\s*\{(.*?)\n\};', binding_header, re.S)
+    require(table is not None, 'Python binding pool property table is missing')
+    entry_pattern = r'\{\s*(ZPOOL_PROP_[A-Z0-9_]+)\s*,\s*"([A-Z0-9_]+)"\s*\}'
+    entries = re.findall(entry_pattern, table[1])
+    require(not re.sub(entry_pattern, '', table[1]).strip(' \t\r\n,'),
+            'Python binding pool property table has an unsupported entry')
+    require([symbol for symbol, name in entries] == symbols,
+            'Python binding pool property symbols must match the complete ordered OpenZFS enum')
+    expected_names = []
+    for symbol in symbols:
+        name = symbol.removeprefix('ZPOOL_PROP_')
+        allocation = re.fullmatch(
+            r'(NORMAL|SPECIAL|DEDUP|LOG|ELOG|SELOG)_'
+            r'(SIZE|CAPACITY|FREE|ALLOCATED|AVAILABLE|USABLE|USED|EXPANDSZ|FRAGMENTATION)',
+            name,
+        )
+        if allocation:
+            allocation_class = 'SPECIAL_ELOG' if allocation[1] == 'SELOG' else allocation[1]
+            property_name = 'EXPANDSIZE' if allocation[2] == 'EXPANDSZ' else allocation[2]
+            name = f'CLASS_{allocation_class}_{property_name}'
+        expected_names.append(name)
+    require(
+        [name for symbol, name in entries] == expected_names
+        and len(set(expected_names)) == len(expected_names),
+        'Python binding pool property public names differ from the upstream API',
+    )
+    terminal = re.search(
+        r'_Static_assert\s*\(\s*ZPOOL_NUM_PROPS\s*-\s*1\s*==\s*(ZPOOL_PROP_[A-Z0-9_]+)\s*\)\s*;',
+        binding_header,
+    )
+    require(terminal is not None and terminal[1] == symbols[-1],
+            'Python binding pool property completeness assertion is missing or stale')
 
 
 def check_sources(source_root, version):
@@ -146,6 +216,10 @@ def check_sources(source_root, version):
     tools = read('nfs4xdr_acl_tools', 'include/libacl_nfs4.h')
     require(re.search(r'#define\s+SYSTEM_XATTR\s+"system\.nfs4_acl_xdr"', tools),
             'ACL tools must use the native system.nfs4_acl_xdr interface')
+    check_binding_pool_properties(
+        read('truenas_pylibzfs', 'src/truenas_pylibzfs_enums.h'),
+        read('openzfs', 'include/sys/fs/zfs.h'),
+    )
 
 
 def check_package_records(records, lock):

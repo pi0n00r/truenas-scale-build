@@ -496,8 +496,8 @@ sources:
   repo: https://github.com/truenas/truenas_pynetif
   branch: 76a30b016b1e74eea944f44857e1e88e639471e3
 - name: truenas_pylibzfs
-  repo: https://github.com/truenas/truenas_pylibzfs
-  branch: c078ae2f212a801fc26cda3fb26047c991a6c668
+  repo: https://github.com/pi0n00r/truenas_pylibzfs
+  branch: 6a8e5b8d44faf2e733375aa5c90707f3d465a027
   predepscmd:
     - "sed -i -e 's/libnvpair3,/openzfs-libnvpair3,/' -e 's/libuutil3,/openzfs-libuutil3,/' -e 's/libzfs6,/openzfs-libzfs7,/' -e 's/libzfs6-devel,/openzfs-libzfs-dev,/' debian/control"
   explicit_deps:

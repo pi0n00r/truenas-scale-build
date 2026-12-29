@@ -87,6 +87,7 @@ installer = check_commit('truenas_installer')
 check_commit('midcli')
 check_commit('zettarepl')
 check_commit('nfs4xdr_acl_tools')
+check_commit('truenas_pylibzfs')
 spdk = check_commit('truenas_spdk')
 if 'dh_installsystemd --no-enable --no-start' not in (spdk / 'debian/rules').read_text():
     raise SystemExit('SPDK package starts unconfigured NVMe-oF service by default')

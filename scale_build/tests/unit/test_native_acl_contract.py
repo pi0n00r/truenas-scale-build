@@ -1,3 +1,4 @@
+import ast
 import importlib.util
 import copy
 import subprocess
@@ -58,6 +59,93 @@ class NativeACLContractTest(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, 'explicit final Debian revision'):
                         contract.check_recipe(self.manifest, self.lock)
             package['debian_version'] = original
+
+    def test_binding_fork_scope_and_source_verification_are_required(self):
+        binding = self.lock['truenas_pylibzfs']
+        for key, value in (
+            ('baseline_commit', '0' * 40),
+            ('modified_paths', ['src/truenas_pylibzfs_enums.h']),
+            ('modified_paths', binding['modified_paths'] + ['unrelated.c']),
+        ):
+            with self.subTest(key=key, value=value):
+                candidate = copy.deepcopy(self.lock)
+                candidate['truenas_pylibzfs'][key] = value
+                with self.assertRaisesRegex(ValueError, 'bounded pool-property backport'):
+                    contract.check_recipe(self.manifest, candidate)
+        revision_source = ast.parse((ROOT / 'scripts/check-source-revisions.py').read_text())
+        upstream = next(
+            ast.literal_eval(node.value) for node in revision_source.body
+            if isinstance(node, ast.Assign) and any(
+                isinstance(target, ast.Name) and target.id == 'FORK_UPSTREAM' for target in node.targets
+            )
+        )
+        self.assertEqual(upstream['truenas_pylibzfs'], 'https://github.com/truenas/truenas_pylibzfs')
+        payload_source = ast.parse((ROOT / 'scripts/verify-fork-payload.py').read_text())
+        self.assertTrue(any(
+            isinstance(node, ast.Expr) and isinstance(node.value, ast.Call)
+            and isinstance(node.value.func, ast.Name) and node.value.func.id == 'check_commit'
+            and node.value.args and isinstance(node.value.args[0], ast.Constant)
+            and node.value.args[0].value == 'truenas_pylibzfs'
+            for node in payload_source.body
+        ))
+
+    def pool_property_sources(self):
+        properties = (
+            ('INVAL', 'INVAL'), ('NAME', 'NAME'), ('DEDUPUSED', 'DEDUPUSED'),
+            ('DEDUPSAVED', 'DEDUPSAVED'), ('NORMAL_SIZE', 'CLASS_NORMAL_SIZE'),
+            ('NORMAL_EXPANDSZ', 'CLASS_NORMAL_EXPANDSIZE'), ('SELOG_SIZE', 'CLASS_SPECIAL_ELOG_SIZE'),
+            ('SELOG_FRAGMENTATION', 'CLASS_SPECIAL_ELOG_FRAGMENTATION'),
+        )
+        zfs_header = 'typedef enum {\n' + ''.join(
+            f'    ZPOOL_PROP_{symbol}' + (' = -1' if symbol == 'INVAL' else '') + ',\n'
+            for symbol, name in properties
+        ) + '    ZPOOL_NUM_PROPS\n} zpool_prop_t;\n'
+        binding_header = 'zpool_prop_table[] = {\n' + ''.join(
+            f'    {{ ZPOOL_PROP_{symbol}, "{name}" }},\n' for symbol, name in properties
+        ) + '};\n_Static_assert(ZPOOL_NUM_PROPS -1 == ZPOOL_PROP_SELOG_FRAGMENTATION);\n'
+        return binding_header, zfs_header
+
+    def test_binding_pool_property_sequence_and_public_names(self):
+        contract.check_binding_pool_properties(*self.pool_property_sources())
+
+    def test_binding_pool_property_regressions_are_rejected(self):
+        binding, header = self.pool_property_sources()
+        changes = (
+            ('    { ZPOOL_PROP_DEDUPUSED, "DEDUPUSED" },\n', '', 'complete ordered'),
+            ('ZPOOL_PROP_NORMAL_SIZE, "CLASS_NORMAL_SIZE"',
+             'ZPOOL_PROP_SELOG_SIZE, "CLASS_NORMAL_SIZE"', 'complete ordered'),
+            ('"CLASS_SPECIAL_ELOG_SIZE"', '"CLASS_SELOG_SIZE"', 'public names'),
+            ('"CLASS_NORMAL_EXPANDSIZE"', '"CLASS_NORMAL_EXPANDSZ"', 'public names'),
+            ('_Static_assert(ZPOOL_NUM_PROPS -1 == ZPOOL_PROP_SELOG_FRAGMENTATION);',
+             '_Static_assert(1);', 'completeness assertion'),
+            ('== ZPOOL_PROP_SELOG_FRAGMENTATION', '== ZPOOL_PROP_SELOG_SIZE', 'completeness assertion'),
+            ('zpool_prop_table[]', 'unrelated_table[]', 'table is missing'),
+            ('zpool_prop_table[] = {', 'zpool_prop_table[] = { { 42, "UNEXPECTED" },',
+             'unsupported entry'),
+            ('_Static_assert(ZPOOL_NUM_PROPS -1 == ZPOOL_PROP_SELOG_FRAGMENTATION);',
+             '/* _Static_assert(ZPOOL_NUM_PROPS -1 == ZPOOL_PROP_SELOG_FRAGMENTATION); */',
+             'completeness assertion'),
+            ('    { ZPOOL_PROP_DEDUPUSED, "DEDUPUSED" },\n    { ZPOOL_PROP_DEDUPSAVED, "DEDUPSAVED" },',
+             '    { ZPOOL_PROP_DEDUPSAVED, "DEDUPSAVED" },\n    { ZPOOL_PROP_DEDUPUSED, "DEDUPUSED" },',
+             'complete ordered'),
+        )
+        for before, after, error in changes:
+            with self.subTest(regression=before):
+                changed = binding.replace(before, after, 1)
+                self.assertNotEqual(changed, binding)
+                with self.assertRaisesRegex(ValueError, error):
+                    contract.check_binding_pool_properties(changed, header)
+        for before, after, error in (
+            ('ZPOOL_NUM_PROPS', 'ZPOOL_PROP_FUTURE,\n    ZPOOL_NUM_PROPS', 'complete ordered'),
+            ('ZPOOL_PROP_NAME,', 'ZPOOL_PROP_NAME = 99,', 'pool property values'),
+            ('ZPOOL_PROP_NAME,', 'ZPOOL_PROP_NAME = unknown,', 'declaration is unsupported'),
+            ('zpool_prop_t;', 'unrelated_type;', 'enum is missing'),
+        ):
+            with self.subTest(header_regression=before):
+                changed = header.replace(before, after, 1)
+                self.assertNotEqual(changed, header)
+                with self.assertRaisesRegex(ValueError, error):
+                    contract.check_binding_pool_properties(binding, changed)
 
     def package_records(self):
         version = self.lock['openzfs']['debian_version']
@@ -214,7 +302,10 @@ class NativeACLContractTest(unittest.TestCase):
                 commands.insert(position, stamp)
 
     def test_selected_sources_require_native_acl_behavior(self):
+        binding_header, zfs_header = self.pool_property_sources()
         files = {
+            'truenas_pylibzfs/src/truenas_pylibzfs_enums.h': binding_header,
+            'openzfs/include/sys/fs/zfs.h': zfs_header,
             'openzfs/META': 'Version:       2.4.5\n',
             'openzfs/module/os/linux/zfs/zfs_vfsops.c': (
                 'case ZFS_ACLTYPE_NFSV4:\n'
@@ -239,6 +330,7 @@ class NativeACLContractTest(unittest.TestCase):
             'nfs4xdr_acl_tools/include/libacl_nfs4.h': '#define SYSTEM_XATTR "system.nfs4_acl_xdr"\n',
         }
         regressions = (
+            ('truenas_pylibzfs/src/truenas_pylibzfs_enums.h', '', 'table is missing'),
             ('openzfs/module/os/linux/zfs/zfs_vfsops.c',
              'case ZFS_ACLTYPE_NFSV4:\ncase ZFS_ACLTYPE_OFF:\n'
              'zfsvfs->z_acl_type = ZFS_ACLTYPE_OFF;\nbreak;\n', 'instead of mapping'),

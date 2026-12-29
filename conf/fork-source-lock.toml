@@ -1069,6 +1069,16 @@ modified_paths = [
   "nfs4xdr_setfacl/nfs4xdr_setfacl.c",
 ]
 
+[truenas_pylibzfs]
+repo = "https://github.com/pi0n00r/truenas_pylibzfs"
+branch = "6a8e5b8d44faf2e733375aa5c90707f3d465a027"
+commit = "6a8e5b8d44faf2e733375aa5c90707f3d465a027"
+baseline_commit = "c078ae2f212a801fc26cda3fb26047c991a6c668"
+modified_paths = [
+  "src/truenas_pylibzfs_enums.h",
+  "tests/test_zpool_property_enum.py",
+]
+
 [py_libzfs]
 repo = "https://github.com/truenas/py-libzfs"
 branch = "9882ea5d43407b3be71621a2988e7cdaaf87aa09"
