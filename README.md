@@ -19,15 +19,17 @@ Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
 Read [GOLDEN-GATE.md](GOLDEN-GATE.md) for the source and pool-compatibility
 policy. The build uses Debian and selected upstream package repositories.
 
-## 26.2.10.2 source correction
+## 26.3 candidate
 
-26.2.10.2 is a source-only correction for the Linux native NFSv4 ACL omission
-described in [issue 20](https://github.com/pi0n00r/genasis/issues/20).
-It selects the reviewed TrueNAS OpenZFS 2.4.5 integration and distinct
-`2.4.5-1genasis1` packages. No packages, update image, ISO, or other release
-deliverables are produced for this branch; 26.3 is the build and release target.
-Read [the ACL qualification requirements](docs/NATIVE-NFSV4-ACL.md) before
-building or upgrading a release that incorporates this source correction.
+26.3 combines Backblaze B2 Cloud Backup integration and safer restic dry runs
+with the Linux native NFSv4 ACL correction described in
+[issue 20](https://github.com/pi0n00r/genasis/issues/20).
+The ACL integration selects the reviewed TrueNAS OpenZFS 2.4.5 source and
+distinct `2.4.5-1genasis1` packages. The parallel 26.2.10.2 branch contains only
+the ACL source correction and produces no release deliverables.
+Read [the draft release notes](docs/RELEASE-NOTES-26.3.md) and
+[ACL qualification requirements](docs/NATIVE-NFSV4-ACL.md) before building or
+upgrading. Source selection does not claim installed or upgrade acceptance.
 
 The NVIDIA extension uses the 580.173.02 driver and open kernel modules.
 Set GENASIS_NVIDIA_INPUT_DIR to the archived, checksum-verified input
@@ -65,8 +67,8 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.2.10.1 has no recipe-level CPU override.** With no profile in the environment or command line, a plain build uses the
-framework's generic x86-64 default. The 26.2.10.1 release artifact uses that generic default for portability.
+**26.3 has no recipe-level CPU override.** With no profile in the environment or command line, a plain build uses the
+framework's generic x86-64 default. The 26.3 release target retains that generic default for portability.
 Goldmont tuning is available only when explicitly requested; it adds
 `-mtune=goldmont` without raising the instruction baseline. The existing
 26.2.9 release remains usable on its supported hardware but lacks this geNASis
@@ -118,7 +120,7 @@ sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv 
 
 Build on an isolated host with enough additional space for the source checkouts
 and package cache. The current build version defaults to
-`26.2.10.2-GoldenGate`; this source-only branch is not a binary release.
+`26.3-GoldenGate`. This source candidate is not an accepted binary release.
 
 ```sh
 make checkout
@@ -138,9 +140,9 @@ only when they match `conf/fork-source-lock.toml`. The single-package setting
 limits memory use on a 20 GB builder.
 
 
-### Nextcloud 34 host source for 26.2.10.1
+### Nextcloud 34 host source for 26.3
 
-The 26.2.10.1 recipe requires `GENASIS_NC34_HOST_BUNDLE` to point to the
+The 26.3 recipe retains `GENASIS_NC34_HOST_BUNDLE` pointing to the
 exact `genasis-nextcloud34-host-1.2.8-source.tar` from private
 `bajaj/genasis-nextcloud34` commit `8c76d6423c133a3a7266fd4140a9fd4d2b1f7b5e`.
 The rootfs build checks SHA-256

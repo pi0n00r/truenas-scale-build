@@ -1,28 +1,60 @@
 {
   "rules": [
     {
-      "id": "reviewed-262101-makefile",
+      "id": "reviewed-263-makefile",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 version and unmodified framework default with explicit profile selection for package, update and ISO stages; inherited package and ISO identifiers are build provenance.",
+      "rationale": "Exact 26.3 version with the framework CPU default unchanged and native ACL source gates before builds; inherited version variables, package names and ISO identifiers remain build provenance.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^9fadecf82a7baa6043c537a2b22e35fb59417b6e00f143cc9551a4416f3d23bb$"
+      "sha256": "^3972e97585177c7ebe76ebf525e302e3650c4a389addac5f94f3367173d55b15$"
     },
     {
-      "id": "reviewed-26210-manifest",
+      "id": "reviewed-263-manifest",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 recipe selects reviewed middleware, installer and WebUI NC34 review-only suggestion plus stable chart 1.2.8 source; inherited compatibility identifiers remain source provenance.",
+      "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^ba4709ba7ecdb9b84c222518111ae71ca62879028f2df7dd995be6f4ad737267$"
+      "sha256": "^7dbe3489eeaa84ac5888bd83dc46dc2e9f3809de3eae9797334e2f4569a3ce48$"
     },
     {
-      "id": "reviewed-26210-lock",
+      "id": "reviewed-263-lock",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 recipe selects reviewed middleware, installer and WebUI NC34 review-only suggestion plus stable chart 1.2.8 source; inherited compatibility identifiers remain source provenance.",
+      "rationale": "Exact 26.3 candidate source lock binds reviewed B2/restic middleware and B2-first WebUI baseline-diff paths plus native ACL integration while preserving other selected sources; inherited repository and source-path names are provenance, not appliance branding.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^a2ae98ec50d203692359cfdd353c7e55dcc15647887624a4e622789abc84e2a8$"
+      "sha256": "^26e314c03a3326b586583ee24c559f0e95a9f114cb5fe013e68da3531ddc30a8$"
+    },
+    {
+      "id": "reviewed-263-native-acl-contract",
+      "classification": "upstream_dependency",
+      "rationale": "Exact native ACL source guard checks the downstream source repositories, CONFIG_TRUENAS and kernel configuration paths; these identifiers enforce integration compatibility and are not display branding.",
+      "path": "^recipe/scripts/check\\-native\\-acl\\-contract\\.py$",
+      "kind": "^content$",
+      "sha256": "^ce1922c0e4ad9a6fd430d81a2c5463accc3b35a95ddfac40216853ca510319d7$"
+    },
+    {
+      "id": "reviewed-263-native-acl-contract-tests",
+      "classification": "upstream_dependency",
+      "rationale": "Exact native ACL regression tests use upstream branch and kernel configuration identifiers in test fixtures and rejection assertions; no appliance branding is introduced.",
+      "path": "^recipe/scale_build/tests/unit/test_native_acl_contract\\.py$",
+      "kind": "^content$",
+      "sha256": "^1ad502d65be0d9dce4c1d700c863cc771d02829f7efd09745c87f039b78b159a$"
+    },
+    {
+      "id": "reviewed-263-native-acl-qualification",
+      "classification": "upstream_dependency",
+      "rationale": "Exact qualification document identifies the selected downstream ZFS, kernel and ACL tools and required kernel configuration; upstream names explain provenance and do not claim affiliation or runtime acceptance.",
+      "path": "^recipe/docs/NATIVE\\-NFSV4\\-ACL\\.md$",
+      "kind": "^content$",
+      "sha256": "^c5376f57a7fa0310d23e9d87cc7feff9d6a530e99ddc65b58060f0664377e938$"
+    },
+    {
+      "id": "reviewed-263-release-notes-draft",
+      "classification": "upstream_dependency",
+      "rationale": "Exact draft release notes identify the selected ZFS repository and required CONFIG_TRUENAS compatibility setting while leaving installed acceptance pending; upstream attribution remains preserved.",
+      "path": "^recipe/docs/RELEASE\\-NOTES\\-26\\.3\\.md$",
+      "kind": "^content$",
+      "sha256": "^1fd74127aa46130eaa4119fb50b176aa2e29eb2dd1340c684a55d01231a5b8fe$"
     },
     {
       "id": "reviewed-2629-makefile",
@@ -201,12 +233,12 @@
       "sha256": "^bad3266669985f8aa836c90690f15f4d94c17cf5588b3db09297178b15427a7a$"
     },
     {
-      "id": "reviewed-2625-recipe-21264839b383b8f0-content",
+      "id": "reviewed-263-readme",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10.1 source document describes a generic release build and opt-in CPU profile options, alongside review-only stable NC34 catalog; inherited compatibility names remain build provenance.",
+      "rationale": "Exact 26.3 source document preserves the upstream baseline and non-affiliation notice while describing the candidate B2/native ACL scope, generic CPU default and unchanged stable NC34 bundle; inherited names remain attribution and build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^d16a2f0ac5a81ccac7cf27df11175c051eeaf133ec884de02dcb1fe6741b3a9c$"
+      "sha256": "^df845cfe7aebcfa077d9ea3f1e1ba0c96815302ff1e6d621340c95dc28aee3f9$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
