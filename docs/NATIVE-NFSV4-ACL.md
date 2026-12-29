@@ -15,6 +15,13 @@ this is not an ACL-only source patch. Production and debug packages use
 the deterministic Debian version `2.4.5-1genasis1` to distinguish them from
 the previous `2.4.5-1` packages.
 
+The utilities package retains both virtual names: `openzfs` satisfies the
+selected installer dependency, and `openzfsutils` satisfies the selected ZFS
+module package recommendation. The downstream source supplies `openzfs`;
+both package recipes add the compatibility alias to the copied control file.
+The source gate executes only the reviewed metadata preparation in temporary
+directories and checks the effective utilities stanza and library ABI names.
+
 The selected Linux 6.12.113 source remains
 `truenas/linux@d586e6d98d58c9f27f01b1cdf73c3bdb1d2c2e25`, with
 `CONFIG_TRUENAS=y` checked after resolving both kernel configurations.

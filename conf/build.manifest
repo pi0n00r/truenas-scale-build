@@ -435,6 +435,7 @@ sources:
   predepscmd:
     - "cp -r contrib/debian debian"
     - "sed -i 's/libtool,/libtool, linux-image-truenas-production-amd64, linux-headers-truenas-production-amd64,/' debian/control"
+    - "sed -i 's/^Provides: openzfs$/Provides: openzfsutils, openzfs/' debian/control"
   deps_path: contrib/debian
   prebuildcmd:
     - "sed -i '1s/(@VERSION@-1)/(2.4.5-1genasis1)/' contrib/debian/changelog.in"
@@ -461,6 +462,7 @@ sources:
       predepscmd:
         - "cp -r contrib/debian debian"
         - "sed -i 's/libtool,/libtool, linux-image-truenas-debug-amd64, linux-headers-truenas-debug-amd64,/' debian/control"
+        - "sed -i 's/^Provides: openzfs$/Provides: openzfsutils, openzfs/' debian/control"
       deps_path: contrib/debian
       prebuildcmd:
         - "sed -i '1s/(@VERSION@-1)/(2.4.5-1genasis1)/' contrib/debian/changelog.in"

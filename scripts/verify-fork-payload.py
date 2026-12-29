@@ -134,13 +134,14 @@ for anchor, dependency in (
 check_manifest('kernel')
 check_manifest('openzfs')
 openzfs_control = (ROOT / 'sources/openzfs/contrib/debian/control').read_text()
-if 'Package: openzfs-libzfs7\n' not in openzfs_control or 'Package: openzfs-libzpool7\n' not in openzfs_control:
-    raise SystemExit('Selected OpenZFS source does not provide the 2.4.5 userspace ABI')
-if 'Package: openzfs-libzfs-dev\n' not in openzfs_control:
-    raise SystemExit('Selected OpenZFS source lacks its matching development package')
 zfs_recipe = next(source for source in yaml.safe_load(MANIFEST)['sources'] if source['name'] == 'openzfs')
-if not any('Provides: openzfsutils, openzfs' in command for command in zfs_recipe['predepscmd']):
-    raise SystemExit('OpenZFS utilities no longer provide the appliance package name')
+check_openzfs_packages = runpy.run_path(str(ROOT / 'scripts/check-native-acl-contract.py'))[
+    'check_openzfs_package_controls'
+]
+try:
+    check_openzfs_packages(openzfs_control, zfs_recipe)
+except (KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
+    raise SystemExit(f'OpenZFS package compatibility failed: {error}') from error
 for name, control in (
     ('truenas_samba', samba_control),
     ('truenas_pylibzfs', (ROOT / 'sources/truenas_pylibzfs/debian/control').read_text()),

@@ -1,6 +1,14 @@
 {
   "rules": [
     {
+      "id": "reviewed-263-package-compatibility-preflight",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source preflight verifies the effective OpenZFS utilities aliases and library ABI after reviewed metadata preparation; inherited component paths, package names and API identifiers remain required integration checks rather than appliance branding.",
+      "path": "^recipe/scripts/verify\\-fork\\-payload\\.py$",
+      "kind": "^content$",
+      "sha256": "^5e88fc4a6b03b5e2934f87d84e477b52fc5682e6305df4af59800173f9d08926$"
+    },
+    {
       "id": "reviewed-263-makefile",
       "classification": "upstream_dependency",
       "rationale": "Exact 26.3 version with the framework CPU default unchanged and native ACL source gates before builds; inherited version variables, package names and ISO identifiers remain build provenance.",
@@ -14,7 +22,7 @@
       "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^348832bcb22f2165a809fa4f8d67867df61da9b4e351827836cc996f18d73e2e$"
+      "sha256": "^60b9c0e46bdd3ec6b404d41e8eb606a5db820367b98dda859596cb1ef7b7b879$"
     },
     {
       "id": "reviewed-263-lock",
@@ -30,7 +38,7 @@
       "rationale": "Exact native ACL source guard checks the downstream source repositories, CONFIG_TRUENAS and kernel configuration paths; these identifiers enforce integration compatibility and are not display branding.",
       "path": "^recipe/scripts/check\\-native\\-acl\\-contract\\.py$",
       "kind": "^content$",
-      "sha256": "^ce1922c0e4ad9a6fd430d81a2c5463accc3b35a95ddfac40216853ca510319d7$"
+      "sha256": "^8f0ad54ba712a153725f6139d3d8f061eb8293e0d595e1e6174461c6a899d8a8$"
     },
     {
       "id": "reviewed-263-native-acl-contract-tests",
@@ -38,7 +46,7 @@
       "rationale": "Exact native ACL regression tests use upstream branch and kernel configuration identifiers in test fixtures and rejection assertions; no appliance branding is introduced.",
       "path": "^recipe/scale_build/tests/unit/test_native_acl_contract\\.py$",
       "kind": "^content$",
-      "sha256": "^1ad502d65be0d9dce4c1d700c863cc771d02829f7efd09745c87f039b78b159a$"
+      "sha256": "^19dcd5e934c3656d457bb02d4844fc01417c36a957c4a38fe32694a5aa8e4482$"
     },
     {
       "id": "reviewed-263-native-acl-qualification",
@@ -46,7 +54,7 @@
       "rationale": "Exact qualification document identifies the selected downstream ZFS, kernel and ACL tools and required kernel configuration; upstream names explain provenance and do not claim affiliation or runtime acceptance.",
       "path": "^recipe/docs/NATIVE\\-NFSV4\\-ACL\\.md$",
       "kind": "^content$",
-      "sha256": "^c5376f57a7fa0310d23e9d87cc7feff9d6a530e99ddc65b58060f0664377e938$"
+      "sha256": "^194d49676740a2206726b72ae8f362c551bca4061eef5c2b6e6e6356db44714c$"
     },
     {
       "id": "reviewed-263-release-notes-draft",
