@@ -238,7 +238,7 @@
       "rationale": "Exact 26.3 source document preserves the upstream baseline and non-affiliation notice while describing the candidate B2/native ACL scope, generic CPU default and unchanged stable NC34 bundle; inherited names remain attribution and build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^df845cfe7aebcfa077d9ea3f1e1ba0c96815302ff1e6d621340c95dc28aee3f9$"
+      "sha256": "^8427b99fbe255a1c3d637ec4e6130d482220ccc37d0ee1ef761a3ebac3c575c9$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",

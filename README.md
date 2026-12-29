@@ -67,8 +67,9 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.3 has no recipe-level CPU override.** With no profile in the environment or command line, a plain build uses the
-framework's generic x86-64 default. The 26.3 release target retains that generic default for portability.
+**26.3 uses the generic x86-64 baseline for portability.** Keep
+`GENASIS_CPU_PROFILE` unset in the build environment; the generic commands
+below enforce this with `env -u GENASIS_CPU_PROFILE`.
 Goldmont tuning is available only when explicitly requested; it adds
 `-mtune=goldmont` without raising the instruction baseline. The existing
 26.2.9 release remains usable on its supported hardware but lacks this geNASis
@@ -96,7 +97,10 @@ For a separately requested tuned build, pass the same explicit profile at each s
 
 ```sh
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env GENASIS_CPU_PROFILE=x86-64-v3 GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo env GENASIS_CPU_PROFILE=x86-64-v3 \
+  GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
+  GENASIS_NC34_HOST_BUNDLE=/path/to/genasis-nextcloud34-host-1.2.8-source.tar \
+  make update
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
 ```
 
@@ -127,7 +131,10 @@ make checkout
 make verify_fork_payload
 make verify_source_revisions
 sudo env -u GENASIS_CPU_PROFILE PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_CPU_PROFILE GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs make update
+sudo env -u GENASIS_CPU_PROFILE \
+  GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
+  GENASIS_NC34_HOST_BUNDLE=/path/to/genasis-nextcloud34-host-1.2.8-source.tar \
+  make update
 sudo env -u GENASIS_CPU_PROFILE make iso
 ```
 
