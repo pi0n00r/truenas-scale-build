@@ -6,10 +6,11 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "26360a494c74742d2cca73989bd02827e747cda7"
-commit = "26360a494c74742d2cca73989bd02827e747cda7"
+branch = "fec792af1f391995888503689a0b41302122aa93"
+commit = "fec792af1f391995888503689a0b41302122aa93"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
+  "tests/unit/test_truenas_files_packaging.py",
   "src/freenas/debian/rules",
   "LICENSE.IX",
   "README.md",
