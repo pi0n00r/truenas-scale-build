@@ -1,75 +1,38 @@
-# geNASis Golden Gate 26.3 — release notes draft
+# Golden Gate 26.3 — Planet Forbidden
 
-Status: source candidate. Build, artifact, installed, upgrade, and live-backup
-acceptance are pending. Do not present these notes as a completed release or
-claim the checks below have passed from source tests alone.
+## Changes
 
-## Backblaze B2 Cloud Backup
+- **Native NFSv4 permissions:** restores native NFSv4 ACL support with the integrated OpenZFS 2.4.5 build, correcting the issue described in the [26.2-series ACL erratum](https://github.com/pi0n00r/genasis/issues/20).
+- **Backblaze B2 Cloud Backups:** adds B2 as the first provider choice for restic backups, with an explicit bucket, regional S3 endpoint and repository folder. Storj remains available as the second provider.
+- **Backup and recovery controls:** supports scoped B2 application keys, snapshot browsing, restore and keep-last retention. Dry runs preserve repository snapshots and retention state.
+- **Reliable service startup:** corrects pseudo-service handling so configured system services can be enabled during boot.
+- **Administrator access:** preserves the intended ownership and private permissions of administrator home directories in installed packages.
 
-The Cloud Backup form offers Backblaze B2 credentials first and retains the
-Storj workflow. B2 backup repositories use restic's S3 backend with the
-bucket's explicit `s3.<region>.backblazeb2.com` endpoint, an existing
-S3-compatible bucket, and a non-empty repository folder. Endpoint, bucket,
-and folder validation reject invalid inputs before invoking restic.
+The release retains the generic x86-64 CPU baseline and the `stable/genasis-nextcloud34` app-catalog package, chart 1.2.8 for Nextcloud 34.0.7.
 
-B2 credentials use the application key ID and application key. The B2 path
-checks access to the chosen bucket and repository prefix without listing all
-account buckets or creating a bucket. Use a key scoped to the intended bucket
-and prefix with the capabilities needed for backup, restore, locking, and
-retention; no production credential or live-backup qualification is implied.
-Cloud Sync keeps its existing B2/rclone path; this change applies to restic
-Cloud Backup. Existing non-B2 providers retain their configured backend.
+## Installer and updater
 
-Dry runs skip repository initialization and retention `forget --prune`.
-They still need access to an existing repository for restic's dry-run check;
-they are not offline simulations or permission to skip failure handling.
-Real backups retain the configured keep-last policy. Restic failures preserve
-the current invocation's diagnostic output instead of reusing stale messages.
+For the installer and updater, use [Transcend Spectrum](https://www.transcendspectrum.com/genasis-golden-gate/). Verify the delivered files against these identities:
 
-Before release, verify the final B2-first form, provider switching, endpoint
-validation, saved-task editing, and Storj regression coverage in the selected
-WebUI, plus non-B2 backend regression checks. In disposable repositories, verify scoped-key backup,
-snapshot listing, restore and checksum readback, retention, rejected inputs,
-and that dry runs do not initialize a repository or prune snapshots.
+| Artifact | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `geNASis-26.3-GoldenGate.iso` | 2,269,290,496 | `ca41abdbfe8868acb2cc587dc17f55fdff387858e3a97410c6756283f448ee88` |
+| `geNASis-26.3-GoldenGate.update` | 1,927,909,376 | `387cb3eeed181be73526a33a29898c69d35a676dbccb777a14ca7aa991973443` |
 
-## Native NFSv4 ACL restoration
+Use the updater for an existing installation and the ISO for a fresh installation. The installer erases the selected installation disk.
 
-This release incorporates the correction documented in
-[issue 20](https://github.com/pi0n00r/genasis/issues/20): the delivered vanilla
-Linux OpenZFS source did not implement the intended native NFSv4 ACL path.
-The candidate selects `truenas/zfs` commit
-`2cd526551707770b70004f3c96f011c24c532b21` at OpenZFS 2.4.5, with distinct
-production/debug Debian packages `2.4.5-1genasis2`. It retains Linux 6.12.113
-and verifies `CONFIG_TRUENAS=y` after resolving each kernel configuration.
-This is a downstream ZFS integration, not an ACL-only source patch.
+## Upgrade guidance
 
-The downstream Linux `acltype` default is `nfsv4`. Explicit `off` and `posix`
-settings, including descendants inheriting those settings, remain unchanged.
-Defaults and inheritance resolving to that default change effective behavior;
-previously ineffective explicit `nfsv4` becomes enforced. Record each dataset's
-property values and sources before a disposable upgrade and verify non-root
-permissions afterward. Do not rewrite dataset properties silently.
+Record existing dataset ACL types, inheritance and effective permissions before upgrading. Explicit POSIX and ACL-disabled settings are retained; NFSv4 ACLs become effective with the restored native support. Datasets relying on the ZFS default require a permission review because the integrated implementation defaults to NFSv4 ACLs. Keep a recoverable configuration and data backup, then verify access using the intended non-administrator SMB and NFS identities after upgrading.
 
-Follow the [ACL qualification requirements](NATIVE-NFSV4-ACL.md), including
-local, middleware, SMB and NFSv4 permission checks, persistence, and separate
-container/idmapped-mount qualification. Source guards and successful builds
-do not establish these installed behaviors. No pool feature upgrade is
-required or invoked by this correction.
+For B2 Cloud Backup, use an application key restricted to the intended bucket and repository prefix with `listBuckets`, `listFiles`, `readFiles`, `writeFiles` and `deleteFiles` capabilities. Enter the bucket's regional `s3.<region>.backblazeb2.com` endpoint, existing bucket name and non-empty repository folder.
 
-The parallel 26.2.10.2 branch is an ACL-only source correction; it has no
-packages, update image, ISO, or other release deliverables.
+## Source
 
-## Preserved release inputs
+The [versioned 26.3 source](https://github.com/pi0n00r/genasis/tree/26.3) records the selected build-recipe commit. The [image build recipe](https://github.com/pi0n00r/truenas-scale-build/tree/f15853a65bb568d7d7462c5f5a246acb7afb3b79) pins component revisions and the retained Nextcloud host bundle; the release source also includes the final documentation and exact-image provenance records. Component licences and required upstream attribution remain preserved. geNASis is independent of iXsystems and the official TrueNAS project.
 
-- CPU profile remains unset in the recipe; the release target uses the
-  framework's generic x86-64 default. Optimized profiles need separate,
-  explicitly identified builds.
-- Nextcloud 34 retains chart/host source bundle 1.2.8 and Nextcloud 34.0.7.
-  Archive SHA-256 remains
-  `adb844b119bd0e826ff3930785eae46c68b85045cc8ca06455a338a79c679d09`;
-  deployment-lock SHA-256 remains
-  `e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2`.
-  Staging is inert. Catalog selection, existing-instance migration, rollback,
-  OCR validation, and installed runtime acceptance remain separate gates.
-- Required upstream licenses and attribution remain preserved. Source and
-  installed-image branding/provenance audits remain release-blocking.
+## Recent versions
+
+- **26.2.10.1:** Added the geNASis catalog and the separately named Nextcloud 34 package. [Release and source](https://github.com/pi0n00r/genasis/releases/tag/26.2.10.1).
+- **26.2.9:** Corrected access to installed package notices and retained installer documentation. [Release and source](https://github.com/pi0n00r/genasis/releases/tag/26.2.9).
+- **26.2.8.1:** Corrected permissions on three logrotate rules. [Corresponding Source](https://licensing.transcendspectrum.com/source/b9cbf09bae0ae10c1c234d20e883752e636242848cc672f7dc6a19604d86a6f6/genasis-26.2.8.1-corresponding-source-buyer.tar.zst); installer delivered separately.

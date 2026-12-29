@@ -10,9 +10,9 @@ AI-NOTICE:Repository=https://github.com/pi0n00r/truenas-scale-build
 
 Golden Gate is an independent project. It is not affiliated with, endorsed by,
 or supported by iXsystems or the official TrueNAS project. References to them
-identify the upstream source. Any inherited TrueNAS or iXsystems branding in
-the source, installer, or interface is temporary and pending removal; it does
-not indicate an association with either organization.
+identify upstream source, required attribution, and retained technical
+compatibility names. Product-facing presentation is reviewed separately from
+licence notices, package origins, and identifiers needed for interoperability.
 
 Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
 13, with Linux 6.12.113 and OpenZFS 2.4.5 selected for Planet Forbidden.
@@ -25,7 +25,7 @@ policy. The build uses Debian and selected upstream package repositories.
 with the Linux native NFSv4 ACL correction described in
 [issue 20](https://github.com/pi0n00r/genasis/issues/20).
 The ACL integration selects the reviewed TrueNAS OpenZFS 2.4.5 source and
-distinct `2.4.5-1genasis1` packages. The parallel 26.2.10.2 branch contains only
+distinct `2.4.5-1genasis2` packages. The parallel 26.2.10.2 branch contains only
 the ACL source correction and produces no release deliverables.
 Read [the draft release notes](docs/RELEASE-NOTES-26.3.md) and
 [ACL qualification requirements](docs/NATIVE-NFSV4-ACL.md) before building or

@@ -127,7 +127,7 @@
       "rationale": "Exact draft release notes identify the selected ZFS repository and required CONFIG_TRUENAS compatibility setting while leaving installed acceptance pending; upstream attribution remains preserved.",
       "path": "^recipe/docs/RELEASE\\-NOTES\\-26\\.3\\.md$",
       "kind": "^content$",
-      "sha256": "^aafc273896a3ef027d638dcabaedbfd981d5a7effdcffa4524d5ee4e65efcd32$"
+      "sha256": "^9d330edc95d37c9071e9381031107e441d8045fc45005a31c30411e022a00f1c$"
     },
     {
       "id": "reviewed-2629-makefile",
@@ -319,7 +319,7 @@
       "rationale": "Exact 26.3 source document preserves the upstream baseline and non-affiliation notice while describing the candidate B2/native ACL scope, generic CPU default and unchanged stable NC34 bundle; inherited names remain attribution and build provenance.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^8427b99fbe255a1c3d637ec4e6130d482220ccc37d0ee1ef761a3ebac3c575c9$"
+      "sha256": "^49e18fe4426166dfc48c239838cb4ec58d9fed1b78415d3e392618acbb193e02$"
     },
     {
       "id": "reviewed-2625-recipe-27c8d05f5e523ba8-content",
@@ -1284,7 +1284,7 @@
       "classification": "mandatory_attribution",
       "path": "^truenas/src/middlewared/middlewared/etc_files/motd.mako$",
       "kind": "^content$",
-      "line_text": "^\\s*Includes software \u00a9 iXsystems, Inc. and other contributors\\.$",
+      "line_text": "^\\s*Includes software © iXsystems, Inc. and other contributors\\.$",
       "rationale": "Required attribution beneath the geNASis product identity."
     },
     {
@@ -1357,7 +1357,7 @@
       "rationale": "Upstream replication library documentation or compatibility sentinel and historical issue provenance; not geNASis product branding.",
       "path": "^zettarepl/README\\.md$",
       "kind": "^content$",
-      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World\u2019s\\ \\#1\\ data\\ storage\\ solution$",
+      "line_text": "^\\*\\ Full\\ integration\\ with\\ \\[TrueNAS\\]\\(https://www\\.truenas\\.com/\\),\\ the\\ World’s\\ \\#1\\ data\\ storage\\ solution$",
       "sha256": "^2c575c6bbb95fa79777b6468c5184b9471b45d655cc1df11ac231b3508956094$"
     },
     {
@@ -4954,7 +4954,7 @@
       "rationale": "Required upstream copyright attribution is preserved alongside fork authorship.",
       "kind": "^content$",
       "path": "^truenas_webui/src/app/modules/layout/copyright\\-line/copyright\\-line\\.component\\.html$",
-      "line_text": "^Portions\\ of\\ this\\ software\\ \u00a9\\ iXsystems,\\ Inc\\.$",
+      "line_text": "^Portions\\ of\\ this\\ software\\ ©\\ iXsystems,\\ Inc\\.$",
       "sha256": "^a6a7619849973db9863efc959cd861fd18153bffb8bf077832251ed44c4fff65$"
     },
     {
@@ -8398,6 +8398,609 @@
       "kind": "^content$",
       "sha256": "^ebcd990899ef23acead3e606da101f51445e8ed5275bda12482430b10a382944$",
       "token": "^(?:truenas_setfacl|vfs_truenas_audit|truenas_getfacl)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-001",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel/initrd ABI and link name; changing it would alter boot compatibility.",
+      "path": "^boot/initrd\\.img\\-6\\.12\\.113\\-production\\+truenas$",
+      "kind": "^content$",
+      "sha256": "^4af42681c76dd49b475f35d9616abb7f65c1509012fe8e8dfd909d0cc33589cd$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-002",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel/initrd ABI and link name; changing it would alter boot compatibility.",
+      "path": "^boot/vmlinuz\\-6\\.12\\.113\\-debug\\+truenas$",
+      "kind": "^content$",
+      "sha256": "^3b27aa41800f2b69e0527aa12f974ac393c5b6f78584884602e0cbad3b9e9804$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-003",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel/initrd ABI and link name; changing it would alter boot compatibility.",
+      "path": "^boot/vmlinuz\\-6\\.12\\.113\\-production\\+truenas$",
+      "kind": "^content$",
+      "sha256": "^f0727d0768cee522a1bdeb76e0cc0f1fa9a2db95f1c89199b5a69a7e976b9a5e$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-004",
+      "classification": "upstream_dependency",
+      "rationale": "Exact factory database bytes retain dormant schema/default vendor identifiers; installed rows show Truecommand=0 and truenas_connect=0.",
+      "path": "^data/factory\\-v1\\.db$",
+      "kind": "^content$",
+      "sha256": "^4be6adabe63b7a8fcbaac3720f4282064ab33b9af7767542d3a9eb0e2cc06778$",
+      "token": "^(?:1indexix_truenas_connect_certificate_idtruenas_connect|TRUENAS|account\\-service\\.dev\\.ixsystems\\.net|fk_truenas_connect_certificate_id_system_certificate|heartbeat\\-service\\.staging\\.truenasconnect\\.net|ix_truenas_connect_certificate_id|leca\\-server\\.dev\\.ixsystems\\.net|system_truecommand|tablesystem_truecommandsystem_truecommand|truenas\\.connect\\.dev\\.ixsystems\\.net|truenas_connect|uq_truenas_enclosurelabel_encid|ytabletruenas_connecttruenas_connect)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-005",
+      "classification": "upstream_dependency",
+      "rationale": "Exact factory database bytes retain dormant schema/default vendor identifiers; installed rows show Truecommand=0 and truenas_connect=0.",
+      "path": "^data/freenas\\-v1\\.db$",
+      "kind": "^content$",
+      "sha256": "^4be6adabe63b7a8fcbaac3720f4282064ab33b9af7767542d3a9eb0e2cc06778$",
+      "token": "^(?:1indexix_truenas_connect_certificate_idtruenas_connect|TRUENAS|account\\-service\\.dev\\.ixsystems\\.net|fk_truenas_connect_certificate_id_system_certificate|heartbeat\\-service\\.staging\\.truenasconnect\\.net|ix_truenas_connect_certificate_id|leca\\-server\\.dev\\.ixsystems\\.net|system_truecommand|tablesystem_truecommandsystem_truecommand|truenas\\.connect\\.dev\\.ixsystems\\.net|truenas_connect|uq_truenas_enclosurelabel_encid|ytabletruenas_connecttruenas_connect)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-006",
+      "classification": "upstream_dependency",
+      "rationale": "Exact signed upstream package-origin or signing-key identity, not appliance display branding; runtime update policy is a separate check.",
+      "path": "^etc/apt/keyrings/key\\-1e6ffec14b84e8df4e31cfa4f65c6342823a1e5fa1265632a88150bf0af1cd14\\.gpg$",
+      "kind": "^content$",
+      "sha256": "^f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0$",
+      "token": "^(?:ETrueNAS|TrueNAS|ixsystems\\.com)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-007",
+      "classification": "upstream_dependency",
+      "rationale": "Exact signed upstream package-origin or signing-key identity, not appliance display branding; runtime update policy is a separate check.",
+      "path": "^etc/apt/keyrings/key\\-d643d687b90e34f2c97ff813f0dcd922212344db64002ccc150fe7bf64b77a32\\.gpg$",
+      "kind": "^content$",
+      "sha256": "^f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0$",
+      "token": "^(?:ETrueNAS|TrueNAS|ixsystems\\.com)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-008",
+      "classification": "upstream_dependency",
+      "rationale": "Exact signed upstream package-origin or signing-key identity, not appliance display branding; runtime update policy is a separate check.",
+      "path": "^etc/apt/sources\\.list$",
+      "kind": "^content$",
+      "sha256": "^bbf15ebc2fc7505b50860fa07ca8cd5e90a75a5c9333be0039820cd6aa7c4177$",
+      "token": "^(?:apt\\.sys\\.truenas\\.net)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-009",
+      "classification": "upstream_dependency",
+      "rationale": "Exact signed upstream package-origin or signing-key identity, not appliance display branding; runtime update policy is a separate check.",
+      "path": "^etc/apt/sources\\.list$",
+      "kind": "^content$",
+      "sha256": "^ebc606b2a9b0a79384628e3f102c202df6bb45ac19e1485a0152b72958f1c166$",
+      "token": "^(?:apt\\.sys\\.truenas\\.net)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-010",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel/initrd ABI and link name; changing it would alter boot compatibility.",
+      "path": "^initrd\\.img$",
+      "kind": "^content$",
+      "sha256": "^4af42681c76dd49b475f35d9616abb7f65c1509012fe8e8dfd909d0cc33589cd$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-011",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^2f614d925786cb9879f408021a6e3f838299ba4389a9a0a0ead19d866324bb24$",
+      "token": "^(?:_truenas_os_scripts)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-012",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/ixhardware/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^3c1000946b0a954aa67f62df2b04c515c0b9c79e8116c3c7238f94f799a5a57f$",
+      "token": "^(?:TRUENAS_UNKNOWN)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-013",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/ixhardware/__pycache__/chassis\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^cc53403d7fd1d8a2d37d8b1ea2504ab803d01ed5a6db28322f7e8d70f420be65$",
+      "token": "^(?:TRUENAS\\-Fz|TRUENAS\\-Hz|TRUENAS\\-Mz|TRUENAS\\-Rz|TRUENAS\\-UNKNOWNN|TRUENAS\\-Vz|TRUENAS\\-Xz|TRUENAS\\-Z|TRUENAS_UNKNOWN|TrueNAS|iXsystems)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-014",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/midcli/utils/truenas/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^8d8546e7502161ec0870a1103f896a4f2cb515f228b798bf2fab6b2b7f2366c0$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-015",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/midcli/utils/truenas/__pycache__/interface\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^c2f37766da121c33eb404f4fc8ef9c7eb689a5ac3cf5f33e8c89e3ae9009aceb$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-016",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^87a0c31f1633d135bf2043288b45b468cee1b091180e7d5e5058b5a7824e4fda$",
+      "token": "^(?:truenas_connect)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-017",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/acme_utils\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^ea92737fb10668e747c912a77d6c6ecf4164aca3431108f4b44444f7609ba4f8$",
+      "token": "^(?:truenas_connect)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-018",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/urls\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^58f7cc2dd07cf49c39b7f5cbdb22d4a787a144e1381a2c1ec284d576bff7a7ab$",
+      "token": "^(?:truenas_connect)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-019",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^f8fa16d8c73ff8ec8b5ad9ec6fbcdecbc49aaf17430804de6afa5464660cc42f$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-020",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/__main__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^7c07c47e5bae2f21d4b83878bb581998368627941bb605d392fe6266b29b988c$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-021",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/dialog\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^4fa3904f296cbcb3059d307a41c6fa6d5fa1798ee97b2b550885191ecaf5c356$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-022",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/disks\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^78cefdbda1b85ddd2ccb32bb42d569b9c6f69f02b1b5382ae173de0a92481b25$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-023",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/exception\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^21e530e4c93fc1df6f27d08281acbf922f7233d6bb1c20e5c6f911fa07fbd831$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-024",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/install\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^23f37f31268a07c4cbee62ebcc59e8becd493e9114ebda2064ff1d54dd3f4727$",
+      "token": "^(?:TrueNAS\\-SCALE\\.updatez|truenas_install|truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-025",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/installer\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^58335f4369b5e819ba8b4e2a3183be0762a9d632b2d6667d29d626584bf01d87$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-026",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/lock\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^3ac770096018da4a2c5406315a0bb3539c516a07823c55a9b651ffcb7f485760$",
+      "token": "^(?:truenas_installer|truenas_installer\\.lock)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-027",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/network_interfaces\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^1d0b2c346f765c6fe4945c1aeefe28a7cc6f9632d9c31740d26a53d65f110b7a$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-028",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/profile\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^9f4d9dcf38bc32de056702f45fd4fdc2d5cd98bb0c7480b7b5585a18c0260037$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-029",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/serial\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^2af8ed188ab6a863c9994311aba93b704199226e5ee4640f892eeaa5f7afb57d$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-030",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/utils\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^0bc74a25b2b427c28de6d4bf16faf4de86755f0abb9b0ac1dadfcecd1175f2b4$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-031",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^335623be13682b688fa755025ca63564acbee42ba2d2e15ff25c8437dfb11566$",
+      "token": "^(?:truenas_installer|truenas_installer\\.server\\.api|truenas_installer\\.server\\.api\\.adoptionr)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-032",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/doc\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^7e2e99c8ba3c6bb01c126deb85ae3a34784eac25d67ac6c5a37703fef5aa17a5$",
+      "token": "^(?:truenas_installer|truenas_installer\\.server\\.methodr)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-033",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/error\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^60afcfcbe28beaebe4db1398f98be2b8486be00fdd58b9230f62d688b3764728$",
+      "token": "^(?:truenas_installer)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-034",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/method\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^126f164463e15169adfbd8f5cc56c3553076f2c384f1505fdc22ddb4f0fe52da$",
+      "token": "^(?:truenas_installer|truenas_installer\\.server\\.errorr)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-035",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^93506c8385721fccaae52b27f7df2f739583f899ae5e1f776995c47be256f84e$",
+      "token": "^(?:truenas_installer|truenas_installer\\.server\\.api\\.adoption|truenas_installer\\.server\\.api\\.info|truenas_installer\\.server\\.api\\.install|truenas_installer\\.server\\.api\\.power)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-036",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/adoption\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^c8fdee62818ad4065d989bd5a4a4eb3c628d0569cbc78ebf47cc036d3a44f9b5$",
+      "token": "^(?:truenas_installer|truenas_installer\\.server\\.errorr|truenas_installer\\.server\\.methodr)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-037",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/info\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^504f1714588a16c39eb36bd08a73ef977b21a117c328dbb79649b2f95ca0dee9$",
+      "token": "^(?:truenas_installer|truenas_installer\\.disksr|truenas_installer\\.lockr|truenas_installer\\.network_interfacesr|truenas_installer\\.server\\.methodr)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-038",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/power\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^b3e704fa088be1589fb1f0b3515f73835cbdfb461736a8a2a20478947fe7beb1$",
+      "token": "^(?:truenas_installer|truenas_installer\\.server\\.methodr)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-039",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^65fb15a2104d961781ac81b8d1516bbc7246db0a9e2f286fd478bdb022d5943d$",
+      "token": "^(?:truenas_os_pyutils)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-040",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed shared-object bytes retain exported ABI symbols or vendor ZFS property namespace; technical compatibility identity.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pylibzfs\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^df9864df50a7dd95ce8fbf2b3990663f77cf9abb145c3f03616a23ec28a2065a$",
+      "token": "^(?:PyInit_truenas_pylibzfs|TrueNAS|TrueNAS\\.|truenas\\-pylibzfs|truenas_libzfs\\.crypto_change_info|truenas_pylibzfs|truenas_pylibzfs\\.VDevAuxState|truenas_pylibzfs\\.VdevAuxState|truenas_pylibzfs\\.ZFS|truenas_pylibzfs\\.ZFSCrypto|truenas_pylibzfs\\.ZFSDataset|truenas_pylibzfs\\.ZFSDataset\\.iter_userspace|truenas_pylibzfs\\.ZFSDataset\\.set_userquotas|truenas_pylibzfs\\.ZFSError|truenas_pylibzfs\\.ZFSException|truenas_pylibzfs\\.ZFSObject|truenas_pylibzfs\\.ZFSObject\\.rename|truenas_pylibzfs\\.ZFSObject\\.set_user_propeties|truenas_pylibzfs\\.ZFSPool|truenas_pylibzfs\\.ZFSPool\\.clear|truenas_pylibzfs\\.ZFSPool\\.ddt_prefetch|truenas_pylibzfs\\.ZFSPool\\.ddt_prune|truenas_pylibzfs\\.ZFSPool\\.root_dataset|truenas_pylibzfs\\.ZFSPool\\.root_vdev|truenas_pylibzfs\\.ZFSPool\\.sync_pool|truenas_pylibzfs\\.ZFSPool\\.upgrade|truenas_pylibzfs\\.ZFSProperty|truenas_pylibzfs\\.ZFSResource|truenas_pylibzfs\\.ZFSResource\\.inherit_property|truenas_pylibzfs\\.ZFSResource\\.iter_filesystems|truenas_pylibzfs\\.ZFSResource\\.iter_snapshots|truenas_pylibzfs\\.ZFSResource\\.set_properties|truenas_pylibzfs\\.ZFSSnapshot|truenas_pylibzfs\\.ZFSType|truenas_pylibzfs\\.ZFSType\\.ZFS_TYPE_FILESYSTEM|truenas_pylibzfs\\.ZFSType\\.ZFS_TYPE_VOLUME|truenas_pylibzfs\\.ZFSUserQuota|truenas_pylibzfs\\.ZFSUserQuota\\.|truenas_pylibzfs\\.ZFSVdev|truenas_pylibzfs\\.ZFSVdev\\.add_ashift|truenas_pylibzfs\\.ZFSVdev\\.degrade|truenas_pylibzfs\\.ZFSVdev\\.detach|truenas_pylibzfs\\.ZFSVdev\\.fault|truenas_pylibzfs\\.ZFSVdev\\.offline|truenas_pylibzfs\\.ZFSVdev\\.online|truenas_pylibzfs\\.ZFSVdev\\.remove|truenas_pylibzfs\\.ZFSVdev\\.vdev_stats|truenas_pylibzfs\\.ZFSVolume|truenas_pylibzfs\\.constants|truenas_pylibzfs\\.create_resource|truenas_pylibzfs\\.destroy_pool|truenas_pylibzfs\\.destroy_resource|truenas_pylibzfs\\.iter_pools|truenas_pylibzfs\\.iter_root_filesystems|truenas_pylibzfs\\.lzc|truenas_pylibzfs\\.lzc\\.ZFSCoreException|truenas_pylibzfs\\.lzc\\.channel_program|truenas_pylibzfs\\.lzc\\.create_holds|truenas_pylibzfs\\.lzc\\.create_snapshots|truenas_pylibzfs\\.lzc\\.destroy_snapshots|truenas_pylibzfs\\.lzc\\.release_holds|truenas_pylibzfs\\.open_pool|truenas_pylibzfs\\.open_resource|truenas_pylibzfs\\.property_sets|truenas_pylibzfs\\.propset|truenas_pylibzfs\\.struct_zfs_crypto_config|truenas_pylibzfs\\.struct_zfs_crypto_info|truenas_pylibzfs\\.struct_zfs_property|truenas_pylibzfs\\.struct_zfs_property_data|truenas_pylibzfs\\.struct_zfs_property_source|truenas_pylibzfs\\.struct_zfs_props|truenas_pylibzfs\\.struct_zfs_userquota|truenas_pylibzfs_keyfile|truenas_pylibzfs_state\\.c|truenas_pylibzfsstruct_zfs_property)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-041",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed generated Python bytecode keeps import, symbol or internal update-payload compatibility names; inspect corresponding selected source before any rename.",
+      "path": "^usr/lib/python3/dist\\-packages/zettarepl/truenas/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^1bfc958ff8633cd632ec828d8c85baaacb50c9fa51acfa4ac0fecdaa997992e7$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-042",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed shared-object bytes retain exported ABI symbols or vendor ZFS property namespace; technical compatibility identity.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libze\\.so$",
+      "kind": "^content$",
+      "sha256": "^7564019d578140f319d3b5afca8e16440690b1372ee22c3b30e33cab81e3166a$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-043",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed shared-object bytes retain exported ABI symbols or vendor ZFS property namespace; technical compatibility identity.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libzfs\\.so\\.7\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^504d391c077ffeee8d222c1921c3018d8b322203ba2948b4fece59ab4006ed17$",
+      "token": "^(?:com\\.truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-044",
+      "classification": "upstream_dependency",
+      "rationale": "Exact installed shared-object bytes retain exported ABI symbols or vendor ZFS property namespace; technical compatibility identity.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libzpool\\.so\\.7\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^501014f130aa4cd9d4cb1688a05f226957ffc48d9a53d19bb28b321d9ca58499$",
+      "token": "^(?:com\\.ixsystems|com\\.truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-045",
+      "classification": "upstream_dependency",
+      "rationale": "Exact Incus binary contains upstream directory compatibility detection; product OS name is independently geNASis.",
+      "path": "^usr/libexec/incus/incusd$",
+      "kind": "^content$",
+      "sha256": "^5863453cba10171b2a5f63e32197394c6b4e197b816352930cc038889519730b$",
+      "token": "^(?:truenasINCUS_INSECURE_TLSMigrating)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-046",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/MANIFEST\\.sha256$",
+      "kind": "^content$",
+      "sha256": "^f8833fdde736f49aa3eedfa7f606de3b9b7fe99e0a3949cd395618be9438ad08$",
+      "token": "^(?:truenas_client\\.py)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-047",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/app\\-packages\\.lock\\.yaml$",
+      "kind": "^content$",
+      "sha256": "^3d27e358fb29058fa7270a38639bcd964bd43c7cd8342e3cab8ee2a9209b0f9d$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-048",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/deployment\\.lock\\.yaml$",
+      "kind": "^content$",
+      "sha256": "^e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-049",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/app\\.yaml$",
+      "kind": "^content$",
+      "sha256": "^67695b9d8b5a7ce68c7b93cb92bccd6ce90872e8d79e15da3b3cc8dc9fed0781$",
+      "token": "^(?:media\\.sys\\.truenas\\.net|truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-050",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/ix_values\\.yaml$",
+      "kind": "^content$",
+      "sha256": "^2690d8426600cad70c6e83d802273bd166a2ceeab057a559ee57ec86d5e8e225$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-051",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/questions\\.yaml$",
+      "kind": "^content$",
+      "sha256": "^95b316c5f3320a6358eb00b63340804af65578ce4a7f1eaa3967c7b9ae731828$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-052",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/deps_cron\\.py$",
+      "kind": "^content$",
+      "sha256": "^ad8536db8d72a08bc5fba6c968d7703bc39483b039306c12f2816b32701a37eb$",
+      "token": "^(?:ixsystems|truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-053",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/docker_client\\.py$",
+      "kind": "^content$",
+      "sha256": "^c83cf3b5ce27fb879625a0185fb17a668095592cb67d70837625b1488dda6ff2$",
+      "token": "^(?:TrueNAS)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-054",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/networks\\.py$",
+      "kind": "^content$",
+      "sha256": "^5514acd0bc3b267f81da02ad2de1fcc0fdd8f04ade18e3c89eebc539d78a67ca$",
+      "token": "^(?:TrueNAS)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-055",
+      "classification": "upstream_dependency",
+      "rationale": "Known exact immutable stable NC34 chart 1.2.8 library bytes include a rendered upstream Bug Reports URL in installed app notes (independent installed app readback), conditional enterprise tracker and upstream product wording. This is an explicit old-package exception pending a versioned chart support-link correction, not a claim these strings are invisible or a geNASis appliance brand. Do not change the embedded package or ISO bytes.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/notes\\.py$",
+      "kind": "^content$",
+      "sha256": "^2bd65b31c7c6bc9ff817ee94cc583c07312332b3671b8d5b7ec330ef73522396$",
+      "token": "^(?:TrueNAS|ixsystems\\.atlassian\\.net|truenas|truenas_api_access)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-056",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/ports\\.py$",
+      "kind": "^content$",
+      "sha256": "^2b1618355d33932d5e73783c426bdaead9cb362427a2d5cafde6977437d1bc16$",
+      "token": "^(?:TrueNAS)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-057",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/truenas_client\\.py$",
+      "kind": "^path$",
+      "match": "^truenas$",
+      "segment": "^truenas_client\\.py$"
+    },
+    {
+      "id": "reviewed-263-oldiso-058",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/truenas_client\\.py$",
+      "kind": "^content$",
+      "sha256": "^4f1facfd985a536504b4038b68106d0eaf4001c6202a50d4388b56ad8e11e2f7$",
+      "token": "^(?:TrueNAS|non\\-TrueNAS)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-059",
+      "classification": "upstream_dependency",
+      "rationale": "Exact pinned NC34 host-bundle source/lock references upstream chart library, OCI, API or icon provenance.",
+      "path": "^usr/share/genasis/nextcloud34/1\\.2\\.8/trains/stable/genasis\\-nextcloud34/1\\.2\\.8/templates/library/base_v2_3_25/validations\\.py$",
+      "kind": "^content$",
+      "sha256": "^2d4823dd163faeea5bf568c2960c96b2dcf0ab1e80dc7e1e5c479576540453c9$",
+      "token": "^(?:TrueNAS|truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-060",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI chunk maps to selected-source $TrueNAS middleware encryption-key location sentinel and form-control identifiers; replication help also names a remote TrueNAS/py-libzfs compatibility target.",
+      "path": "^usr/share/truenas/webui/chunk\\-6R4PBP47\\.js$",
+      "kind": "^content$",
+      "sha256": "^bed30461a9f110b8fb95be4d4021e208a14fd69a0a1d14e0f06b839a66a6b857$",
+      "token": "^(?:L\\.encryption_key_location_truenasdb_tooltip|TrueNAS|e\\.encryption_key_location_truenasdb|encryption_key_location_truenasdb|encryption_key_location_truenasdb_placeholder|encryption_key_location_truenasdb_tooltip|i\\.form\\.controls\\.encryption_key_location_truenasdb\\.enabled|t\\.form\\.value\\.encryption_key_location_truenasdb|t\\.helptext\\.encryption_key_location_truenasdb_placeholder|t\\.helptext\\.encryption_key_location_truenasdb_tooltip|this\\.form\\.controls\\.encryption_key_location_truenasdb\\.disable|this\\.form\\.controls\\.encryption_key_location_truenasdb\\.enable|this\\.form\\.controls\\.encryption_key_location_truenasdb\\.enabled|this\\.form\\.controls\\.encryption_key_location_truenasdb\\.valueChanges\\.pipe|truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-061",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI chunk maps to selected-source historical snapshot help describing replication jobs created in TrueNAS 11.2 and earlier.",
+      "path": "^usr/share/truenas/webui/chunk\\-KKLYQEJI\\.js$",
+      "kind": "^content$",
+      "sha256": "^581092fa628cd8b6eb247701f5dcba58bfcaafa8b30e483ac2f77832f30c121a$",
+      "token": "^(?:TrueNAS)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-062",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI chunk contains inherited alert-class protocol identifiers including TrueNASVersionsMismatch and Truecommand variants, not appliance display copy.",
+      "path": "^usr/share/truenas/webui/chunk\\-SXSYNKC2\\.js$",
+      "kind": "^content$",
+      "sha256": "^aee2bbf306dab78a356afd73cb0e2b5bca6ad6a4be87661054554df065ace9d1$",
+      "token": "^(?:TrueNASVersionsMismatch|TruecommandConnectionDisabled|TruecommandConnectionHealth|TruecommandConnectionPending|TruecommandContainerHealth|n\\.TrueNasVersionsMismatch|n\\.TruecommandConnectionDisabled|n\\.TruecommandConnectionHealth|n\\.TruecommandConnectionPending|n\\.TruecommandContainerHealth)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-063",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated WebUI chunk contains ixTest another-TrueNAS DOM selector; selected template renders the link text to another ZFS host.",
+      "path": "^usr/share/truenas/webui/chunk\\-YJDQ7P3M\\.js$",
+      "kind": "^content$",
+      "sha256": "^ac832ab612ecc549a02693ea050f31ab0cf497309ddf3389e4b56983c0630069$",
+      "token": "^(?:another\\-TrueNAS|truenas)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-064",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated manual-page index stores command names for installed binaries.",
+      "path": "^var/cache/man/index\\.db$",
+      "kind": "^content$",
+      "sha256": "^8722ac130238e1eeeb6775831c1dfbda0b3ec0e40271e0d640f3d7c8afa80b4c$",
+      "token": "^(?:truenas_getfacl|truenas_setfacl|vfs_truenas_audit)$"
+    },
+    {
+      "id": "reviewed-263-oldiso-065",
+      "classification": "upstream_dependency",
+      "rationale": "Exact kernel/initrd ABI and link name; changing it would alter boot compatibility.",
+      "path": "^vmlinuz$",
+      "kind": "^content$",
+      "sha256": "^f0727d0768cee522a1bdeb76e0cc0f1fa9a2db95f1c89199b5a69a7e976b9a5e$",
+      "token": "^(?:truenas)$"
+    },
+    {
+      "id": "reviewed-263-iso02-generated-initrd-abi-name",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated initrd bytes contain the selected kernel module path 6.12.113-prod+truenas; this is the inherited kernel ABI member name required for module loading, not appliance display branding. The root initrd.img link and versioned boot file have identical SHA256. Rebind on a later rebuild.",
+      "path": "^(?:boot/initrd\\.img-6\\.12\\.113-production\\+truenas|initrd\\.img)$",
+      "kind": "^content$",
+      "sha256": "^e5f543b191c53afa5fc6d2f8d6e0e3379cd565801ac714248f9a6904775e97e3$",
+      "token": "^truenas$"
+    },
+    {
+      "id": "reviewed-263-iso02-generated-man-index-command-names",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated man-db index names installed ACL commands truenas_setfacl/truenas_getfacl and Samba VFS module vfs_truenas_audit; entries index technical command names, not appliance presentation. Rebind on a later rebuild.",
+      "path": "^var/cache/man/index\\.db$",
+      "kind": "^content$",
+      "sha256": "^131e6090bdf6377783fbc03b3684c79411b980a20957a0041a94199e64eb8c1a$",
+      "token": "^(?:truenas_setfacl|truenas_getfacl|vfs_truenas_audit)$"
     }
   ]
 }
