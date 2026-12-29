@@ -1,4 +1,5 @@
 import importlib.util
+import copy
 import subprocess
 import tempfile
 import tomllib
@@ -45,6 +46,98 @@ class NativeACLContractTest(unittest.TestCase):
         ]
         with self.assertRaisesRegex(ValueError, 'native ACL tools must be installed'):
             contract.check_recipe(self.manifest, self.lock)
+
+    def test_each_package_requires_the_explicit_final_revision(self):
+        openzfs = self.sources['openzfs']
+        for package in (openzfs, *openzfs['subpackages']):
+            original = package.pop('debian_version')
+            for version in (None, '2.4.5-1genasis1', '2.4.5-1genasis3'):
+                with self.subTest(package=package['name'], version=version):
+                    if version is not None:
+                        package['debian_version'] = version
+                    with self.assertRaisesRegex(ValueError, 'explicit final Debian revision'):
+                        contract.check_recipe(self.manifest, self.lock)
+            package['debian_version'] = original
+
+    def package_records(self):
+        version = self.lock['openzfs']['debian_version']
+        names = (
+            'openzfs-libnvpair3', 'openzfs-libpam-zfs', 'openzfs-libuutil3', 'openzfs-libzfs-dev',
+            'openzfs-libzfs7', 'openzfs-libzfsbootenv1', 'openzfs-libzpool7', 'openzfs-python3-pyzfs',
+            'openzfs-pyzfs-doc', 'openzfs-zfs-initramfs', 'openzfs-zfs-test', 'openzfs-zfs-zed', 'openzfs-zfsutils',
+        )
+        records = [{'Package': name, 'Version': version, 'Source': 'openzfs-linux',
+                    'Architecture': 'all' if name in {'openzfs-pyzfs-doc', 'openzfs-zfs-initramfs'} else 'amd64'}
+                   for name in names]
+        records[-1]['Provides'] = 'openzfs, openzfsutils'
+        dependencies = {
+            'openzfs-libpam-zfs': 'openzfs-libnvpair3 (>= 2.4.5), openzfs-libzfs7 (>= 2.4.5)',
+            'openzfs-libzfs-dev': ', '.join(f'{name} (= {version})' for name in (
+                'openzfs-libnvpair3', 'openzfs-libuutil3', 'openzfs-libzfs7',
+                'openzfs-libzfsbootenv1', 'openzfs-libzpool7',
+            )),
+            'openzfs-libzfs7': 'openzfs-libnvpair3 (>= 2.4.5), openzfs-libuutil3 (>= 2.4.5)',
+            'openzfs-libzfsbootenv1': 'openzfs-libnvpair3 (>= 2.4.5), openzfs-libzfs7 (>= 2.4.5)',
+            'openzfs-libzpool7': 'openzfs-libnvpair3 (>= 2.4.5)',
+            'openzfs-python3-pyzfs': f'openzfs-zfsutils (= {version})',
+            'openzfs-zfs-initramfs': f'openzfs-zfs-modules | openzfs-zfs-dkms, openzfs-zfsutils (>= {version})',
+            'openzfs-zfs-test': (f'openzfs-zfs-modules | openzfs-zfs-dkms, openzfs-zfsutils (>= {version}), '
+                               'openzfs-python3-pyzfs, openzfs-libnvpair3 (>= 2.4.5), '
+                               'openzfs-libzfs7 (>= 2.4.5), openzfs-libzpool7 (>= 2.4.5)'),
+            'openzfs-zfs-zed': (f'openzfs-zfs-modules | openzfs-zfs-dkms, openzfs-zfsutils (>= {version}), '
+                              'openzfs-libnvpair3 (>= 2.4.5), openzfs-libuutil3 (>= 2.4.5), openzfs-libzfs7 (>= 2.4.5)'),
+            'openzfs-zfsutils': ', '.join([f'{name} (= {version})' for name in (
+                'openzfs-libnvpair3', 'openzfs-libuutil3', 'openzfs-libzfs7', 'openzfs-libzpool7',
+            )] + ['openzfs-zfs-modules | openzfs-zfs-dkms']),
+        }
+        for record in records:
+            record['Depends'] = dependencies.get(record['Package'], '')
+        for name in ('openzfs-libnvpair3', 'openzfs-libpam-zfs', 'openzfs-libuutil3', 'openzfs-libzfs7',
+                     'openzfs-libzfsbootenv1', 'openzfs-libzpool7', 'openzfs-zfs-test', 'openzfs-zfs-zed',
+                     'openzfs-zfsutils'):
+            records.append({'Package': name + '-dbgsym', 'Version': version, 'Source': 'openzfs-linux',
+                            'Architecture': 'amd64', 'Depends': f'{name} (= {version})'})
+        for flavor, alias in (('production', 'openzfs-zfs-modules'), ('debug', 'openzfs-zfs-modules-dbg')):
+            kernel = f'{self.lock["kernel"]["version"]}-{flavor}+truenas'
+            records.append({'Package': f'openzfs-zfs-modules-{kernel}', 'Version': version,
+                            'Source': 'openzfs-linux', 'Architecture': 'amd64', 'Provides': alias,
+                            'Depends': f'linux-image-{kernel} | linux-image-amd64', 'Recommends': 'openzfsutils'})
+        return records
+
+    def test_built_archive_contract_accepts_exact_inventory(self):
+        contract.check_package_records(self.package_records(), self.lock)
+
+    def test_built_archive_contract_rejects_identity_and_abi_drift(self):
+        original = self.package_records()
+        changes = (
+            (0, 'Version', '2.4.5-1', 'archive version'),
+            (0, 'Source', 'zfs-linux', 'source package'),
+            (0, 'Architecture', 'arm64', 'architecture'),
+            (0, 'Depends', 'openzfs-libzfs7 (= 2.4.5-1genasis1)', 'stale exact dependency'),
+            (12, 'Provides', 'openzfs', 'utilities archive aliases'),
+            (-1, 'Provides', 'openzfs-zfs-modules', 'module alias'),
+            (-1, 'Depends', 'linux-image-amd64', 'kernel ABI'),
+            (-1, 'Recommends', 'openzfs', 'utilities recommendation'),
+            (13, 'Depends', '', 'internal dependency'),
+            (12, 'Depends', 'python3', 'internal dependency'),
+            (3, 'Depends', 'openzfs-libnvpair3 (>= 2.4.5-1genasis999)', 'internal dependency'),
+        )
+        for index, field, value, error in changes:
+            with self.subTest(field=field, value=value):
+                records = copy.deepcopy(original)
+                records[index][field] = value
+                with self.assertRaisesRegex(ValueError, error):
+                    contract.check_package_records(records, self.lock)
+
+    def test_built_archive_contract_rejects_missing_duplicate_and_unexpected(self):
+        original = self.package_records()
+        with self.assertRaisesRegex(ValueError, 'inventory mismatch'):
+            contract.check_package_records(original[:-1], self.lock)
+        with self.assertRaisesRegex(ValueError, 'duplicate OpenZFS'):
+            contract.check_package_records(original + [original[0]], self.lock)
+        extra = {**original[0], 'Package': 'openzfs-zfs-dkms'}
+        with self.assertRaisesRegex(ValueError, 'inventory mismatch'):
+            contract.check_package_records(original + [extra], self.lock)
 
     def test_effective_openzfs_package_controls(self):
         control = (

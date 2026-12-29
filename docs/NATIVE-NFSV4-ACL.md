@@ -12,8 +12,17 @@ The recipe selects `truenas/zfs` commit
 The downstream source includes native `system.nfs4_acl_xdr` handling and VFS
 permission enforcement. It also contains other downstream ZFS changes;
 this is not an ACL-only source patch. Production and debug packages use
-the deterministic Debian version `2.4.5-1genasis1` to distinguish them from
+the deterministic Debian version `2.4.5-1genasis2` to distinguish them from
 the previous `2.4.5-1` packages.
+
+The prepared source changelog is `2.4.5-1genasis1`; the framework's single
+`dch --no-conf -v` invocation explicitly selects the final `2.4.5-1genasis2`
+revision for both variants. This avoids implicit revision increments and
+operator-specific devscripts configuration. The explicit version is part of
+the package cache identity, so prior source-only cache entries are rebuilt.
+Before update or ISO assembly, archive control fields must match the locked
+24-package inventory, source, revision, architecture, utilities aliases and
+production/debug kernel ABI dependencies. Mixed or stale packages stop assembly.
 
 The utilities package retains both virtual names: `openzfs` satisfies the
 selected installer dependency, and `openzfsutils` satisfies the selected ZFS

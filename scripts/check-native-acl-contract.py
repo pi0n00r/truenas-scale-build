@@ -5,6 +5,7 @@ import re
 import subprocess
 import tempfile
 import tomllib
+from email.parser import Parser
 from pathlib import Path
 
 import yaml
@@ -84,8 +85,10 @@ def check_recipe(manifest, lock):
         )
 
     version = lock['openzfs']['debian_version']
-    require(version == f'{lock["openzfs"]["version"]}-1genasis1', 'openzfs: distinct Debian revision required')
-    stamp = f"sed -i '1s/(@VERSION@-1)/({version})/' contrib/debian/changelog.in"
+    prepared = lock['openzfs']['prepared_changelog_version']
+    require(version == f'{lock["openzfs"]["version"]}-1genasis2', 'openzfs: distinct Debian revision required')
+    require(prepared == f'{lock["openzfs"]["version"]}-1genasis1', 'openzfs: prepared changelog revision required')
+    stamp = f"sed -i '1s/(@VERSION@-1)/({prepared})/' contrib/debian/changelog.in"
     openzfs = sources['openzfs']
     for package in (openzfs, *openzfs['subpackages']):
         openzfs_predeps(package)
@@ -97,6 +100,8 @@ def check_recipe(manifest, lock):
             f'{package["name"]}: stamp the changelog before generating package metadata',
         )
         require(package['generate_version'] is False, f'{package["name"]}: preserve the Debian revision')
+        require(package.get('debian_version') == version,
+                f'{package["name"]}: explicit final Debian revision must match the source lock')
 
     packages = {package['name'] for package in manifest['base-packages']}
     require('nfs4xdr-acl-tools' in packages, 'native ACL tools must be installed')
@@ -143,10 +148,101 @@ def check_sources(source_root, version):
             'ACL tools must use the native system.nfs4_acl_xdr interface')
 
 
+def check_package_records(records, lock):
+    version = lock['openzfs']['debian_version']
+    kernel = lock['kernel']['version']
+    userspace = {
+        'openzfs-libnvpair3', 'openzfs-libpam-zfs', 'openzfs-libuutil3', 'openzfs-libzfs-dev',
+        'openzfs-libzfs7', 'openzfs-libzfsbootenv1', 'openzfs-libzpool7', 'openzfs-python3-pyzfs',
+        'openzfs-pyzfs-doc', 'openzfs-zfs-initramfs', 'openzfs-zfs-test', 'openzfs-zfs-zed', 'openzfs-zfsutils',
+    }
+    debug_symbols = {
+        'openzfs-libnvpair3', 'openzfs-libpam-zfs', 'openzfs-libuutil3', 'openzfs-libzfs7',
+        'openzfs-libzfsbootenv1', 'openzfs-libzpool7', 'openzfs-zfs-test', 'openzfs-zfs-zed', 'openzfs-zfsutils',
+    }
+    modules = {f'openzfs-zfs-modules-{kernel}-{flavor}+truenas' for flavor in ('production', 'debug')}
+    expected = userspace | {f'{name}-dbgsym' for name in debug_symbols} | modules
+    selected = {}
+    for record in records:
+        name = record['Package']
+        if not (name.startswith('openzfs-') or record.get('Source', '').split(' ')[0] == 'openzfs-linux'):
+            continue
+        require(name not in selected, f'duplicate OpenZFS archive: {name}')
+        selected[name] = record
+        require(record.get('Version') == version, f'{name}: archive version differs from lock')
+        require(record.get('Source') == 'openzfs-linux', f'{name}: unexpected source package')
+        architecture = 'all' if name in {'openzfs-pyzfs-doc', 'openzfs-zfs-initramfs'} else 'amd64'
+        require(record.get('Architecture') == architecture, f'{name}: unexpected architecture')
+        for dependency, relation, dependency_version in re.findall(
+            r'\b(openzfs-[a-z0-9.+-]+)\s*\(([<>=]+)\s*([^\s)]+)\)', record.get('Depends', ''),
+        ):
+            if relation == '=':
+                require(dependency_version == version, f'{name}: stale exact dependency on {dependency}')
+    require(set(selected) == expected,
+            f'OpenZFS archive inventory mismatch: missing={sorted(expected - set(selected))}; '
+            f'unexpected={sorted(set(selected) - expected)}')
+    upstream_version = lock['openzfs']['version']
+    module_dependency = 'openzfs-zfs-modules | openzfs-zfs-dkms'
+    internal_dependencies = {
+        'openzfs-libpam-zfs': [f'openzfs-libnvpair3 (>= {upstream_version})',
+                             f'openzfs-libzfs7 (>= {upstream_version})'],
+        'openzfs-libzfs-dev': [f'{name} (= {version})' for name in (
+            'openzfs-libnvpair3', 'openzfs-libuutil3', 'openzfs-libzfs7',
+            'openzfs-libzfsbootenv1', 'openzfs-libzpool7',
+        )],
+        'openzfs-libzfs7': [f'openzfs-libnvpair3 (>= {upstream_version})',
+                          f'openzfs-libuutil3 (>= {upstream_version})'],
+        'openzfs-libzfsbootenv1': [f'openzfs-libnvpair3 (>= {upstream_version})',
+                                 f'openzfs-libzfs7 (>= {upstream_version})'],
+        'openzfs-libzpool7': [f'openzfs-libnvpair3 (>= {upstream_version})'],
+        'openzfs-python3-pyzfs': [f'openzfs-zfsutils (= {version})'],
+        'openzfs-zfs-initramfs': [module_dependency, f'openzfs-zfsutils (>= {version})'],
+        'openzfs-zfs-test': [module_dependency, 'openzfs-python3-pyzfs', f'openzfs-zfsutils (>= {version})',
+                            f'openzfs-libnvpair3 (>= {upstream_version})',
+                            f'openzfs-libzfs7 (>= {upstream_version})',
+                            f'openzfs-libzpool7 (>= {upstream_version})'],
+        'openzfs-zfs-zed': [module_dependency, f'openzfs-zfsutils (>= {version})',
+                           f'openzfs-libnvpair3 (>= {upstream_version})',
+                           f'openzfs-libuutil3 (>= {upstream_version})',
+                           f'openzfs-libzfs7 (>= {upstream_version})'],
+        'openzfs-zfsutils': [module_dependency, *[f'{name} (= {version})' for name in (
+            'openzfs-libnvpair3', 'openzfs-libuutil3', 'openzfs-libzfs7', 'openzfs-libzpool7',
+        )]],
+        **{f'{name}-dbgsym': [f'{name} (= {version})'] for name in debug_symbols},
+    }
+    for name, record in selected.items():
+        dependencies = [' '.join(group.split()) for group in record.get('Depends', '').split(',')
+                        if re.search(r'\bopenzfs-', group)]
+        require(sorted(dependencies) == sorted(internal_dependencies.get(name, [])),
+                f'{name}: internal dependency contract differs')
+    utilities = {name.strip() for name in selected['openzfs-zfsutils'].get('Provides', '').split(',')}
+    require(utilities == {'openzfs', 'openzfsutils'}, 'utilities archive aliases differ')
+    for flavor, alias in (('production', 'openzfs-zfs-modules'), ('debug', 'openzfs-zfs-modules-dbg')):
+        name = f'openzfs-zfs-modules-{kernel}-{flavor}+truenas'
+        record = selected[name]
+        require(record.get('Provides') == alias, f'{name}: module alias differs')
+        require(record.get('Depends') == f'linux-image-{kernel}-{flavor}+truenas | linux-image-amd64',
+                f'{name}: kernel ABI dependency differs')
+        require(record.get('Recommends') == 'openzfsutils', f'{name}: utilities recommendation differs')
+
+
+def check_built_packages(package_dir, lock):
+    records = []
+    for archive in sorted((*package_dir.glob('*.deb'), *package_dir.glob('*.udeb'))):
+        control = subprocess.check_output(['dpkg-deb', '--field', str(archive)], text=True, timeout=30)
+        record = Parser().parsestr(control)
+        require(all(len(record.get_all(field, [])) <= 1 for field in record.keys()),
+                f'{archive.name}: duplicate archive control field')
+        require(record.get('Package') is not None, f'{archive.name}: missing package identity')
+        records.append(record)
+    check_package_records(records, lock)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--recipe-only', action='store_true')
     parser.add_argument('--source-root', type=Path, default=ROOT / 'sources')
+    parser.add_argument('--package-dir', type=Path)
     args = parser.parse_args()
     manifest = yaml.safe_load((ROOT / 'conf/build.manifest').read_text())
     lock = tomllib.loads((ROOT / 'conf/fork-source-lock.toml').read_text())
@@ -158,9 +254,12 @@ def main():
             check_openzfs_package_controls(
                 (args.source_root / 'openzfs/contrib/debian/control').read_text(), openzfs,
             )
-    except (KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
+        if args.package_dir is not None:
+            check_built_packages(args.package_dir, lock)
+    except (KeyError, OSError, ValueError, subprocess.SubprocessError) as error:
         raise SystemExit(f'Native ACL contract failed: {error}') from error
-    print('Native ACL recipe contract passed' if args.recipe_only else 'Native ACL source contract passed')
+    print('Native ACL package contract passed' if args.package_dir is not None else
+          'Native ACL recipe contract passed' if args.recipe_only else 'Native ACL source contract passed')
 
 
 if __name__ == '__main__':

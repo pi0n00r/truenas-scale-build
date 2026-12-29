@@ -1155,7 +1155,8 @@ repo = "https://github.com/truenas/zfs"
 branch = "2cd526551707770b70004f3c96f011c24c532b21"
 commit = "2cd526551707770b70004f3c96f011c24c532b21"
 version = "2.4.5"
-debian_version = "2.4.5-1genasis1"
+prepared_changelog_version = "2.4.5-1genasis1"
+debian_version = "2.4.5-1genasis2"
 
 [midcli]
 repo = "https://github.com/pi0n00r/genasis-midcli"

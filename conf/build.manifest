@@ -425,6 +425,7 @@ sources:
   repo: https://github.com/truenas/nfs4xdr-acl-tools
   branch: c03960eaa743354243cbdfc3da703e339afd2504
 - name: openzfs
+  debian_version: 2.4.5-1genasis2
   repo: https://github.com/truenas/zfs
   batch_priority: 0
   branch: 2cd526551707770b70004f3c96f011c24c532b21
@@ -454,6 +455,7 @@ sources:
   generate_version: false
   subpackages:
     - name: openzfs-dbg
+      debian_version: 2.4.5-1genasis2
       batch_priority: 0
       env:
         KVERS: "$(shell apt info linux-headers-truenas-debug-amd64 | awk '/Source:/ { print $$2}' | sed 's/linux-//')"

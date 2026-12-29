@@ -8,6 +8,7 @@ import contextlib
 import json
 import logging
 import os
+import re
 
 from scale_build.exceptions import CallError
 from scale_build.utils.run import run
@@ -38,6 +39,7 @@ class Package(BootstrapMixin, BuildPackageMixin, BuildCleanMixin, CCacheMixin, G
         generate_version=True, predepscmd=None, deps_path=None, subdir=None, deoptions=None, jobs=None,
         buildcmd=None, tmpfs=True, tmpfs_size=12, batch_priority=100, env=None, identity_file_path=None,
         build_constraints=None, debian_fork=False, source_name=None, depscmd=None, supports_ccache=False,
+        debian_version=None,
     ):
         self.name = name
         self.source_name = source_name or name
@@ -50,6 +52,14 @@ class Package(BootstrapMixin, BuildPackageMixin, BuildCleanMixin, CCacheMixin, G
         self.depscmd = depscmd or []
         self.explicit_deps = set(explicit_deps or set()) | MANDATORY_EXPLICIT_DEPS
         self.generate_version = generate_version
+        if debian_version is not None:
+            if generate_version:
+                raise CallError('debian_version requires generate_version=false')
+            if not isinstance(debian_version, str) or not re.fullmatch(
+                r'(?:[0-9]+:)?[0-9](?:[A-Za-z0-9.+~\-]*[A-Za-z0-9.+~])?', debian_version,
+            ):
+                raise CallError('Invalid explicit Debian package version')
+        self.debian_version = debian_version
         self.predepscmd = predepscmd or []
         self.deps_path = deps_path
         self.subdir = subdir
@@ -164,7 +174,7 @@ class Package(BootstrapMixin, BuildPackageMixin, BuildCleanMixin, CCacheMixin, G
             # TODO: Do see why that is so
             return True
 
-        source_hash = self.source_hash
+        source_hash = self.build_hash
         existing_hash = None
         if os.path.exists(self.hash_path):
             with open(self.hash_path, 'r') as f:
@@ -179,6 +189,11 @@ class Package(BootstrapMixin, BuildPackageMixin, BuildCleanMixin, CCacheMixin, G
     @property
     def source_hash(self):
         return run(['git', '-C', self.source_path, 'rev-parse', '--verify', 'HEAD'], log=False).stdout.strip()
+
+    @property
+    def build_hash(self):
+        source_hash = self.source_hash
+        return source_hash if self.debian_version is None else f'{source_hash}:debian_version={self.debian_version}'
 
     @property
     def rebuild(self):
