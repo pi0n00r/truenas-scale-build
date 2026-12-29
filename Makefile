@@ -59,7 +59,10 @@ check_admin_packages:
 check_native_acl_contract: check
 	@./venv-${COMMIT_HASH}/bin/python3 scripts/check-native-acl-contract.py
 
-iso: check_vendor_payload check_middleware_notice_boundary check_25_04_surface_parity check verify_source_revisions check_native_acl_contract preflight_branding check_version_package check_admin_packages
+check_native_acl_packages: check_native_acl_contract
+	@./venv-${COMMIT_HASH}/bin/python3 scripts/check-native-acl-contract.py --recipe-only --package-dir tmp/pkgdir
+
+iso: check_vendor_payload check_middleware_notice_boundary check_25_04_surface_parity check verify_source_revisions check_native_acl_packages preflight_branding check_version_package check_admin_packages
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build iso
 	@./scripts/audit-iso-branding.sh tmp/release/TrueNAS-SCALE-${TRUENAS_VERSION}-${TRUENAS_VENDOR}.iso
 verify_fork_payload: check
@@ -71,7 +74,7 @@ ifeq ($(PACKAGES),"")
 else
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build packages --packages ${PACKAGES}
 endif
-update: check_vendor_payload check_middleware_notice_boundary check verify_source_revisions check_native_acl_contract preflight_branding check_version_package check_admin_packages
+update: check_vendor_payload check_middleware_notice_boundary check verify_source_revisions check_native_acl_packages preflight_branding check_version_package check_admin_packages
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build update
 validate_manifest: check
 	. ./venv-${COMMIT_HASH}/bin/activate && scale_build validate --no-validate-system_state

@@ -1,6 +1,7 @@
 import contextlib
 import json
 import os
+import shlex
 import shutil
 
 from datetime import datetime
@@ -92,14 +93,8 @@ class BuildPackageMixin:
                 f'cd {self.package_source} && {prebuild_command}', 'Failed to execute prebuildcmd command'
             )
 
-        # Make a programmatically generated version for this build
-        generate_version_flags = ''
-        if self.generate_version:
-            generate_version_flags = f' -v {datetime.today().strftime("%Y%m%d%H%M%S")}~truenas+1 '
-
         self.run_in_chroot(
-            f'cd {self.package_source} && dch -b -M {generate_version_flags}--force-distribution '
-            '--distribution bullseye-truenas-unstable \'Tagged from truenas-build\'',
+            f'cd {self.package_source} && {self.changelog_command}',
             'Failed dch changelog'
         )
 
@@ -121,9 +116,21 @@ class BuildPackageMixin:
             f.write('\n'.join(built_packages))
 
         with open(self.hash_path, 'w') as f:
-            f.write(self.source_hash)
+            f.write(self.build_hash)
 
         self.delete_overlayfs()
+
+    @property
+    def changelog_command(self):
+        command = 'dch -b -M '
+        if self.debian_version is not None:
+            command = f'dch --no-conf -b -M -v {shlex.quote(self.debian_version)} '
+        elif self.generate_version:
+            command += f' -v {datetime.today().strftime("%Y%m%d%H%M%S")}~truenas+1 '
+        return (
+            command + '--force-distribution --distribution bullseye-truenas-unstable '
+            "'Tagged from truenas-build'"
+        )
 
     def execute_pre_depends_commands(self):
         for predep_entry in self.predepscmd:

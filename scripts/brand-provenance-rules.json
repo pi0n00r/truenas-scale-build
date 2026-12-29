@@ -1,6 +1,38 @@
 {
   "rules": [
     {
+      "id": "reviewed-263-explicit-debian-version-0",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed package-version correction preserves inherited package identifiers, source provenance, distribution and changelog labels; these are build compatibility metadata and regression-test expectations, not appliance display branding.",
+      "path": "^recipe/scale_build/packages/build\\.py$",
+      "kind": "^content$",
+      "sha256": "^c3d9953b668d9df2061032f7a7f8caa55a050cf1708bca8e269f9882d498f8ee$"
+    },
+    {
+      "id": "reviewed-263-explicit-debian-version-1",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed package-version correction preserves inherited package identifiers, source provenance, distribution and changelog labels; these are build compatibility metadata and regression-test expectations, not appliance display branding.",
+      "path": "^recipe/scale_build/packages/package\\.py$",
+      "kind": "^content$",
+      "sha256": "^029519a940b9bd8639c35a9e67cc20ff3cf5fbd6b0b585f0f448daa59690aede$"
+    },
+    {
+      "id": "reviewed-263-explicit-debian-version-2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed package-version correction preserves inherited package identifiers, source provenance, distribution and changelog labels; these are build compatibility metadata and regression-test expectations, not appliance display branding.",
+      "path": "^recipe/scale_build/utils/manifest\\.py$",
+      "kind": "^content$",
+      "sha256": "^be9618369e454c6b5ef20ccaa9952f70b621cda0796922e0d31b4a7a847b6d26$"
+    },
+    {
+      "id": "reviewed-263-explicit-debian-version-3",
+      "classification": "upstream_dependency",
+      "rationale": "Exact reviewed package-version correction preserves inherited package identifiers, source provenance, distribution and changelog labels; these are build compatibility metadata and regression-test expectations, not appliance display branding.",
+      "path": "^recipe/scale_build/tests/unit/test_debian_version\\.py$",
+      "kind": "^content$",
+      "sha256": "^edef539f419e6950406a65ca7674e1300ab102ec16330cd93c9eb92ab40cbc10$"
+    },
+    {
       "id": "reviewed-263-package-compatibility-preflight",
       "classification": "upstream_dependency",
       "rationale": "Exact source preflight verifies the effective OpenZFS utilities aliases and library ABI after reviewed metadata preparation; inherited component paths, package names and API identifiers remain required integration checks rather than appliance branding.",
@@ -14,7 +46,7 @@
       "rationale": "Exact 26.3 version with the framework CPU default unchanged and native ACL source gates before builds; inherited version variables, package names and ISO identifiers remain build provenance.",
       "path": "^recipe/Makefile$",
       "kind": "^content$",
-      "sha256": "^3972e97585177c7ebe76ebf525e302e3650c4a389addac5f94f3367173d55b15$"
+      "sha256": "^0bcd8f5bcf91b6f68665c1b57f179db71af278f5417c1d58044bdf31cef46f16$"
     },
     {
       "id": "reviewed-263-manifest",
@@ -22,7 +54,7 @@
       "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^1154ea6810ccdd8b93615911a97c2a4af0f999acea7e964ba44f8537d1dffd16$"
+      "sha256": "^7ec1af56467661632cb4a8d98cfcfb486dcef7cc64734028a95dcf25360c8c2b$"
     },
     {
       "id": "reviewed-263-lock",
@@ -30,7 +62,7 @@
       "rationale": "Exact 26.3 candidate source lock binds reviewed B2/restic middleware and B2-first WebUI baseline-diff paths plus native ACL integration while preserving other selected sources; inherited repository and source-path names are provenance, not appliance branding.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^2d90a438c9d510417ef2bd63c2f95ef5ea39a0eff04d0197c1e0b24b6403c02d$"
+      "sha256": "^9d50c702ebed39b27bd16a5f39b6fddfd7c42a2bbb3aa18ae9b6ce5d3695ba87$"
     },
     {
       "id": "reviewed-263-native-acl-contract",
@@ -38,7 +70,7 @@
       "rationale": "Exact native ACL source guard checks the downstream source repositories, CONFIG_TRUENAS and kernel configuration paths; these identifiers enforce integration compatibility and are not display branding.",
       "path": "^recipe/scripts/check\\-native\\-acl\\-contract\\.py$",
       "kind": "^content$",
-      "sha256": "^8f0ad54ba712a153725f6139d3d8f061eb8293e0d595e1e6174461c6a899d8a8$"
+      "sha256": "^e70c22d1271142cba8a8c74aa774aba0bdc69d95a6279c5a52c1c55610d6b5cc$"
     },
     {
       "id": "reviewed-263-native-acl-contract-tests",
@@ -46,7 +78,7 @@
       "rationale": "Exact native ACL regression tests use upstream branch and kernel configuration identifiers in test fixtures and rejection assertions; no appliance branding is introduced.",
       "path": "^recipe/scale_build/tests/unit/test_native_acl_contract\\.py$",
       "kind": "^content$",
-      "sha256": "^19dcd5e934c3656d457bb02d4844fc01417c36a957c4a38fe32694a5aa8e4482$"
+      "sha256": "^f3f4074bea6b16a20f60ec6f2cf95bd2bbe2d013aa7f6ac6c58712452014a707$"
     },
     {
       "id": "reviewed-263-native-acl-qualification",
@@ -54,7 +86,7 @@
       "rationale": "Exact qualification document identifies the selected downstream ZFS, kernel and ACL tools and required kernel configuration; upstream names explain provenance and do not claim affiliation or runtime acceptance.",
       "path": "^recipe/docs/NATIVE\\-NFSV4\\-ACL\\.md$",
       "kind": "^content$",
-      "sha256": "^194d49676740a2206726b72ae8f362c551bca4061eef5c2b6e6e6356db44714c$"
+      "sha256": "^9c879d5543634916c1b5f6f2a2e4d5799a13f38e4e72077e9d164a9a30fb9e8c$"
     },
     {
       "id": "reviewed-263-release-notes-draft",
@@ -62,7 +94,7 @@
       "rationale": "Exact draft release notes identify the selected ZFS repository and required CONFIG_TRUENAS compatibility setting while leaving installed acceptance pending; upstream attribution remains preserved.",
       "path": "^recipe/docs/RELEASE\\-NOTES\\-26\\.3\\.md$",
       "kind": "^content$",
-      "sha256": "^1fd74127aa46130eaa4119fb50b176aa2e29eb2dd1340c684a55d01231a5b8fe$"
+      "sha256": "^aafc273896a3ef027d638dcabaedbfd981d5a7effdcffa4524d5ee4e65efcd32$"
     },
     {
       "id": "reviewed-2629-makefile",

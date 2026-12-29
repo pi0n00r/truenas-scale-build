@@ -39,7 +39,7 @@ This release incorporates the correction documented in
 Linux OpenZFS source did not implement the intended native NFSv4 ACL path.
 The candidate selects `truenas/zfs` commit
 `2cd526551707770b70004f3c96f011c24c532b21` at OpenZFS 2.4.5, with distinct
-production/debug Debian packages `2.4.5-1genasis1`. It retains Linux 6.12.113
+production/debug Debian packages `2.4.5-1genasis2`. It retains Linux 6.12.113
 and verifies `CONFIG_TRUENAS=y` after resolving each kernel configuration.
 This is a downstream ZFS integration, not an ACL-only source patch.
 

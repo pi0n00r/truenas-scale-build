@@ -69,6 +69,7 @@ INDIVIDUAL_REPO_SCHEMA = {
         'deps_path': {'type': 'string'},
         'supports_ccache': {'type': 'boolean'},
         'generate_version': {'type': 'boolean'},
+        'debian_version': {'type': 'string', 'minLength': 1},
         'explicit_deps': {
             'type': 'array',
             'items': {'type': 'string'},
