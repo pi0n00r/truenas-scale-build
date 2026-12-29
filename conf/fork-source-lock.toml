@@ -409,8 +409,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "3f73031b9b37b64389ecd6043d29c7b1175e5611"
-commit = "3f73031b9b37b64389ecd6043d29c7b1175e5611"
+branch = "3c472968a261b85e57d23e9110a84230e37f78f6"
+commit = "3c472968a261b85e57d23e9110a84230e37f78f6"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.ts",
