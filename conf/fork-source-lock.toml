@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "fec792af1f391995888503689a0b41302122aa93"
-commit = "fec792af1f391995888503689a0b41302122aa93"
+branch = "91f1e887e1b6eb4e38fd354470785ce220bc8b2c"
+commit = "91f1e887e1b6eb4e38fd354470785ce220bc8b2c"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "tests/unit/test_truenas_files_packaging.py",
@@ -404,6 +404,7 @@ modified_paths = [
   "src/middlewared/middlewared/pytest/unit/plugins/test_cloud_backup_b2.py",
   "src/middlewared/middlewared/pytest/unit/plugins/test_cloud_backup_sync.py",
   "src/middlewared/middlewared/rclone/remote/b2.py",
+  "src/middlewared/middlewared/pytest/unit/etc_files/test_systemd.py",
 ]
 
 [truenas_webui]

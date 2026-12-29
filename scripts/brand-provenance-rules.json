@@ -1,6 +1,22 @@
 {
   "rules": [
     {
+      "id": "reviewed-263-pseudo-service-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "Exact release manifest selects the reviewed pseudo-service startup correction. Inherited source repositories and package names are required build provenance, not product presentation.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^7cfe5d5abbf653a200cdffed3f1aee438d3534b70515f06edc866bdb8caf137c$"
+    },
+    {
+      "id": "reviewed-263-pseudo-service-source-lock",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source lock binds the two-file pseudo-service fix and regression test. Repository, component and test path identifiers are source provenance, not appliance display branding.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^c88d6cfb8bcad8f378c96417dfb4485f69650ef9cbd4a3ad4aab186748c09903$"
+    },
+    {
       "id": "reviewed-263-admin-home-packaging-test-path",
       "classification": "upstream_dependency",
       "rationale": "Exact selected-source regression-test filename identifies the inherited package ownership contract, not appliance display branding. Reviewed test content SHA256 fdd3a94fdca093c2756dcdf0def9d302788aab493949bfb6d712d8d66ced0a69; PATH inventory carries the exact path, matched token and segment rather than a file hash.",
