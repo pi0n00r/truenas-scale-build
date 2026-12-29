@@ -6,9 +6,11 @@
 
 import os
 import shutil
+import subprocess
 import tempfile
 import unittest
 
+from pathlib import Path
 from unittest.mock import patch
 
 from scale_build.exceptions import CallError
@@ -17,6 +19,20 @@ from scale_build.utils import cpu_profile
 
 
 class TestCpuProfile(unittest.TestCase):
+    def test_incus_build_uses_available_processors(self):
+        script = Path(__file__).resolve().parents[3] / 'scripts/incus/build.sh'
+        command = next(line for line in script.read_text().splitlines() if line.startswith('dpkg-buildpackage '))
+        for processors in (2, 8):
+            with self.subTest(processors=processors):
+                stubs = (
+                    f"nproc() {{ printf '%s\\n' {processors}; }}\n"
+                    "dpkg-buildpackage() { printf '%s\\n' \"$@\"; }\n"
+                )
+                result = subprocess.run(
+                    ['bash', '-eu', '-c', stubs + command], check=True, capture_output=True, text=True,
+                )
+                self.assertEqual(result.stdout.splitlines(), ['-us', '-uc', '-b', f'-j{processors}'])
+
     def test_explicit_v3_is_not_redirected(self):
         self.assertEqual(cpu_profile.profile_flags('x86-64-v3'), '-march=x86-64-v3')
 

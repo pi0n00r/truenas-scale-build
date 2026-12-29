@@ -14,7 +14,7 @@
       "rationale": "Exact 26.3 candidate recipe selects scoped B2/restic middleware, the B2-first WebUI retaining Storj, and downstream native NFSv4 ACL source with distinct Debian revisions; inherited component repositories, kernel configuration and package identifiers remain required build provenance.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^7dbe3489eeaa84ac5888bd83dc46dc2e9f3809de3eae9797334e2f4569a3ce48$"
+      "sha256": "^348832bcb22f2165a809fa4f8d67867df61da9b4e351827836cc996f18d73e2e$"
     },
     {
       "id": "reviewed-263-lock",
@@ -22,7 +22,7 @@
       "rationale": "Exact 26.3 candidate source lock binds reviewed B2/restic middleware and B2-first WebUI baseline-diff paths plus native ACL integration while preserving other selected sources; inherited repository and source-path names are provenance, not appliance branding.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^26e314c03a3326b586583ee24c559f0e95a9f114cb5fe013e68da3531ddc30a8$"
+      "sha256": "^d6da978f103c28411b400a2c3293c0b95d22c16403f51498890219a63d1acd64$"
     },
     {
       "id": "reviewed-263-native-acl-contract",

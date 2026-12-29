@@ -29,4 +29,4 @@ cd "$build_dir"
 dpkg-checkbuilddeps
 # Build Debian packages and preserve their source, notices and buildinfo.
 dpkg-source -b .
-dpkg-buildpackage -us -uc -b -j4
+dpkg-buildpackage -us -uc -b -j"$(nproc)"

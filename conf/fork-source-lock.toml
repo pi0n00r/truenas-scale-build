@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "92e84a9f1156aa6f65b12888989fad33d770206f"
-commit = "92e84a9f1156aa6f65b12888989fad33d770206f"
+branch = "26360a494c74742d2cca73989bd02827e747cda7"
+commit = "26360a494c74742d2cca73989bd02827e747cda7"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "src/freenas/debian/rules",
