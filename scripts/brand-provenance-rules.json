@@ -148,7 +148,7 @@
     {
       "id": "reviewed-2629-update-notice-access",
       "classification": "upstream_dependency",
-      "rationale": "Exact 26.2.10 candidate source with inert, hash-bound Nextcloud 34 host bundle staging; inherited TrueNAS package and upstream compatibility names remain build provenance. Bound to exact file bytes.",
+      "rationale": "Exact reviewed update builder without app-specific bundle staging; inherited TrueNAS package and upstream compatibility names remain build provenance. Bound to exact file bytes.",
       "path": "^recipe/scale_build/image/update\\.py$",
       "kind": "^content$",
       "sha256": "^1e3af0015e6798522f1a338f4bd8a2ea792c0c9ab5b90c608bce360a7ae793e5$"

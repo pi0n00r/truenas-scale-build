@@ -149,8 +149,8 @@ limits memory use on a 20 GB builder.
 
 The geNASis image build contains the generic Apps catalog service. It does
 not take an NC34 host bundle as an input or install app-specific host source.
-An operator may separately select the published `stable` train's
-`genasis-nextcloud34` package through Apps. The installer's Optimize for
+An operator may separately review the current Nextcloud offering in the
+`stable` Apps catalog. The catalog supplies its current identity and version. The installer's Optimize for
 Nextcloud marker does not install, start, or upgrade an app. Its separate
 one-time suggestion opens the current catalog listing for review, with the
 eligible package version supplied by the catalog at selection time.
