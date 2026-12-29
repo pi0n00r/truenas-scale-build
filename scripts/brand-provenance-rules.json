@@ -1,6 +1,70 @@
 {
   "rules": [
     {
+      "id": "reviewed-262102-makefile",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.2.10.2 source-only version and native ACL preflight targets retain inherited build variables and ISO identifiers; this branch has no binary deliverables.",
+      "path": "^recipe/Makefile$",
+      "kind": "^content$",
+      "sha256": "^0c9f90ba6c71e95bc3223584e98fbb525d2ff7763abb8ca34786f8e94237b5f0$"
+    },
+    {
+      "id": "reviewed-262102-readme",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source-only ACL correction scope, required upstream attribution and compatibility instructions retain component names; no runtime acceptance or binary release is claimed.",
+      "path": "^recipe/README\\.md$",
+      "kind": "^content$",
+      "sha256": "^7a9c9020ae24c668a7611314f1cfe3dc7367c86aa5e89ad3fec533b22e8f64c2$"
+    },
+    {
+      "id": "reviewed-262102-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "Exact fix-only source recipe selects downstream native ACL integration, distinct Debian revision and both required utilities aliases; inherited package, kernel and repository identifiers are build provenance.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^662e9482112e818048bdecdc1e84a4704fb5cabe3b4404241228de2525cca8c6$"
+    },
+    {
+      "id": "reviewed-262102-lock",
+      "classification": "upstream_dependency",
+      "rationale": "Exact fix-only source lock binds the reviewed downstream native ACL commit and distinct Debian revision while preserving delivered middleware and WebUI pins; inherited names are required provenance.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^d2fb0769e780d2ca314ef0a71962411fbd84f45514c6c56a6c4dbbf560939abe$"
+    },
+    {
+      "id": "reviewed-262102-native-acl-contract",
+      "classification": "upstream_dependency",
+      "rationale": "Exact native ACL and package metadata guard checks upstream repositories, native kernel hooks and effective utilities aliases; technical configuration and dependency names are integration contracts.",
+      "path": "^recipe/scripts/check\\-native\\-acl\\-contract\\.py$",
+      "kind": "^content$",
+      "sha256": "^8f0ad54ba712a153725f6139d3d8f061eb8293e0d595e1e6174461c6a899d8a8$"
+    },
+    {
+      "id": "reviewed-262102-native-acl-tests",
+      "classification": "upstream_dependency",
+      "rationale": "Exact regression tests retain upstream repository and kernel names in fixtures and rejection assertions, and exercise both effective package controls without package builds.",
+      "path": "^recipe/scale_build/tests/unit/test_native_acl_contract\\.py$",
+      "kind": "^content$",
+      "sha256": "^19dcd5e934c3656d457bb02d4844fc01417c36a957c4a38fe32694a5aa8e4482$"
+    },
+    {
+      "id": "reviewed-262102-native-acl-qualification",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source-only correction and later release qualification document preserves upstream attribution, native configuration requirements and package compatibility; installed acceptance remains unclaimed.",
+      "path": "^recipe/docs/NATIVE\\-NFSV4\\-ACL\\.md$",
+      "kind": "^content$",
+      "sha256": "^194d49676740a2206726b72ae8f362c551bca4061eef5c2b6e6e6356db44714c$"
+    },
+    {
+      "id": "reviewed-262102-package-preflight",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source preflight verifies the effective OpenZFS utilities aliases and library ABI after reviewed metadata preparation; inherited component paths, package names and API identifiers remain required integration checks rather than appliance branding.",
+      "path": "^recipe/scripts/verify\\-fork\\-payload\\.py$",
+      "kind": "^content$",
+      "sha256": "^5e88fc4a6b03b5e2934f87d84e477b52fc5682e6305df4af59800173f9d08926$"
+    },
+    {
       "id": "reviewed-262101-makefile",
       "classification": "upstream_dependency",
       "rationale": "Exact 26.2.10.1 version and unmodified framework default with explicit profile selection for package, update and ISO stages; inherited package and ISO identifiers are build provenance.",

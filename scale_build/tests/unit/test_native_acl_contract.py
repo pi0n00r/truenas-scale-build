@@ -46,6 +46,51 @@ class NativeACLContractTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'native ACL tools must be installed'):
             contract.check_recipe(self.manifest, self.lock)
 
+    def test_effective_openzfs_package_controls(self):
+        control = (
+            'Source: openzfs-linux\nBuild-Depends: libtool,\n\n'
+            'Package: openzfs-libzfs7\n\n'
+            'Package: openzfs-libzpool7\n\n'
+            'Package: openzfs-libzfs-dev\n\n'
+            'Package: openzfs-zfsutils\nProvides: openzfs\n'
+        )
+        recipe = self.sources['openzfs']
+        contract.check_openzfs_package_controls(control, recipe)
+        for provides in ('openzfsutils, openzfs', 'openzfs,\n openzfsutils'):
+            with self.subTest(provides=provides):
+                contract.check_openzfs_package_controls(control.replace('Provides: openzfs', f'Provides: {provides}'),
+                                                       recipe)
+        for provides in ('openzfsutils', 'openzfs-other', 'openzfsutils, openzfs-other'):
+            with self.subTest(missing_alias=provides):
+                with self.assertRaisesRegex(ValueError, 'utilities must provide'):
+                    contract.check_openzfs_package_controls(
+                        control.replace('Provides: openzfs', f'Provides: {provides}'), recipe,
+                    )
+        misplaced = control.replace('Provides: openzfs', '') + '\nPackage: unrelated\nProvides: openzfsutils, openzfs\n'
+        with self.assertRaisesRegex(ValueError, 'utilities must provide'):
+            contract.check_openzfs_package_controls(misplaced, recipe)
+        for name in ('openzfs-libzfs7', 'openzfs-libzpool7', 'openzfs-libzfs-dev', 'openzfs-zfsutils'):
+            with self.subTest(missing_package=name):
+                with self.assertRaisesRegex(ValueError, f'effective control lacks {name}'):
+                    contract.check_openzfs_package_controls(control.replace(f'Package: {name}', 'Package: unrelated'),
+                                                           recipe)
+        with self.assertRaisesRegex(ValueError, 'duplicate binary package'):
+            contract.check_openzfs_package_controls(control + '\nPackage: openzfs-zfsutils\n', recipe)
+
+    def test_each_openzfs_package_requires_reviewed_metadata_preparation(self):
+        openzfs = self.sources['openzfs']
+        for package in (openzfs, *openzfs['subpackages']):
+            with self.subTest(package=package['name']):
+                commands = package['predepscmd']
+                compatibility = commands.pop()
+                with self.assertRaisesRegex(ValueError, 'reviewed package metadata preparation'):
+                    contract.check_recipe(self.manifest, self.lock)
+                commands.append(compatibility)
+                commands.append('false')
+                with self.assertRaisesRegex(ValueError, 'reviewed package metadata preparation'):
+                    contract.check_openzfs_package_controls('', openzfs)
+                commands.pop()
+
     def test_each_kernel_configuration_must_be_checked(self):
         kernel = self.sources['kernel']
         for package in (kernel, *kernel['subpackages']):

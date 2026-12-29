@@ -2,6 +2,8 @@
 
 import argparse
 import re
+import subprocess
+import tempfile
 import tomllib
 from pathlib import Path
 
@@ -14,6 +16,46 @@ ROOT = Path(__file__).resolve().parents[1]
 def require(condition, message):
     if not condition:
         raise ValueError(message)
+
+
+def openzfs_predeps(package):
+    flavor = {'openzfs': 'production', 'openzfs-dbg': 'debug'}[package['name']]
+    expected = [
+        'cp -r contrib/debian debian',
+        "sed -i 's/libtool,/libtool, "
+        f"linux-image-truenas-{flavor}-amd64, linux-headers-truenas-{flavor}-amd64,/' debian/control",
+        "sed -i 's/^Provides: openzfs$/Provides: openzfsutils, openzfs/' debian/control",
+    ]
+    require(package['predepscmd'] == expected,
+            f'{package["name"]}: reviewed package metadata preparation required')
+    return expected
+
+
+def check_openzfs_package_controls(control, recipe):
+    preparations = [(package, openzfs_predeps(package)) for package in (recipe, *recipe['subpackages'])]
+    for package, commands in preparations:
+        with tempfile.TemporaryDirectory(prefix='openzfs-control-') as temporary:
+            root = Path(temporary)
+            source = root / 'contrib/debian/control'
+            source.parent.mkdir(parents=True)
+            source.write_text(control)
+            for command in commands:
+                subprocess.run(['sh', '-eu', '-c', command], cwd=root, check=True, capture_output=True)
+            effective = (root / 'debian/control').read_text()
+        paragraphs = re.split(r'\n[ \t]*\n', effective)
+        binaries = {}
+        for paragraph in paragraphs:
+            name = re.search(r'^Package: ([^\n]+)$', paragraph, re.M)
+            if name:
+                require(name[1] not in binaries, f'{package["name"]}: duplicate binary package {name[1]}')
+                binaries[name[1]] = paragraph
+        for name in ('openzfs-libzfs7', 'openzfs-libzpool7', 'openzfs-libzfs-dev', 'openzfs-zfsutils'):
+            require(name in binaries, f'{package["name"]}: effective control lacks {name}')
+        utilities = re.sub(r'\n[ \t]+', ' ', binaries['openzfs-zfsutils'])
+        provides = re.search(r'^Provides: (.+)$', utilities, re.M)
+        names = set() if not provides else {value.strip() for value in provides[1].split(',')}
+        require({'openzfs', 'openzfsutils'} <= names,
+                f'{package["name"]}: utilities must provide openzfs and openzfsutils for installer and modules')
 
 
 def check_recipe(manifest, lock):
@@ -46,6 +88,7 @@ def check_recipe(manifest, lock):
     stamp = f"sed -i '1s/(@VERSION@-1)/({version})/' contrib/debian/changelog.in"
     openzfs = sources['openzfs']
     for package in (openzfs, *openzfs['subpackages']):
+        openzfs_predeps(package)
         commands = package['prebuildcmd']
         require(stamp in commands, f'{package["name"]}: deterministic Debian revision required')
         require(
@@ -111,7 +154,11 @@ def main():
         check_recipe(manifest, lock)
         if not args.recipe_only:
             check_sources(args.source_root, lock['openzfs']['version'])
-    except (KeyError, OSError, ValueError) as error:
+            openzfs = next(source for source in manifest['sources'] if source['name'] == 'openzfs')
+            check_openzfs_package_controls(
+                (args.source_root / 'openzfs/contrib/debian/control').read_text(), openzfs,
+            )
+    except (KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
         raise SystemExit(f'Native ACL contract failed: {error}') from error
     print('Native ACL recipe contract passed' if args.recipe_only else 'Native ACL source contract passed')
 
