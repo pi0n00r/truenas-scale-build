@@ -1,6 +1,14 @@
 {
   "rules": [
     {
+      "id": "reviewed-262102-pool-property-source-revisions",
+      "classification": "upstream_dependency",
+      "rationale": "Exact source-revision checker maps the bounded pool-property binding fork to its upstream repository for ancestry verification; repository and component identifiers are required source provenance, not appliance display branding.",
+      "path": "^recipe/scripts/check\\-source\\-revisions\\.py$",
+      "kind": "^content$",
+      "sha256": "^5bfa81774586a48eb0763fc86841fbcfef7058e370534969bf1e4049825fd938$"
+    },
+    {
       "id": "reviewed-262102-explicit-debian-version-0",
       "classification": "upstream_dependency",
       "rationale": "Exact source-only package-version correction preserves inherited package identifiers, source provenance, distribution and changelog labels; these are build compatibility metadata and regression-test expectations, not appliance display branding.",
@@ -51,34 +59,34 @@
     {
       "id": "reviewed-262102-manifest",
       "classification": "upstream_dependency",
-      "rationale": "Exact fix-only source recipe selects downstream native ACL integration, explicit final Debian versions and both required utilities aliases; inherited package, kernel and repository identifiers are build provenance.",
+      "rationale": "Exact fix-only source recipe selects downstream native ACL integration, explicit final Debian versions and both required utilities aliases; inherited package, kernel and repository identifiers are build provenance. The bounded Python binding backport preserves the selected downstream pool-property ABI.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^a01d9dec29718a0ecaa9bd366c383cf76a6d9b6b17ac3a9edb78c3e92a304970$"
+      "sha256": "^378310d2d9a668f6cf4fa0fa2eaba049a9a68879004849985b15e1467df50b89$"
     },
     {
       "id": "reviewed-262102-lock",
       "classification": "upstream_dependency",
-      "rationale": "Exact fix-only source lock binds the reviewed downstream native ACL commit and prepared/final Debian revisions while preserving delivered middleware and WebUI pins; inherited names are required provenance.",
+      "rationale": "Exact fix-only source lock binds the reviewed downstream native ACL commit and prepared/final Debian revisions while preserving delivered middleware and WebUI pins; inherited names are required provenance. The Python binding lock records the exact upstream baseline and two reviewed backport paths.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^af09fb19491b651b3f9606d01539936a257f9c9b4fe3d8490cf443eaa1abd6fb$"
+      "sha256": "^a1e09dd4a77bd41d98cfe68ac87536204c66deaa635a8957d1d183c3394f5e05$"
     },
     {
       "id": "reviewed-262102-native-acl-contract",
       "classification": "upstream_dependency",
-      "rationale": "Exact native ACL and package metadata guard checks upstream repositories, native kernel hooks, effective utilities aliases and selected archive dependencies; technical configuration and dependency names are integration contracts.",
+      "rationale": "Exact native ACL and package metadata guard checks upstream repositories, native kernel hooks, effective utilities aliases and selected archive dependencies; technical configuration and dependency names are integration contracts. Complete ordered pool-property symbols, values, public names and the terminal assertion are required binding compatibility checks.",
       "path": "^recipe/scripts/check\\-native\\-acl\\-contract\\.py$",
       "kind": "^content$",
-      "sha256": "^e70c22d1271142cba8a8c74aa774aba0bdc69d95a6279c5a52c1c55610d6b5cc$"
+      "sha256": "^0b3692e431db18224c7e05838c6aa437f19a04fab06d2c3966a02f3b896cf5d4$"
     },
     {
       "id": "reviewed-262102-native-acl-tests",
       "classification": "upstream_dependency",
-      "rationale": "Exact regression tests retain upstream repository and kernel names in fixtures and rejection assertions, and exercise effective package controls and archive metadata contracts without package builds.",
+      "rationale": "Exact regression tests retain upstream repository and kernel names in fixtures and rejection assertions, and exercise effective package controls and archive metadata contracts without package builds. Negative fixtures reject incomplete, reordered or renamed pool-property tables and suppressed completeness assertions.",
       "path": "^recipe/scale_build/tests/unit/test_native_acl_contract\\.py$",
       "kind": "^content$",
-      "sha256": "^f3f4074bea6b16a20f60ec6f2cf95bd2bbe2d013aa7f6ac6c58712452014a707$"
+      "sha256": "^7c887ec0c8db829f4729fd66158f4b99933ce655ea43e92eb3cd8eac38c7df2a$"
     },
     {
       "id": "reviewed-262102-native-acl-qualification",
@@ -94,7 +102,7 @@
       "rationale": "Exact source preflight verifies the effective OpenZFS utilities aliases and library ABI after reviewed metadata preparation; inherited component paths, package names and API identifiers remain required integration checks rather than appliance branding.",
       "path": "^recipe/scripts/verify\\-fork\\-payload\\.py$",
       "kind": "^content$",
-      "sha256": "^5e88fc4a6b03b5e2934f87d84e477b52fc5682e6305df4af59800173f9d08926$"
+      "sha256": "^1748a7771ec1dd3ce5e55b3c6be0964b32a1d19cac17b7e8f36949309c71b029$"
     },
     {
       "id": "reviewed-262101-makefile",
