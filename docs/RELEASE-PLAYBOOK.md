@@ -34,8 +34,10 @@ Unknown status means inspect; it does not mean restart or clean.
   Record its identifier and rollback procedure. A backup is not a snapshot.
 - Record explicit NVIDIA input directory and hashes. Confirm it exists and
   contains the inputs consumed by the selected recipe before update assembly.
-- For the generic release, keep `GENASIS_CPU_PROFILE` unset and use
-  `sudo env -u GENASIS_CPU_PROFILE` at each privileged build stage.
+- Record one explicit CPU profile for the selected release and use it at every
+  privileged build stage. For 26.3.1 on Goldmont hardware, use
+  `sudo env GENASIS_CPU_PROFILE=goldmont`. A profile change requires a clean
+  package build epoch; do not reuse packages from another profile.
 - Preserve dependency inputs, package sources, licences, build scripts and
   submodules needed for corresponding-source delivery.
 - Run the recipe's revision, payload, notice-boundary, retained-surface and

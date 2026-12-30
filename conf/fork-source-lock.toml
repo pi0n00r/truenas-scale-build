@@ -6,8 +6,8 @@
 
 [truenas]
 repo = "https://github.com/pi0n00r/truenas-middleware"
-branch = "91f1e887e1b6eb4e38fd354470785ce220bc8b2c"
-commit = "91f1e887e1b6eb4e38fd354470785ce220bc8b2c"
+branch = "f50756e9f9747aa2fa104a1aa6753f957da05d23"
+commit = "f50756e9f9747aa2fa104a1aa6753f957da05d23"
 baseline_commit = "244b717370fe35fb9eefc3096acfbc25f12b57b6"
 modified_paths = [
   "tests/unit/test_truenas_files_packaging.py",
@@ -409,8 +409,8 @@ modified_paths = [
 
 [truenas_webui]
 repo = "https://github.com/pi0n00r/truenas-webui"
-branch = "b906cc4189f5cdf192b07241005e617327b6e124"
-commit = "b906cc4189f5cdf192b07241005e617327b6e124"
+branch = "3c472968a261b85e57d23e9110a84230e37f78f6"
+commit = "3c472968a261b85e57d23e9110a84230e37f78f6"
 baseline_commit = "c3992c3c3ea5339ce1caf10862a15735f9d03502"
 modified_paths = [
   "src/app/pages/signin/set-admin-password-form/set-admin-password-form.component.ts",
@@ -1021,6 +1021,16 @@ modified_paths = [
   "src/app/modules/forms/custom-selects/cloud-credentials-select/cloud-credentials-select.component.ts",
   "src/app/pages/data-protection/cloud-backup/cloud-backup-form/cloud-backup-form.component.html",
   "src/app/pages/data-protection/cloud-backup/cloud-backup-form/cloud-backup-form.component.spec.ts",
+  "src/app/directives/navigate-and-interact/navigate-and-highlight.service.ts",
+  "src/app/directives/navigate-and-interact/navigate-and-interact.service.spec.ts",
+  "src/app/modules/alerts/services/alert-link.interface.ts",
+  "src/app/modules/alerts/services/alert-link.service.spec.ts",
+  "src/app/modules/alerts/services/alert-link.service.ts",
+  "src/app/pages/apps/components/available-apps/available-apps-header/available-apps-header.component.ts",
+  "src/app/pages/apps/components/available-apps/available-apps.component.spec.ts",
+  "src/app/pages/apps/components/available-apps/available-apps.component.ts",
+  "src/app/pages/apps/store/apps-filter-store.service.spec.ts",
+  "src/app/pages/apps/store/apps-filter-store.service.ts",
 ]
 
 [truenas_pyos]
@@ -1032,8 +1042,8 @@ modified_paths = ["debian/python3-truenas-pyos.links"]
 
 [truenas_spdk]
 repo = "https://github.com/pi0n00r/truenas_spdk"
-branch = "65cb8c7e3a53bd9df89694b185212cfe38bda1c3"
-commit = "65cb8c7e3a53bd9df89694b185212cfe38bda1c3"
+branch = "a58ec6f526b46185ca0b46e4ade412ec186c14e2"
+commit = "a58ec6f526b46185ca0b46e4ade412ec186c14e2"
 baseline_commit = "32190d18842e7254af267f4b01beb80ba66a00e1"
 modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 

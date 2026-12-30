@@ -1,6 +1,115 @@
 {
   "rules": [
     {
+      "id": "reviewed-2631-cpu-reference-hardware",
+      "classification": "upstream_dependency",
+      "rationale": "Exact candidate release notes name the TrueNAS Mini R only as a publicly documented Intel Atom C3758 CPU example, with no affiliation or endorsement claim; the linked i3 is an instruction-feature example, not installed acceptance.",
+      "path": "^recipe/docs/RELEASE-NOTES-26\\.3\\.1\\.md$",
+      "kind": "^content$",
+      "sha256": "^6084eee2a0e4d7020d7dcce99177d97c65c6e9c8b5dd10ce0966fb505b0550c7$"
+    },
+    {
+      "id": "reviewed-2631-final-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 manifest retains upstream source URLs and compatibility names needed to reproduce the appliance; current geNASis catalog selection is separately resolved at runtime.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^088ae3864822f24e58f0aad7db50c2f93946eee61833d9382da858249cab93c9$"
+    },
+    {
+      "id": "reviewed-2631-final-source-lock",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 lock records upstream source and path identities for reproducible provenance; its WebUI and middleware commits are the selected generic catalog offer sources.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^8a33ac9e722e5f58d99666bab7f735324c24e39df9cf4e39b7baed683c48e364$"
+    },
+    {
+      "id": "reviewed-2631-generic-update-builder",
+      "classification": "upstream_dependency",
+      "rationale": "Exact update builder removes optional NC34 host-bundle staging. Remaining inherited TrueNAS package and compatibility names are build provenance, not appliance branding.",
+      "path": "^recipe/scale_build/image/update\\.py$",
+      "kind": "^content$",
+      "sha256": "^aa4624af289842b37b4068098bdce4499ceccce7572ce3c0a3962387afb61b27$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-1",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TrueNasVersionsMismatch\\ =\\ 'TrueNASVersionsMismatch',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-2",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandConnectionPending\\ =\\ 'TruecommandConnectionPending',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-3",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandConnectionDisabled\\ =\\ 'TruecommandConnectionDisabled',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-4",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandContainerHealth\\ =\\ 'TruecommandContainerHealth',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-webui-alert-interface-5",
+      "classification": "upstream_dependency",
+      "rationale": "Exact inherited alert class identifier remains part of the typed middleware/WebUI compatibility interface; the changed offer identifier is ReviewNextcloud.",
+      "path": "^truenas_webui/src/app/enums/alert\\-class\\-name\\.enum\\.ts$",
+      "kind": "^content$",
+      "line_text": "\\ \\ TruecommandConnectionHealth\\ =\\ 'TruecommandConnectionHealth',",
+      "sha256": "^06b8b50f486ea8475fc264410d6ebdac80337c48f59de39bbf88c09aeb53c481$"
+    },
+    {
+      "id": "reviewed-2631-makefile",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate makefile preserves inherited build paths, source URLs and compatibility names as provenance; the release selects an explicit Goldmont build target and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/Makefile$",
+      "kind": "^content$",
+      "sha256": "^60dc12c237d7b0b7b7801e695655ed85c233c45f2b4d01f9b0d0da3be4b8abbc$"
+    },
+    {
+      "id": "reviewed-2631-manifest",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate manifest preserves inherited build paths, source URLs and compatibility names as provenance; the release selects an explicit Goldmont build target and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/conf/build\\.manifest$",
+      "kind": "^content$",
+      "sha256": "^ddc2a9686d78c0710a6506ceea3c65f7adc447ec628e881637677898a9eb4654$"
+    },
+    {
+      "id": "reviewed-2631-source-lock",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate source-lock preserves inherited build paths, source URLs and compatibility names as provenance; the release selects an explicit Goldmont build target and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
+      "kind": "^content$",
+      "sha256": "^aed2e56d1be053165bbf6d531d09fd78551453fa047fddc597acd2dd71c96cca$"
+    },
+    {
+      "id": "reviewed-2631-readme",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 candidate readme preserves inherited build paths, source URLs and compatibility names as provenance; the release selects an explicit Goldmont build target and catalog-resolved Nextcloud review without an embedded app bundle.",
+      "path": "^recipe/README\\.md$",
+      "kind": "^content$",
+      "sha256": "^31b65ca30878114e5c80f5b16b3e3fd9e221c14749545bdc9965f246f93b4b5c$"
+    },
+    {
       "id": "reviewed-263-pseudo-service-manifest",
       "classification": "upstream_dependency",
       "rationale": "Exact release manifest selects the reviewed pseudo-service startup correction. Inherited source repositories and package names are required build provenance, not product presentation.",
@@ -8875,6 +8984,1606 @@
       "kind": "^content$",
       "sha256": "^131e6090bdf6377783fbc03b3684c79411b980a20957a0041a94199e64eb8c1a$",
       "token": "^(?:truenas_setfacl|truenas_getfacl|vfs_truenas_audit)$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-001",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-boot-content. Exact kernel configuration, localversion and boot symlink names retain the selected 6.12.113 kernel/module ABI. They are not geNASis display branding.",
+      "path": "^boot/vmlinuz\\-6\\.12\\.113\\-debug\\+truenas$",
+      "kind": "^content$",
+      "sha256": "^7063dc5bfb9d133813ca6bbc5145b5c7ccc3e6031e5c7dbee67ede1e93988140$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-002",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-boot-content. Exact kernel configuration, localversion and boot symlink names retain the selected 6.12.113 kernel/module ABI. They are not geNASis display branding.",
+      "path": "^boot/vmlinuz\\-6\\.12\\.113\\-production\\+truenas$",
+      "kind": "^content$",
+      "sha256": "^2ce2a51580b50bfcaab6555afb6c2376879db3881ba579f039a99607d3eafd48$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-003",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated APT keyring path and bytes derive from the selected keys/truenas.gpg and keys/docker.gpg, which are byte-equal; gpg --dearmor yields this installed SHA256. The key carries the upstream signing identity, not appliance display text.",
+      "path": "^etc/apt/keyrings/key\\-4e629a0e9515583efa5c5ebc7576608b1786c95a606bb6127a5ce676844c00a9\\.gpg$",
+      "kind": "^content$",
+      "sha256": "^f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-004",
+      "classification": "upstream_dependency",
+      "rationale": "Exact generated APT keyring path and bytes derive from the selected keys/truenas.gpg and keys/docker.gpg, which are byte-equal; gpg --dearmor yields this installed SHA256. The key carries the upstream signing identity, not appliance display text.",
+      "path": "^etc/apt/keyrings/key\\-fb57ea5fb5216107b97f705c5c4ea227e5892ee1f2ec14353f719df305705142\\.gpg$",
+      "kind": "^content$",
+      "sha256": "^f6ca6959a712ee0decf5663fa46267f0ccc3a72df381d9b6ae3f71e7cd2f33c0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-005",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-etc-content. Signed build repository locations remain in the final sources list. The installed image disables apt/dpkg execution; appliance updates use complete images. Manual re-enablement is outside that update path.",
+      "path": "^etc/apt/sources\\.list$",
+      "kind": "^content$",
+      "sha256": "^39a2a74d73f30b0f8d4a544ae7e4fc28d654577e493272c977ed799e36d58d24$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-006",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-etc-content. Signed build repository locations remain in the final sources list. The installed image disables apt/dpkg execution; appliance updates use complete images. Manual re-enablement is outside that update path.",
+      "path": "^etc/apt/sources\\.list$",
+      "kind": "^content$",
+      "sha256": "^d49d70c3909b5781f0f58a663655e173950d11d730c246551274c515f0510692$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-007",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^opt/spdk/usr/bin/nvmf_tgt$",
+      "kind": "^content$",
+      "sha256": "^3ed78180e28bd6e774f3ebb8298df0e4548e5f8463fe450dbf7b75e7b7eb1c59$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-008",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^opt/spdk/usr/bin/spdk_nvme_identify$",
+      "kind": "^content$",
+      "sha256": "^8b0c4c3443b1f9b0c8b28f0ec2dc5935c9f5e7f3a03a9b6916c3f57f81d18323$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-009",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/cifsdd$",
+      "kind": "^content$",
+      "sha256": "^f2bd1bc300481f1efa887bbb5b0c104a21536ae77bdbe6eedb66877a85299979$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-010",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ctdb$",
+      "kind": "^content$",
+      "sha256": "^f855a4bee7e87f8f6c92447a5322bb6196f70f0851f1854695f87dee7a4ac144$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-011",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/dbwrap_tool$",
+      "kind": "^content$",
+      "sha256": "^7ccec51fe661e990d84350b53f19b46b283e534f2573bff7f7d95e7e073a718f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-012",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/dumpmscat$",
+      "kind": "^content$",
+      "sha256": "^785c24ca511d97167cba2cd77ad4b2f53373e2ef46e968bf334d27d63ecb8c52$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-013",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/gentest$",
+      "kind": "^content$",
+      "sha256": "^0a425b2418a04d01456cd8ced659e8eb9dbd63db4d29a912cc04c7626d7f9759$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-014",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/grub\\-mkrescue$",
+      "kind": "^content$",
+      "sha256": "^a3a67fdc0a37692854ce13609166c330950fe2054cc461cd12405df53657dc90$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-015",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ldbadd$",
+      "kind": "^content$",
+      "sha256": "^d8e9710a346d1261faa02626fdfb79e66000eff3c1891636b68d3f2862c110aa$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-016",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ldbdel$",
+      "kind": "^content$",
+      "sha256": "^52688b22629833819e71a06c4b444d4c860418073eda06281f02b37f4006bca4$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-017",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ldbedit$",
+      "kind": "^content$",
+      "sha256": "^b9db04c2aeaa31b8c10a6cb0559f1f42b218d0cadee23d2426dfdaecd5e7111e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-018",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ldbmodify$",
+      "kind": "^content$",
+      "sha256": "^8e56b76ac56d10a9302566acc4462cf8201ebeb047f503e0d320d0b53b28b32f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-019",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ldbrename$",
+      "kind": "^content$",
+      "sha256": "^f82b391f6c6687624c569d59d8386ac63a2d71dc67f21fa9dbd6a8035b2dba79$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-020",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ldbsearch$",
+      "kind": "^content$",
+      "sha256": "^c3d7f25e473398322df9b0b5e01843230811d004fbccb5cf9b747f8ea5009d8b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-021",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/locktest$",
+      "kind": "^content$",
+      "sha256": "^583ce6bbb39f7c6c639bf815088daad83d57e4c17e75fe0475b27dd887b7e6ff$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-022",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ltdbtool$",
+      "kind": "^content$",
+      "sha256": "^72710fcd939aafec0f2d56de97085a4032d429092fb4d2ebe28522f81588e8a8$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-023",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/masktest$",
+      "kind": "^content$",
+      "sha256": "^3b33265d7e1352eb149a27251b075d9ebd7cfe053601728e93bda58c955e6ba7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-024",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/mdsearch$",
+      "kind": "^content$",
+      "sha256": "^120c12f047ff3abc2e6d28e8a2af067505c8df496c51830208f922f83d7347f8$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-025",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/mvxattr$",
+      "kind": "^content$",
+      "sha256": "^7d455a4ea96afaa2dc0debb81a294ceb434e474bf6eb3b6bd05b794f6c3c4563$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-026",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ndrdump$",
+      "kind": "^content$",
+      "sha256": "^1b237104f05df1e60f0a868f6d2a2186863bec2ef230ba6e26c7c17d2677ab33$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-027",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/net$",
+      "kind": "^content$",
+      "sha256": "^dd591089db97dd7fc3824331a39054b3f5b8f5c0a9a41ee720db3a323cf75738$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-028",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/nmblookup$",
+      "kind": "^content$",
+      "sha256": "^ec6a03e1d1a408464533e3290197f58fe40f0bdaf0c32b92882cbc4b633fa89a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-029",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ntlm_auth$",
+      "kind": "^content$",
+      "sha256": "^f49573d2c3feb640cc1cc6016375d8441f13ddc8be0df777a41c412e712fa582$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-030",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/oLschema2ldif$",
+      "kind": "^content$",
+      "sha256": "^97bf2839e8f3953944a49e3ab517852d67f13248460a51a4245fc37c847c0f98$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-031",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/pdbedit$",
+      "kind": "^content$",
+      "sha256": "^be7572afb0771bd7a1100c21a6f99b36216509c775258a1f12326c19ab9aa5c7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-032",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/ping_pong$",
+      "kind": "^content$",
+      "sha256": "^7f06fd19578a976332b79c8c36190589e35ab24b01ca48a6f9bc4bbb21fdd227$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-033",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/profiles$",
+      "kind": "^content$",
+      "sha256": "^b7e75e15793cdeb4f6e2537a0f787fc96f2ef5d10a593de89dbaa82dee3aaf5b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-034",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/regdiff$",
+      "kind": "^content$",
+      "sha256": "^2a14941365d0b838bc3adab93bd8de177d7d0cb690e2aebb9c872bb474430fa4$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-035",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/regpatch$",
+      "kind": "^content$",
+      "sha256": "^9a20774898927378e2eb3c59f4a38c636e37db011b139a5dd33db04a17a8e588$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-036",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/regshell$",
+      "kind": "^content$",
+      "sha256": "^2820f68aefaa6628a2495934b5121b813cc6692728ae386b5d44e4f91283dfa5$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-037",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/regtree$",
+      "kind": "^content$",
+      "sha256": "^ad32e4904f1641f5a7218d4f7fc4ef29257e3aff7b5a29012141e11224e67f9e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-038",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/rpcclient$",
+      "kind": "^content$",
+      "sha256": "^fdbb32c004272000177a141d9a449fa1213784439b9866e63fa8eaba709e110a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-039",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/samba\\-regedit$",
+      "kind": "^content$",
+      "sha256": "^0cecaeb301b2057114abe0d5df8a1c56942d0809b6a02eac66990a903b5ba475$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-040",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/sharesec$",
+      "kind": "^content$",
+      "sha256": "^6e382a2f0b2c298ee58ff4df1f16d0f37c950979928f41d7671eed2b6b79d5f1$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-041",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbcacls$",
+      "kind": "^content$",
+      "sha256": "^6fac5676697335ce6388c6817603096bd75d92f2c407c57984d3003998076dc1$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-042",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbclient$",
+      "kind": "^content$",
+      "sha256": "^5ad526756d5c951f8c9e165ab8fcf4de3d4d307f5e2b7d6915d1497d28398862$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-043",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbcontrol$",
+      "kind": "^content$",
+      "sha256": "^5aaf7c62a5bf69d5327b41df1aec7b25a82f543d62d6325584d9011d10b28a9c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-044",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbcquotas$",
+      "kind": "^content$",
+      "sha256": "^6b2e09549c467acf7e9366f95f0fec24686846e3271b89f423642cbe59a49944$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-045",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbget$",
+      "kind": "^content$",
+      "sha256": "^c1f2013af71efe6237547a8cadca139e5959b555b137946f4f5a33b5ae4f68e5$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-046",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbpasswd$",
+      "kind": "^content$",
+      "sha256": "^159de57d6dfc9bff65617cf0be0c152a7ebb9b831f04f74c3cd24cd73170362d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-047",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbspool$",
+      "kind": "^content$",
+      "sha256": "^405ee17ea7432d5626cd0bb63341a339a1542424c14dffdcfc18bec82bf4948c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-048",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbstatus$",
+      "kind": "^content$",
+      "sha256": "^5f167c3783fab8bb5fd4277ae721f2d03bc5d1e624ab788f10eaf0a9612f2f19$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-049",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbtorture$",
+      "kind": "^content$",
+      "sha256": "^99ec14e7c346c9933e3dff8aed29f740b2a79ab394882ec7aef4ac807442db0d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-050",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/smbtree$",
+      "kind": "^content$",
+      "sha256": "^5cf2119d67c58df6255ebd47cd5a09b1c2c713496faafc131bb6b644dc5e6d0d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-051",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/sss_ssh_authorizedkeys$",
+      "kind": "^content$",
+      "sha256": "^aaa026a2cc4c37628bf32020c7cdb7beeb0fde86e48e540d932ebc6382aec08f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-052",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/sss_ssh_knownhostsproxy$",
+      "kind": "^content$",
+      "sha256": "^399feac5355fda16f53015baa4d8e5b4ce3e0eada1594877d7fa068e40d0a33b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-053",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/tdbbackup$",
+      "kind": "^content$",
+      "sha256": "^a286a2c7445f583a0c0dcd2e791d1c60666412dfa5751db92a354ade6343b71c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-054",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/tdbdump$",
+      "kind": "^content$",
+      "sha256": "^909a62512a2b32a8e8a0c77059b27a7c1a468a9405120ca9e24829a88c0af8ba$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-055",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/tdbrestore$",
+      "kind": "^content$",
+      "sha256": "^7ac33f3020c96e6205cff9de4139123083cf6ae69a45417c23a4f344581b3beb$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-056",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/tdbtool$",
+      "kind": "^content$",
+      "sha256": "^03741b3e82c099c6ef004298361fd8d21dfb2fe5511612f0777d72d5ebb1f366$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-057",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/testparm$",
+      "kind": "^content$",
+      "sha256": "^59308f20ee6bfb8b19887188fffd4bbf7a78b31b97e7dd84e1b5ce0a6822b527$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-058",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/wbinfo$",
+      "kind": "^content$",
+      "sha256": "^b264c099bb85ddc793ad26acd7ccf65385ad834f4cec545af4cc50d716504762$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-059",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/bin/wspsearch$",
+      "kind": "^content$",
+      "sha256": "^f3408a7c0f2d5c90905743efa99161ec23c2e1cc11f1f2f03e4cb7b256731ec8$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-060",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/_truenas_os_scripts/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^9b133420c5999eebedb49900236e2822ebd250e443d7d7a9570c4e1436b7822e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-061",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/ixhardware/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^e867f5c4dff2d1ce3c8b6ee743086a6370b753b3f5f2ba35a3247a3075ee1721$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-062",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/ixhardware/__pycache__/chassis\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^bc8fb9f4322429b9c692850794548a42580b070a384fe43b6b02afe4b3ba80be$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-063",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/midcli/utils/truenas/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^96fd9595b528e280ae8fdcc705a26b0a287cd6c4fb3a5dc3570e5d75c7daeda7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-064",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/midcli/utils/truenas/__pycache__/interface\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^1866751b4bda33554011f8646eca060b2ef35ba157980e7856b798ff8959b8e1$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-065",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^d96fe57f0de667a8084bf66d4d120e1be1ee809bf07fb18c05aed82d834135c6$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-066",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/acme_utils\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^e54607cab89088502dd6a341fb457155880dd2a2f5af13756f2620d287921b49$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-067",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/middlewared/plugins/truenas_connect/__pycache__/urls\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^d10d10b4309766f204b539dafe724fad6cc2b2d7891be116a7e63ce085a4a567$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-068",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/samba/_glue\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^e3d05df1959b873815f4efc9f1709386af82ff7ddc1d862c23c7d32a2cb375d0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-069",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/samba/gpo\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^8f9fa7f29b6486cd03ebee39468df157d089bf215f373908262b188fe82b2f1c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-070",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^23e321bc026726f48afabc27897430fe8990870274db87e3e87357e8a0241d2f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-071",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/__main__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^143fa23489bb800c2a42ef72ccb2d948811dfe10a3c7af95f1814a2e35e9e0b7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-072",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/dialog\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^6a16d4a1630cb22434b0d60d59ece372e05d75612862b0daf226b61bb35ed6a5$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-073",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/disks\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^0956c3006344dbd9b47977767c2ffe5106187a4c88377c7d4211850c92cf1fa9$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-074",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/exception\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^939b1bd5fdf5fd8de0aca35ee5d1bb5458f7272f14a4a503f1e3aea355317a91$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-075",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/install\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^2c85d72c978088aa4aa9860711d2c8449f7dc48aec3edb3c08125aacebff581c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-076",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/installer\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^ce4c3f9527627175c0f1f6aab0fa662a2fc5cd46423d83cd69237baf54f704ff$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-077",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/lock\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^a7787e4e87be9350c8ca0ac65eb59f10b14c8bb46dd1151a5bff1c128d69dc61$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-078",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/network_interfaces\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^79625e4d1057e2dece0cb6e3c417bf11b6997488d9483764bfe37d32b810603e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-079",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/profile\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^b86c8a71f4d023fe69e856f6867a0502d25ffea5300ffb91fce5807b8f650f22$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-080",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/serial\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^b026e2dea4f70547738d0cff288833d2ae59fe487e9b2cf148550cd995cd3315$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-081",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/__pycache__/utils\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^f5ff6f8e8d15444729d4bf58a3be0395d4496af6ff41b24528e3bbb7885221c2$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-082",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^7df1c550beeaf382244ca403c56caab87d57b86a8dc9cfd2ff23cd63aec678ba$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-083",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/doc\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^64dbca692d6f1503df3654895f20cf2f108797c30cfa2fda48b91e4a9b35b600$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-084",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/error\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^2f7fb81d5b87a8c261669f68e60533a353638cd04739739ba7e78d5576a0d165$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-085",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/__pycache__/method\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^993692902a5ed115123747de6ea9aff4e5a4c00a900c0c0f34a4764a255c5635$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-086",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^be33dc654e903bfe046a7713a46fee481911b235837454d2bbb5d319f31d98c1$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-087",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/adoption\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^4ca4d203ec52b701f5a5e69b16820cd1d0826822dfc116075df98b3a8f284d7f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-088",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/info\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^70cd4bd93dd4ceda82069101bd59cde44ad46705a18b8c60e43b4bae62477ab6$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-089",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_installer/server/api/__pycache__/power\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^5159beb8957d2e13899868c30d9b7135ce5a13608825a2ab5f85a7d933548d13$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-090",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-cd9feec4df98a9ae. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_keyring\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^31d96e926e8edf853d98a59801b88a518c950debf04a7f9eabe6cacf3c584741$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-091",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-115000f179fcdce8. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^02af32ee452e5ae03aeb0dad0e1f3763a09b699ddd68a56380e595cae8003258$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-092",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_os_pyutils/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^b1a4aa2082f1a36653e98ed29cf9a9ad9c1954204c07fac98c20f1d3de2a3f52$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-093",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-76c4bc6b414fd83f. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pyfilter\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^7e5adb21e9e64616ff87708f2fcc1a53abaded8a294c6731390b59189caaae79$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-094",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-ae7715b29d826bfc. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pylibzfs\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^7d108f90e614cbb8fee96d90c5d62221efa594f649a0c57456eb06223b9ffa0c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-095",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-e6dde08ed42f555d. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypam\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^d359c757dce861df2c8eb1f45ae0653be7fe43f3b59341f0402a6fb5236e4563$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-096",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-d6a614de67508a1f. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pypwenc\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^66478097d97402f026b651aa9dd7fbe521d164ccd49f4d77fb99f8de0d774ab2$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-097",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-1ccd633b4bff1472. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/python3/dist\\-packages/truenas_pyscram\\.cpython\\-313\\-x86_64\\-linux\\-gnu\\.so$",
+      "kind": "^content$",
+      "sha256": "^3a705cea73f56f2ac78bf15be910db116d4583caaef9a5e378a46e5bd953328d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-098",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-python-content. Exact installed Python package files retain API, module, service and compiler names; these are not geNASis product titles. The selected source and bytecode checks run separately.",
+      "path": "^usr/lib/python3/dist\\-packages/zettarepl/truenas/__pycache__/__init__\\.cpython\\-313\\.pyc$",
+      "kind": "^content$",
+      "sha256": "^9ece5c6c0271767b38c52d0573284936feba9d653277bec4f738333f8ae9a66a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-099",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-dfb4758438abf867. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/security/pam_truenas\\.so$",
+      "kind": "^content$",
+      "sha256": "^30a2aaa6c761cae60b71fa2ddfb52cd3183f54e8e2e00d678379e76fcbddc7a2$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-100",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-config$",
+      "kind": "^content$",
+      "sha256": "^e7a52b1651945bda4222944c5502b54d07259117e946764f66eb699ef734665e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-101",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-event$",
+      "kind": "^content$",
+      "sha256": "^ee8310ed8a6e664635425d5a43c22e4f5c7b5e23ca7f723499cca5b58769d896$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-102",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-eventd$",
+      "kind": "^content$",
+      "sha256": "^7bc4c4287895c5a397f01be09f9bf379658a6f6f65557b218a554aa64ccfe482$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-103",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb\\-path$",
+      "kind": "^content$",
+      "sha256": "^d39b0d94f3ca94677440dd918f0ef7b3cfa610528870a8e648d9b42a5c0b1a25$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-104",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_killtcp$",
+      "kind": "^content$",
+      "sha256": "^7867c8afafe3b89cd2e91cae42e97c97af75cdddbd46a88a2327ab45f0cf7f28$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-105",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_lock_helper$",
+      "kind": "^content$",
+      "sha256": "^b284a8473bfb96e86155a10976781461fc4920e671ae430d72edb9c33056e93a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-106",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_mutex_fcntl_helper$",
+      "kind": "^content$",
+      "sha256": "^5767bf2adf1aedfc44e84dbe6563cdfa714b787b35b1a8deae3e4aaabf76bf55$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-107",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_recovery_helper$",
+      "kind": "^content$",
+      "sha256": "^14d7444d2ce7300d4912898ff715242149ccd1d62c6aed62f8af760a7facc48b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-108",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_smnotify_helper$",
+      "kind": "^content$",
+      "sha256": "^812d124e16f8e0fe9911e9ff7fb747ffcb210e5844607bc84b97bb99e871a24f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-109",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/ctdb_takeover_helper$",
+      "kind": "^content$",
+      "sha256": "^bffbea78ac4f73121f11147739466d68100950ab46db150caa2b0194cde1ddf8$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-110",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/statd_callout$",
+      "kind": "^content$",
+      "sha256": "^2cd1f9834621512d8ade6532984e089dd7eeb83c8d8c7b06e8911cc3ede0a271$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-111",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/ctdb/tdb_mutex_check$",
+      "kind": "^content$",
+      "sha256": "^2089fb91011e01f0986d2323f7f3e45ad88e64bd266ba9d2ec69256722afb547$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-112",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libdcerpc\\-binding\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^678ffd60489b5794eac0549fa9d07c042d932c3b668503805e9613eb8a995cc1$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-113",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libdcerpc\\-server\\-core\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^3a754f7a5ab3f5a954987244072c115a5de8d354ddaa7827fe6077eb1e86be6e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-114",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libdcerpc\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^1ca6270c1880e5d16956a5af9029c4faff7a335b697af818144ff75ca75e17d5$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-115",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libipa_hbac\\.so\\.0\\.1\\.0$",
+      "kind": "^content$",
+      "sha256": "^36ec77c3123798508fc75dad57ba7dabed84b78b3c5d262ad34dbfb5477c5a51$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-116",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libldb\\.so\\.2\\.11\\.0$",
+      "kind": "^content$",
+      "sha256": "^4ec274138e763db6f2c6098071c81e38acf01dd7d9a845b5d78561c7e1b7f916$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-117",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libndr\\-krb5pac\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^9bf1a3d45b962ffa254b104fcc002f87690257843fa7155cb7ac4778dc71860c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-118",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libndr\\-nbt\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^25ae4267ea9cbf35a9db25326f51286030531b729d2cf246bb5b5e175973fe76$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-119",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libndr\\-standard\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^f7a15174b9197bdde29511ca6c18c35f953a377ac087cb29745d54c9c89c79db$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-120",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libndr\\.so\\.6\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^90e02b3c6f84c9c05b04e4fcfc249dd2359f5ac5c914de7eb348a7ead0fd8d37$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-121",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libnetapi\\.so\\.1\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^844a298eb9753a1f802a3aedd7cae96dcf27a99672e6d93f12dce332055f32e7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-122",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libnss_sss\\.so\\.2$",
+      "kind": "^content$",
+      "sha256": "^3b6649bbeeac89ce27a486144ff5d1155fad04601c0e83757eec70fd259b9fd2$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-123",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libnss_winbind\\.so\\.2$",
+      "kind": "^content$",
+      "sha256": "^c7dd0359ba76a6fd509b982e69bb5a39da1c08d2bb58e8f98790e6f6163089a9$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-124",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libnss_wins\\.so\\.2$",
+      "kind": "^content$",
+      "sha256": "^544e43c906d8f6815a01740375e4cbb9a9f88f8c6d99630b8fca16554509eeef$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-125",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libpytalloc\\-util\\.cpython\\-313\\-x86\\-64\\-linux\\-gnu\\.so\\.2\\.4\\.3$",
+      "kind": "^content$",
+      "sha256": "^2d01d28ad0946290226c8cc6ea71f1080423f4ce3c0b16284df6eec3d8e11dda$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-126",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamba\\-credentials\\.so\\.1\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^517e41c7c0da3b51fe9a27ce9d10e08995fc3c7059a13df6c369ae43b1217981$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-127",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamba\\-errors\\.so\\.1\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^6f07bf78289e65e39034c9c27fe96adb761b4b62d3a025c4484a5f3ccd34403f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-128",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamba\\-hostconfig\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^25d59b188dc9a88db7262fd4eb17501f8f3f9979d78347caa3f3ed3f0e9f0224$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-129",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamba\\-passdb\\.so\\.0\\.29\\.0$",
+      "kind": "^content$",
+      "sha256": "^e510d19782cbec43cd17de968bbb7c22fbfe29590b5fcf383624f7d8a0f974a0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-130",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamba\\-policy\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^6acb640613301a71d8e21a4cad48ebc062a24ee780103ce91bbde1a6d05b1581$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-131",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamba\\-util\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^649e4a5f1cec58ed638528702918c04d7a9386cfc8aff400cf9579872daae83a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-132",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsamdb\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^ad282094cf2e7206a4761e9b11c8ce82057c324f05ab373c2087b41cf3722433$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-133",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsmbclient\\.so\\.0\\.8\\.0$",
+      "kind": "^content$",
+      "sha256": "^cb4fb92985b3def041fe42659a3a7fee9f695a2f374d3a93e861c07b0ad94f64$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-134",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsmbconf\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^02380c6654c4dd7b76343ab55c55a0a74751e75b15dd9d495f59b3a339908861$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-135",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsmbldap\\.so\\.2\\.1\\.0$",
+      "kind": "^content$",
+      "sha256": "^d74f4213375ae384e711b687a39b3c596b653b88a6c604f1b4bd92c9f74536c1$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-136",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsss_certmap\\.so\\.0\\.2\\.0$",
+      "kind": "^content$",
+      "sha256": "^4c4854e75a0c0b3d232f9eaf11de35a2e7542bd5218c5d0ad0dfe4af8b3e1b21$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-137",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsss_idmap\\.so\\.0\\.5\\.1$",
+      "kind": "^content$",
+      "sha256": "^8a289b2baa97e41e3668c893b8e039e2cff2a72cd8ee75c3b355aa654ea0b880$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-138",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libsss_nss_idmap\\.so\\.0\\.6\\.0$",
+      "kind": "^content$",
+      "sha256": "^722d998a49cce382e541b6f909392989f5de592bd62f6e28173d5c10b766b03a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-139",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libtalloc\\.so\\.2\\.4\\.3$",
+      "kind": "^content$",
+      "sha256": "^192cf1e4425db9a04d86a33992cbc09c516e1e807de2728c91ebec38dd0bcbbb$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-140",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libtdb\\.so\\.1\\.4\\.13$",
+      "kind": "^content$",
+      "sha256": "^0890b68abe043a2899ffa59b7e7c2860d08a218523649a72c9988b636725690c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-141",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libtevent\\-util\\.so\\.0\\.0\\.1$",
+      "kind": "^content$",
+      "sha256": "^676d60f175f1638514da52b5345ea86f20338c25f1f23a443fb6e0ac59df99b0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-142",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libtevent\\.so\\.0\\.16\\.2$",
+      "kind": "^content$",
+      "sha256": "^d4009397c8d6d55d5232fc9e8be37b8b1a9389deabdc9a0f9fc439c942b67b75$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-143",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libwbclient\\.so\\.0\\.16$",
+      "kind": "^content$",
+      "sha256": "^a4aad7b31e285087ac8554da9d60a30ce3ecd4ca84f74c08d6ebee7b853ca927$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-144",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libze\\.so$",
+      "kind": "^content$",
+      "sha256": "^62a450a3d56201df5c24e9567952aee3a3d29a16642318e007773e3847f3f36c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-145",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libzfs\\.so\\.7\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^56b1885fbc173bbfbbe748d0cb1c654d9e1ce4984b33e55f48e3731a3c688669$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-146",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/libzpool\\.so\\.7\\.0\\.0$",
+      "kind": "^content$",
+      "sha256": "^f5106fa685277ac644be43b37faac28fdfdccb3b65b61613a0f2b71e4496f83d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-147",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/libcmdline\\-private\\-samba\\.so$",
+      "kind": "^content$",
+      "sha256": "^9befab65e91699b5aa474825386a3a7be73285ab6ba355571ee19a282ee8a08b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-148",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/libcommon\\-auth\\-private\\-samba\\.so$",
+      "kind": "^content$",
+      "sha256": "^f57d67dc2680481f81ef9c667a45a3a1f67a9c1a039db3c74823a0bfc2b6f177$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-149",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/libgenrand\\-private\\-samba\\.so$",
+      "kind": "^content$",
+      "sha256": "^8f5aab4e139c3f64a40e74666572149eb872e10e93223c498dd962344011c7f5$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-150",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/libsamdb\\-common\\-private\\-samba\\.so$",
+      "kind": "^content$",
+      "sha256": "^17350b892477b07c526e3386243d712febef9851b861f2f2e8094305b146c433$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-151",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/libsmbclient\\-raw\\-private\\-samba\\.so$",
+      "kind": "^content$",
+      "sha256": "^408ba5273453a0ee6871d7bc95281894b92f48180e002cb0336c830cc496aa4b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-152",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/libsmbd\\-base\\-private\\-samba\\.so$",
+      "kind": "^content$",
+      "sha256": "^b98af5ce100756993d1790a0c57de9010557a7b89c9681ba38c4447ee70f6d4e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-153",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_classic$",
+      "kind": "^content$",
+      "sha256": "^70ae794b7b93057efdc522a7af150f2a8f941115f6452887ba6bbfeec3814fb3$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-154",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_epmapper$",
+      "kind": "^content$",
+      "sha256": "^58e8d785d5c64ed088a52285bb1649de4746ff8a62c77c60ed8ad81160081271$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-155",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_fsrvp$",
+      "kind": "^content$",
+      "sha256": "^978c8b0631905f6d7643ea71f573e4089e04cfba48cc07420aea66c9900c0772$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-156",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_lsad$",
+      "kind": "^content$",
+      "sha256": "^7a0bfce9497dbcba831457325d2393fe0f4bfda2410d087a76842a1b39785011$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-157",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_mdssvc$",
+      "kind": "^content$",
+      "sha256": "^3fdca6dcd8f97a9d36763d703ef3b7af207f800f9c881b43479fb4fc5bc9dad7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-158",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_spoolss$",
+      "kind": "^content$",
+      "sha256": "^d6e91dc03565746e33c7ac3f18c7f9fd173faa8d26da1c961f0d7dbd79c6fb04$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-159",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_winreg$",
+      "kind": "^content$",
+      "sha256": "^880deff507ba084d7491e5846842781d1c4b6205369c42b88892b677216f5ac4$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-160",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/rpcd_witness$",
+      "kind": "^content$",
+      "sha256": "^d3d3619d0100edcc3c1f29bd23a442d5675f674f0225d876eca3ed01dc8d91d3$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-161",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/samba\\-bgqd$",
+      "kind": "^content$",
+      "sha256": "^2ab32bc64df90f1ce1e2719e1c77f220aa980cf2885fb3117ea62346fc43a4d0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-162",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/samba\\-dcerpcd$",
+      "kind": "^content$",
+      "sha256": "^ac25e50f803b458e982b9744e850614781a0a80b9d466cdb149db2e3a5806495$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-163",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/vfs/ixnas\\.so$",
+      "kind": "^content$",
+      "sha256": "^9e99c1017cd27143b031f042706c90f51f8d466a5d8f525f60ff20edac8d3bfb$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-164",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-native-05701ec709f7a2dd. The rebuilt extension retains API, ABI and debug identifiers; this byte hash is the selected generated output, not product display text.",
+      "path": "^usr/lib/x86_64\\-linux\\-gnu/samba/vfs/truenas_audit\\.so$",
+      "kind": "^content$",
+      "sha256": "^e24678d16821104eb5a3a855047cc164a3c8a5f294276b4ef697981b54d165a9$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-165",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/incus/incusd$",
+      "kind": "^content$",
+      "sha256": "^c487b4b129cd1784f788b005632c63f013206c2d7f9a646935181900c3defa09$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-166",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/gpo_child$",
+      "kind": "^content$",
+      "sha256": "^c83b84b0b3e391a697666a673e3ea466d7f405e95ae18083bf8dbed88f09675b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-167",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/krb5_child$",
+      "kind": "^content$",
+      "sha256": "^6f05fd809c489b2b6eb1f9930d21d89c390f466887d72c4d5163a36d951e13d4$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-168",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/ldap_child$",
+      "kind": "^content$",
+      "sha256": "^a5e829ce4b10273d9525b029c69c49d96503c8d658047ff3ece5b951b6101b3c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-169",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/oidc_child$",
+      "kind": "^content$",
+      "sha256": "^a1ca3f9ab67c55bc034dd59725e0da500a52f7f9c860a04a821029f346b68cfd$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-170",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/p11_child$",
+      "kind": "^content$",
+      "sha256": "^071e8dd47b6f2abd0ca1fc589bce8482b92a3a6e9e2ad2630b2d1890588f2ab7$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-171",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/passkey_child$",
+      "kind": "^content$",
+      "sha256": "^b12e1d170675ffdb23116a9f384fd0f9eb81892caae30f1989296c2493450b69$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-172",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/proxy_child$",
+      "kind": "^content$",
+      "sha256": "^565cdff982eb7896434b858f89dacecea15669d674c766b12ea81be7ea28df70$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-173",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/selinux_child$",
+      "kind": "^content$",
+      "sha256": "^467685328fc61147b0f6b976c06f5c427819d4c2a11fd00a954d0a46e6649b3e$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-174",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sss_signal$",
+      "kind": "^content$",
+      "sha256": "^1bbbfa886543d9892e3de79ed6f5b9e51f4a8cabf2a60c3d3ad6015416efbd4a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-175",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_autofs$",
+      "kind": "^content$",
+      "sha256": "^5b7e1d0cf14588f4540d115d9518a49a3cdc0afe24264665f1f0a364eaf4da9a$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-176",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_be$",
+      "kind": "^content$",
+      "sha256": "^aaed56753f09b5397ad31fec4b3fd24df08dbd6d612339881d24b7a88e8e268d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-177",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_check_socket_activated_responders$",
+      "kind": "^content$",
+      "sha256": "^656c247c5406fd11b60790fba286584527c977eb0f76925f59353933cc95ccd4$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-178",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_ifp$",
+      "kind": "^content$",
+      "sha256": "^60e5612ebba5c25aa10d33d32ec464334ebd9267b71842feaf137671d1bed0ab$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-179",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_kcm$",
+      "kind": "^content$",
+      "sha256": "^550c68e418e6053a395af1fec416f6568ec404d2e062b97837244b01322bcb77$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-180",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_nss$",
+      "kind": "^content$",
+      "sha256": "^86280cc88bf517e3aeb9cbed3f2c6b592d02fc58fdd0dce550946cd7580991fe$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-181",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_pac$",
+      "kind": "^content$",
+      "sha256": "^c44031d84ec405e2de6268916da60c8da1ff912cb4198667c0b4a9304099db49$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-182",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_pam$",
+      "kind": "^content$",
+      "sha256": "^5f0f45d03821658ba2773ba2c8a5cf61ae7647fe46f25289acc578bb77fa8f28$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-183",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-libraries-content. Exact installed native libraries, Samba/SSSD/Netdata/ZFS symbols and module paths retain upstream ABI and property names; changing them would break compatibility.",
+      "path": "^usr/libexec/sssd/sssd_ssh$",
+      "kind": "^content$",
+      "sha256": "^7f12144693209a7ef29abc88b7f2849d7d10914e4f350f406d8af957c7f57f60$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-184",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/local/sbin/ixnvdimm$",
+      "kind": "^content$",
+      "sha256": "^551fcd371f3cd4b737c313e72151618285779fe028cbe328bb484c6cd56ea7c8$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-185",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/local/sbin/plx_eeprom$",
+      "kind": "^content$",
+      "sha256": "^2661c1f3a1657dc4245f2c48a4e0bcc13c87499d74d4f9e8c28c0aff7c428b4f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-186",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/ctdbd$",
+      "kind": "^content$",
+      "sha256": "^ca20fb3bcec715da136b6275708157105351f0461bff5988bd16962baa4d818c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-187",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/eventlogadm$",
+      "kind": "^content$",
+      "sha256": "^8f4de558b34707cd69c30667e9040576aac7a7f468b4c69dd5770577496c27ef$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-188",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/ipa\\-join$",
+      "kind": "^content$",
+      "sha256": "^efaafb1ae21b428bf721b490a8c16819fb4b263d7306594c907093fd28ab2cdb$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-189",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/ipa\\-rmkeytab$",
+      "kind": "^content$",
+      "sha256": "^eae9d172c5d0ee6729f9d8e44cd07672fa0e7c88538f8d3412aa3df41195264f$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-190",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/nmbd$",
+      "kind": "^content$",
+      "sha256": "^553b3e9a2b49420ea64da2d5db78569e11baee4743eab80617f902f82522c00c$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-191",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/smbd$",
+      "kind": "^content$",
+      "sha256": "^777b359fc8442228f6fa55e68da3e74c772311347e693652b5af0a99e555aab0$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-192",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/sss_cache$",
+      "kind": "^content$",
+      "sha256": "^62d42416a9897fe8f5df32e49118af13558db6255b854918eeb93257ba999bf5$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-193",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/sss_override$",
+      "kind": "^content$",
+      "sha256": "^da1d43d3901df9308568983a3e01c5da7d098ed11513d0c9fd494176dcd8f24b$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-194",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/sss_seed$",
+      "kind": "^content$",
+      "sha256": "^6ea9cbbd253bbcaab22a58776c733bf9598418629c622a0bc666a6c2af96cc2d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-195",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/sssctl$",
+      "kind": "^content$",
+      "sha256": "^7d138a318ba83cfff5525f37c874212be6c87589dc33962bad5770d0d8027074$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-196",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/sssd$",
+      "kind": "^content$",
+      "sha256": "^e8df12e352dc8dd00c6c33a95554d70b298391f635058b101e346baf555c2969$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-197",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-binary-and-build-content. Exact shipped SPDK, Samba/SSSD, Incus, kernel, audit and appliance command binaries retain upstream package ABI/debug symbols and command names. No product title is inferred from them.",
+      "path": "^usr/sbin/winbindd$",
+      "kind": "^content$",
+      "sha256": "^8386b9877e21413d61844b716612b78b1d8861b6eb367fd908331a9b53c2966d$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-198",
+      "classification": "upstream_dependency",
+      "rationale": "Exact selected WebUI enum source at 3f73031 retains five inherited alert class identifiers for middleware compatibility. The generated JavaScript chunk carries only those identifiers; active WebUI branding checks passed.",
+      "path": "^usr/share/truenas/webui/chunk\\-KCTD5EYY\\.js$",
+      "kind": "^content$",
+      "sha256": "^8bbef8ae9fdae8d8b4623b08c5b295c1ffe56f449bbec3c9e49400f6fc5148e6$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-199",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-reviewed-metadata-ff87307590784518. Exact generated manual-page index contains upstream command names, not product UI.",
+      "path": "^var/cache/man/index\\.db$",
+      "kind": "^content$",
+      "sha256": "^68054329ae675e7db336706b41e1562f1d2452a31e9c6426d6b48ddf77f3cb78$"
+    },
+    {
+      "id": "reviewed-2631-iso-current-200",
+      "classification": "upstream_dependency",
+      "rationale": "Exact 26.3.1 ISO installed-file identity retains the previously reviewed technical source role from installed-attested-2625-boot-content. Exact kernel configuration, localversion and boot symlink names retain the selected 6.12.113 kernel/module ABI. They are not geNASis display branding.",
+      "path": "^vmlinuz$",
+      "kind": "^content$",
+      "sha256": "^2ce2a51580b50bfcaab6555afb6c2376879db3881ba579f039a99607d3eafd48$"
     }
   ]
 }
