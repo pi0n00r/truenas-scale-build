@@ -1,6 +1,14 @@
 {
   "rules": [
     {
+      "id": "reviewed-2631-cpu-reference-hardware",
+      "classification": "upstream_dependency",
+      "rationale": "Exact candidate release notes name the TrueNAS Mini R only as a publicly documented Intel Atom C3758 CPU example, with no affiliation or endorsement claim; the linked i3 is an instruction-feature example, not installed acceptance.",
+      "path": "^recipe/docs/RELEASE-NOTES-26\\.3\\.1\\.md$",
+      "kind": "^content$",
+      "sha256": "^6084eee2a0e4d7020d7dcce99177d97c65c6e9c8b5dd10ce0966fb505b0550c7$"
+    },
+    {
       "id": "reviewed-2631-final-manifest",
       "classification": "upstream_dependency",
       "rationale": "Exact 26.3.1 manifest retains upstream source URLs and compatibility names needed to reproduce the appliance; current geNASis catalog selection is separately resolved at runtime.",
