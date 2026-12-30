@@ -534,7 +534,7 @@ sources:
     - "dpkg-buildpackage -us -uc -b"
 - name: truenas_spdk
   repo: https://github.com/pi0n00r/truenas_spdk
-  branch: 65cb8c7e3a53bd9df89694b185212cfe38bda1c3
+  branch: a58ec6f526b46185ca0b46e4ade412ec186c14e2
   generate_version: false
   env:
     PIP_BREAK_SYSTEM_PACKAGES: "1"
@@ -682,7 +682,7 @@ sources:
     - "yarn install --frozen-lockfile --network-timeout 100000"
     - "tar cvzf node_files.tgz node_modules/"
     - "rm -rf node_modules"
-  branch: b906cc4189f5cdf192b07241005e617327b6e124
+  branch: 3c472968a261b85e57d23e9110a84230e37f78f6
 
 - name: sedutil
   repo: https://github.com/truenas/sedutil
@@ -734,7 +734,7 @@ sources:
   branch: 7cbf629fd078a930633176d408de36e4dd8afc59
 - name: truenas
   repo: https://github.com/pi0n00r/truenas-middleware
-  branch: 91f1e887e1b6eb4e38fd354470785ce220bc8b2c
+  branch: f50756e9f9747aa2fa104a1aa6753f957da05d23
   subdir: debian
   subpackages:
     - name: middlewared

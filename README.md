@@ -19,15 +19,15 @@ Golden Gate builds on TrueNAS Community Edition 25.04.2.6 source and Debian
 Read [GOLDEN-GATE.md](GOLDEN-GATE.md) for the source and pool-compatibility
 policy. The build uses Debian and selected upstream package repositories.
 
-## 26.3 candidate
+## 26.3.1 candidate
 
-26.3 combines Backblaze B2 Cloud Backup integration and safer restic dry runs
+26.3.1 retains the 26.3 Backblaze B2 Cloud Backup integration and safer restic dry runs
 with the Linux native NFSv4 ACL correction described in
 [issue 20](https://github.com/pi0n00r/genasis/issues/20).
 The ACL integration selects the reviewed TrueNAS OpenZFS 2.4.5 source and
 distinct `2.4.5-1genasis2` packages. The parallel 26.2.10.2 branch contains only
 the ACL source correction and produces no release deliverables.
-Read [the draft release notes](docs/RELEASE-NOTES-26.3.md) and
+Read [the 26.3.1 draft release notes](docs/RELEASE-NOTES-26.3.1.md) and
 [ACL qualification requirements](docs/NATIVE-NFSV4-ACL.md) before building or
 upgrading. Source selection does not claim installed or upgrade acceptance.
 
@@ -67,28 +67,38 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.3 uses the generic x86-64 baseline for portability.** Keep
-`GENASIS_CPU_PROFILE` unset in the build environment; the generic commands
-below enforce this with `env -u GENASIS_CPU_PROFILE`.
-Goldmont tuning is available only when explicitly requested; it adds
-`-mtune=goldmont` without raising the instruction baseline. The existing
-26.2.9 release remains usable on its supported hardware but lacks this geNASis
-Nextcloud 34 catalog integration. x86-64-v2, v3 and v4 artifacts may be built
-separately on request with an explicit profile and their own artifact identity.
+**26.3.1 minimum CPU: a 64-bit x86 processor with at least the instruction
+features of the Intel Atom C3758.** A [TrueNAS Mini R](https://www.truenas.com/truenas-mini/)
+with its C3758 is the reference machine. An 11th-generation Intel Core
+i3-1115G4 (Tiger Lake) is another published-feature-set example; that model
+is not an installed-test claim. Check the exact CPU or the features exposed to
+a VM: a generic x86-64 or x86-64-v2 label alone does not establish this
+release's compatibility. AVX2/x86-64-v3 is not required.
+
+The release commands below explicitly set `GENASIS_CPU_PROFILE=goldmont` at
+every build stage. This selects `-march=goldmont` for fork-built Debian packages
+and the same target for SPDK/DPDK. The compiler target is named for the
+reference CPU; it does not restrict installation to that product or CPU brand.
+The framework default remains generic when no profile is specified; explicit
+v2, v3, v4 and other compiler targets are passed through without redirection.
+The existing 26.2.9 release remains usable on its supported hardware but lacks
+this geNASis app-store integration.
 
 The table shows documented profiles; an explicit GCC `-march` target is
 passed to the compiler without a profile filter. You can also supply complete
 compiler flags beginning with `-`; they pass through unchanged. The compiler
 reports unsupported options.
 
-Other profile builds use Debian's `-O2` and generic x86-64 settings by default. This
-keeps the broad hardware compatibility described in the [TrueNAS 25.10 hardware guide](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalehardwareguide/). Other profiles are source build options, not universal
-release binaries:
+The framework's unset profile uses Debian's `-O2` and generic x86-64 settings.
+The selected Goldmont profile still uses Debian's `-O2`, with Goldmont code
+generation for fork-built packages. Prebuilt Debian packages keep their own
+published compilation flags; do not claim every binary was rebuilt. Other
+profiles are source build options, not universal release binaries:
 
 | Profile | Build flag | Intended hardware |
 | --- | --- | --- |
 | `generic` (framework default) | Debian defaults (`-O2`, x86-64) | Intel or AMD x86-64 |
-| `goldmont` | `-mtune=goldmont` | Mini R Atom C3758 tuning; remains x86-64 compatible |
+| `goldmont` | `-march=goldmont` | Atom C3758 instruction features; see the 26.3.1 CPU minimum above |
 | `x86-64-v2` | `-march=x86-64-v2` | CPUs supporting the v2 instruction level |
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
@@ -97,7 +107,7 @@ For a separately requested tuned build, pass the same explicit profile at each s
 
 ```sh
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_NC34_HOST_BUNDLE GENASIS_CPU_PROFILE=x86-64-v3 \
+sudo env GENASIS_CPU_PROFILE=x86-64-v3 \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
   make update
 sudo env GENASIS_CPU_PROFILE=x86-64-v3 make iso
@@ -123,17 +133,17 @@ sudo apt install build-essential debootstrap git gnupg python3-pip python3-venv 
 
 Build on an isolated host with enough additional space for the source checkouts
 and package cache. The current build version defaults to
-`26.3-GoldenGate`. This source candidate is not an accepted binary release.
+`26.3.1-GoldenGate`. This source candidate is not an accepted binary release.
 
 ```sh
 make checkout
 make verify_fork_payload
 make verify_source_revisions
-sudo env -u GENASIS_CPU_PROFILE PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_CPU_PROFILE -u GENASIS_NC34_HOST_BUNDLE \
+sudo env GENASIS_CPU_PROFILE=goldmont PARALLEL_BUILDS=1 make packages
+sudo env GENASIS_CPU_PROFILE=goldmont \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
   make update
-sudo env -u GENASIS_CPU_PROFILE make iso
+sudo env GENASIS_CPU_PROFILE=goldmont make iso
 ```
 
 `make checkout` selects the package sources recorded in the build manifest.
@@ -145,32 +155,17 @@ only when they match `conf/fork-source-lock.toml`. The single-package setting
 limits memory use on a 20 GB builder.
 
 
-### Nextcloud 34 host source for 26.3
+### Nextcloud 34 catalog package
 
-This successor source permits an ordinary geNASis update/ISO build with
-`GENASIS_NC34_HOST_BUNDLE` unset. NC34 is a separately selected catalog
-package. Its ExApp image can change independently; host source needs a
-separately qualified delivery path. An explicitly supplied bundle still
-passes the exact historical hash and member checks below, and a bad value
-fails the build. The published
-26.3 artifacts and their original input receipts are unchanged.
-
-The 26.3 recipe retains `GENASIS_NC34_HOST_BUNDLE` pointing to the
-exact `genasis-nextcloud34-host-1.2.8-source.tar` from private
-`bajaj/genasis-nextcloud34` commit `8c76d6423c133a3a7266fd4140a9fd4d2b1f7b5e`.
-The rootfs build checks SHA-256
-`adb844b119bd0e826ff3930785eae46c68b85045cc8ca06455a338a79c679d09`,
-every internal member checksum, and deployment lock SHA-256
-`e7b4f441e766527d973f48b52ff91c29336d66d12383db9ec3f641511b6aaad2`
-before installing the inert source under
-`/usr/share/genasis/nextcloud34/1.2.8`. No lifecycle hook is enabled by
-this staging step. The operator can select the published `stable` train and its distinct
-`genasis-nextcloud34` package (chart 1.2.8, Nextcloud 34.0.7) in the geNASis
-Apps catalog. This is an explicit selection; the installer's Optimize for
-Nextcloud marker stays passive and does not install, start, or upgrade an app.
-An existing custom `nextcloud` instance must be migrated under a separate
-backup and disposable-rollback contract before an operator invokes catalog
-installation with that same name. Catalog selection alone never replaces it.
-This bundle staging does not enable an automatic lifecycle hook or direct
-upgrade apply. Installed catalog, OCR input validation, runtime reconciliation,
-and same-name migration remain separate acceptance gates.
+The geNASis image build contains the generic Apps catalog service. It does
+not take an NC34 host bundle as an input or install app-specific host source.
+An operator may separately review the current Nextcloud offering in the
+`stable` Apps catalog. The catalog supplies its current identity and version. The installer's Optimize for
+Nextcloud marker does not install, start, or upgrade an app. Its separate
+one-time suggestion opens the current catalog listing for review, with the
+eligible package version supplied by the catalog at selection time.
+An existing custom `nextcloud` instance needs its own reviewed migration and
+rollback before replacement; catalog selection alone does not replace it.
+The NC34 host helper and Context Agent image are versioned and qualified in
+the NC34 product lane, independently of geNASis ISO and updater builds.
+Published 26.3 artifact bytes and their historical build receipts are unchanged.

@@ -34,13 +34,10 @@ Unknown status means inspect; it does not mean restart or clean.
   Record its identifier and rollback procedure. A backup is not a snapshot.
 - Record explicit NVIDIA input directory and hashes. Confirm it exists and
   contains the inputs consumed by the selected recipe before update assembly.
-- For a successor image, leave `GENASIS_NC34_HOST_BUNDLE` unset unless
-  intentionally including the historical 26.3 NC34 host source. If supplied,
-  record its absolute path and verify its archive, internal-member and lock
-  hashes against `scale_build/image/nextcloud34_host.py` before assembly.
-  Published 26.3 run receipts retain their original exact input.
-- For the generic release, keep `GENASIS_CPU_PROFILE` unset and use
-  `sudo env -u GENASIS_CPU_PROFILE` at each privileged build stage.
+- Record one explicit CPU profile for the selected release and use it at every
+  privileged build stage. For 26.3.1 on Goldmont hardware, use
+  `sudo env GENASIS_CPU_PROFILE=goldmont`. A profile change requires a clean
+  package build epoch; do not reuse packages from another profile.
 - Preserve dependency inputs, package sources, licences, build scripts and
   submodules needed for corresponding-source delivery.
 - Run the recipe's revision, payload, notice-boundary, retained-surface and
@@ -54,22 +51,6 @@ Relevant existing targets/scripts:
 
 These names describe existing checks, not proof that every requirement is
 automated. Record manual evidence where no executable check exists.
-
-When intentionally including the historical host bundle, run its exact
-verifier on the isolated builder before assembly; this stages only inert
-source in a temporary directory, then removes it:
-
-```sh
-GENASIS_NC34_HOST_BUNDLE=/path/to/genasis-nextcloud34-host-1.2.8-source.tar python3 - <<'PY'
-import os
-import tempfile
-from scale_build.image.nextcloud34_host import stage
-
-with tempfile.TemporaryDirectory(prefix='genasis-nc34-preflight-') as root:
-    stage(root, os.environ['GENASIS_NC34_HOST_BUNDLE'])
-print('Exact Nextcloud 34 host bundle verified')
-PY
-```
 
 Before a maintenance release, compare the selected recipe and component commits
 with the latest accepted build of each maintained train. Inventory shared fixes
@@ -92,9 +73,8 @@ name and version with `/etc/version`; package presence alone is insufficient.
    source revision checks alone do not establish what cached packages contain.
 2. Snapshot known-good package output before assembly or risky probes.
 3. Supply `GENASIS_NVIDIA_INPUT_DIR` explicitly in the privileged update
-   invocation. Supply `GENASIS_NC34_HOST_BUNDLE` only when intentionally
-   staging the historical host source; sudo may remove inherited variables.
-   A successful unprivileged preflight does not supply a variable later.
+   invocation; sudo may remove inherited variables. A successful unprivileged
+   preflight does not supply that variable later.
 4. Run update assembly, then ISO assembly. Record each terminal exit status.
    Inspect immediately after launch and during progress; do not launch and forget.
 5. An ISO command can create an image and then fail its audit. Distinguish
