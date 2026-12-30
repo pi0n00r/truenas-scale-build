@@ -1042,10 +1042,10 @@ modified_paths = ["debian/python3-truenas-pyos.links"]
 
 [truenas_spdk]
 repo = "https://github.com/pi0n00r/truenas_spdk"
-branch = "28550405d00a5f70c737d9d310941a8cd42cd8d4"
-commit = "28550405d00a5f70c737d9d310941a8cd42cd8d4"
+branch = "377978e953eda0b5ab831cbaf11cc2362c0d5d5d"
+commit = "377978e953eda0b5ab831cbaf11cc2362c0d5d5d"
 baseline_commit = "32190d18842e7254af267f4b01beb80ba66a00e1"
-modified_paths = ["debian/control", "debian/ix-nvmf.service", "debian/not-installed", "debian/rules"]
+modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 
 [truenas_installer]
 repo = "https://github.com/pi0n00r/truenas-installer"

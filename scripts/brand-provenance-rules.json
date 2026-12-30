@@ -6,7 +6,7 @@
       "rationale": "Exact 26.3.1 manifest retains upstream source URLs and compatibility names needed to reproduce the appliance; current geNASis catalog selection is separately resolved at runtime.",
       "path": "^recipe/conf/build\\.manifest$",
       "kind": "^content$",
-      "sha256": "^da9afd0d80018024f6b15e4de225e98586cf9d3a469f94bbeadf3ac44a8be3ff$"
+      "sha256": "^779e59e79852ee7c3e079a82c605f7152f7a54342a472124704a02d674a57e48$"
     },
     {
       "id": "reviewed-2631-final-source-lock",
@@ -14,7 +14,7 @@
       "rationale": "Exact 26.3.1 lock records upstream source and path identities for reproducible provenance; its WebUI and middleware commits are the selected generic catalog offer sources.",
       "path": "^recipe/conf/fork\\-source\\-lock\\.toml$",
       "kind": "^content$",
-      "sha256": "^f2473a4577b01f10d9c7e976c1bc42eec110eedcf6163bf1e86252a293de2c02$"
+      "sha256": "^19f0d169842f369ba65c3718c11627d2e64bec50473754118dbc102842971339$"
     },
     {
       "id": "reviewed-2631-generic-update-builder",
