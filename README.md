@@ -67,28 +67,30 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.3.1 uses the generic x86-64 baseline for portability.** Keep
-`GENASIS_CPU_PROFILE` unset in the build environment; the generic commands
-below enforce this with `env -u GENASIS_CPU_PROFILE`.
-Goldmont tuning is available only when explicitly requested; it adds
-`-mtune=goldmont` without raising the instruction baseline. The existing
-26.2.9 release remains usable on its supported hardware but lacks this geNASis
-Nextcloud 34 catalog integration. x86-64-v2, v3 and v4 artifacts may be built
-separately on request with an explicit profile and their own artifact identity.
+**26.3.1 is built for the Intel Atom C3758 Goldmont CPU.** The release commands below
+explicitly set `GENASIS_CPU_PROFILE=goldmont` at every build stage. This selects
+`-march=goldmont` for fork-built Debian packages and the same target for
+SPDK/DPDK. It is a Goldmont-targeted artifact, not a generic x86-64 release.
+The framework default remains generic when no profile is specified; explicit
+v2, v3, v4 and other compiler targets are passed through without redirection.
+The existing 26.2.9 release remains usable on its supported hardware but lacks
+this geNASis app-store integration.
 
 The table shows documented profiles; an explicit GCC `-march` target is
 passed to the compiler without a profile filter. You can also supply complete
 compiler flags beginning with `-`; they pass through unchanged. The compiler
 reports unsupported options.
 
-Other profile builds use Debian's `-O2` and generic x86-64 settings by default. This
-keeps the broad hardware compatibility described in the [TrueNAS 25.10 hardware guide](https://www.truenas.com/docs/scale/25.10/gettingstarted/scalehardwareguide/). Other profiles are source build options, not universal
-release binaries:
+The framework's unset profile uses Debian's `-O2` and generic x86-64 settings.
+The selected Goldmont profile still uses Debian's `-O2`, with Goldmont code
+generation for fork-built packages. Prebuilt Debian packages keep their own
+published compilation flags; do not claim every binary was rebuilt. Other
+profiles are source build options, not universal release binaries:
 
 | Profile | Build flag | Intended hardware |
 | --- | --- | --- |
 | `generic` (framework default) | Debian defaults (`-O2`, x86-64) | Intel or AMD x86-64 |
-| `goldmont` | `-mtune=goldmont` | Mini R Atom C3758 tuning; remains x86-64 compatible |
+| `goldmont` | `-march=goldmont` | Intel Atom C3758 instruction target |
 | `x86-64-v2` | `-march=x86-64-v2` | CPUs supporting the v2 instruction level |
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
@@ -129,11 +131,11 @@ and package cache. The current build version defaults to
 make checkout
 make verify_fork_payload
 make verify_source_revisions
-sudo env -u GENASIS_CPU_PROFILE PARALLEL_BUILDS=1 make packages
-sudo env -u GENASIS_CPU_PROFILE \
+sudo env GENASIS_CPU_PROFILE=goldmont PARALLEL_BUILDS=1 make packages
+sudo env GENASIS_CPU_PROFILE=goldmont \
   GENASIS_NVIDIA_INPUT_DIR=/path/to/nvidia-inputs \
   make update
-sudo env -u GENASIS_CPU_PROFILE make iso
+sudo env GENASIS_CPU_PROFILE=goldmont make iso
 ```
 
 `make checkout` selects the package sources recorded in the build manifest.

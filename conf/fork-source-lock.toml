@@ -1042,8 +1042,8 @@ modified_paths = ["debian/python3-truenas-pyos.links"]
 
 [truenas_spdk]
 repo = "https://github.com/pi0n00r/truenas_spdk"
-branch = "377978e953eda0b5ab831cbaf11cc2362c0d5d5d"
-commit = "377978e953eda0b5ab831cbaf11cc2362c0d5d5d"
+branch = "a58ec6f526b46185ca0b46e4ade412ec186c14e2"
+commit = "a58ec6f526b46185ca0b46e4ade412ec186c14e2"
 baseline_commit = "32190d18842e7254af267f4b01beb80ba66a00e1"
 modified_paths = ["debian/control", "debian/not-installed", "debian/rules"]
 

@@ -33,6 +33,9 @@ class TestCpuProfile(unittest.TestCase):
                 )
                 self.assertEqual(result.stdout.splitlines(), ['-us', '-uc', '-b', f'-j{processors}'])
 
+    def test_goldmont_sets_instruction_target(self):
+        self.assertEqual(cpu_profile.profile_flags('goldmont'), '-march=goldmont')
+
     def test_explicit_v3_is_not_redirected(self):
         self.assertEqual(cpu_profile.profile_flags('x86-64-v3'), '-march=x86-64-v3')
 

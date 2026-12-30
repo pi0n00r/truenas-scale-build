@@ -1,7 +1,7 @@
 # Golden Gate 26.3.1 — source candidate
 
-26.3.1 updates the geNASis appliance while retaining the generic CPU baseline
-and its app-store service. The ISO and updater use a generic catalog interface,
+26.3.1 targets the Intel Atom C3758 Goldmont CPU across the fork-built appliance packages,
+including SPDK/DPDK. The ISO and updater use a generic catalog interface,
 so Nextcloud packages and helpers can be delivered and qualified independently
 of appliance builds.
 

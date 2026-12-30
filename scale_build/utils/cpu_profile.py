@@ -14,7 +14,7 @@ def profile_flags(profile):
     if profile == 'generic':
         return ''
     if profile == 'goldmont':
-        return '-mtune=goldmont'
+        return '-march=goldmont'
     if profile.startswith('-'):
         return profile
     return f'-march={profile}'
