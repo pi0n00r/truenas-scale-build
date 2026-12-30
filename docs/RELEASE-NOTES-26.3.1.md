@@ -1,9 +1,13 @@
 # Golden Gate 26.3.1 — source candidate
 
-26.3.1 targets the Intel Atom C3758 Goldmont CPU across the fork-built appliance packages,
-including SPDK/DPDK. The ISO and updater use a generic catalog interface,
-so Nextcloud packages and helpers can be delivered and qualified independently
-of appliance builds.
+26.3.1 requires a 64-bit x86 CPU with at least the instruction features of
+the Intel Atom C3758. Examples are the [TrueNAS Mini R with its C3758](https://www.truenas.com/truenas-mini/) and the
+[11th-generation Intel Core i3-1115G4](https://www.intel.com/content/www/us/en/products/sku/208652/intel-core-i31115g4-processor-6m-cache-up-to-4-10-ghz/specifications.html) (Tiger Lake); the latter is an instruction
+compatibility example, not an installed-test result. Check the exact CPU and
+any VM-exposed features. A generic x86-64 or x86-64-v2 label alone is
+insufficient; AVX2/x86-64-v3 is not required. The ISO and updater use a generic
+catalog interface, so Nextcloud packages and helpers can be delivered and
+qualified independently of appliance builds.
 
 A fresh installation that chose Optimize for Nextcloud can show a one-time,
 dismissible suggestion when its pool, network and catalog are ready. Selecting

@@ -99,7 +99,7 @@
       "rationale": "Exact 26.3.1 candidate readme preserves inherited build paths, source URLs and compatibility names as provenance; the release selects an explicit Goldmont build target and catalog-resolved Nextcloud review without an embedded app bundle.",
       "path": "^recipe/README\\.md$",
       "kind": "^content$",
-      "sha256": "^d281ae51f8a80b2e218ba10862d83aa417c4a01af33f03f26aa4e464079566df$"
+      "sha256": "^31b65ca30878114e5c80f5b16b3e3fd9e221c14749545bdc9965f246f93b4b5c$"
     },
     {
       "id": "reviewed-263-pseudo-service-manifest",

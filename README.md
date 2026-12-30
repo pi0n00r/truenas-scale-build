@@ -67,10 +67,18 @@ and apply to every installation.
 
 ## CPU build profiles
 
-**26.3.1 is built for the Intel Atom C3758 Goldmont CPU.** The release commands below
-explicitly set `GENASIS_CPU_PROFILE=goldmont` at every build stage. This selects
-`-march=goldmont` for fork-built Debian packages and the same target for
-SPDK/DPDK. It is a Goldmont-targeted artifact, not a generic x86-64 release.
+**26.3.1 minimum CPU: a 64-bit x86 processor with at least the instruction
+features of the Intel Atom C3758.** A [TrueNAS Mini R](https://www.truenas.com/truenas-mini/)
+with its C3758 is the reference machine. An 11th-generation Intel Core
+i3-1115G4 (Tiger Lake) is another published-feature-set example; that model
+is not an installed-test claim. Check the exact CPU or the features exposed to
+a VM: a generic x86-64 or x86-64-v2 label alone does not establish this
+release's compatibility. AVX2/x86-64-v3 is not required.
+
+The release commands below explicitly set `GENASIS_CPU_PROFILE=goldmont` at
+every build stage. This selects `-march=goldmont` for fork-built Debian packages
+and the same target for SPDK/DPDK. The compiler target is named for the
+reference CPU; it does not restrict installation to that product or CPU brand.
 The framework default remains generic when no profile is specified; explicit
 v2, v3, v4 and other compiler targets are passed through without redirection.
 The existing 26.2.9 release remains usable on its supported hardware but lacks
@@ -90,7 +98,7 @@ profiles are source build options, not universal release binaries:
 | Profile | Build flag | Intended hardware |
 | --- | --- | --- |
 | `generic` (framework default) | Debian defaults (`-O2`, x86-64) | Intel or AMD x86-64 |
-| `goldmont` | `-march=goldmont` | Intel Atom C3758 instruction target |
+| `goldmont` | `-march=goldmont` | Atom C3758 instruction features; see the 26.3.1 CPU minimum above |
 | `x86-64-v2` | `-march=x86-64-v2` | CPUs supporting the v2 instruction level |
 | `x86-64-v3` | `-march=x86-64-v3` | CPUs supporting the v3 instruction level |
 | `x86-64-v4` | `-march=x86-64-v4` | CPUs supporting v4, including AVX-512 |
