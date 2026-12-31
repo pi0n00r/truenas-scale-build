@@ -20,6 +20,15 @@ Keep fleet identities, credentials and operational receipts out of public docs.
 Update the record after each stage with command, exit status, log path and
 input/output hashes. Keep one active process ID and log per stage.
 
+Before building, enumerate each release-driving defect and promised feature in
+`release_driving_acceptance.items`. For each item, record its issue or requirement,
+affected version, required fresh-install and upgrade behaviours, exact ISO/update
+hashes, test result, receipt path and completion time. An unrun or inconclusive
+test is OPEN, never PASS. If there are no such items, state why in
+`no_items_reason`; an empty list by itself is not a reviewed gate. Source pins,
+package checks and general boot health do not substitute for an installed test
+of the behaviour that justified the release.
+
 On resumption, read this record and inspect that process and log first.
 Do not repeat completed stages whose exact inputs and outputs still match.
 Unknown status means inspect; it does not mean restart or clean.
@@ -108,6 +117,21 @@ Use a disposable install first, then the authorized upgrade target with a
 verified rollback point. Never inherit production PCI passthrough into a clone.
 Record the prior version/configuration and the exact installed update hash.
 
+Complete the release-driving acceptance matrix on the exact intended artifact
+before publication. Test fresh installation and upgrade when a correction
+changes existing data, permissions or compatibility. If a required test cannot
+be performed, hold publication and record the blocker. A later test must retain
+its actual time; it cannot be counted as prerelease acceptance.
+
+For an NFSv4 ACL-restoration release, capture a pre-upgrade effective ACL and
+real client allow/deny baseline on a populated dataset, then compare the same
+paths and clients after the exact updater and reboot. Separately prove fresh
+NFSv4 ACL creation, inherited ACEs, SMB client enforcement and reboot
+persistence on the exact ISO; exercise POSIX ACL access and inheritance on a
+separate dataset. Bind the receipts to the artifact hashes and recovery point.
+An `acltype=nfsv4` property or successful ACL API response alone does not
+establish effective permissions.
+
 Exercise boot, sign-in, shell, complete configuration/backup downloads,
 dashboard, Apps/image management, existing backup tasks, mail edition text,
 certificate/SED controls and the edition's supported features. Capture the
@@ -139,6 +163,14 @@ settings without a separate reason.
 ## 6. Publish and deliver once
 
 - Freeze the artifact and release version; later bug fixes increment the patch.
+- Before making the release public or buyer-accessible, review the
+  release-driving matrix and installed receipts. Every required item must be
+  PASS against the exact frozen artifact, with completion time before
+  publication. OPEN, missing or inconclusive items stop publication; record the
+  blocker instead of issuing a release. A postpublication result is later
+  qualification, not retroactive prerelease acceptance. Record the reviewed
+  matrix and receipt index as a PASS in `stages.prepublication_gate` before
+  `stages.publication` can begin.
 - Stage final ISO/update/checksums at the designated ISO location.
 - Verify source archive hashes, notices and build/install instructions.
 - Publish the appropriate regular release and accurate notes; use the designated

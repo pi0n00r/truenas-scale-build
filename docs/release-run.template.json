@@ -1,7 +1,23 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "version": null,
   "edition": null,
+  "release_driving_acceptance": {
+    "items": [
+      {
+        "issue_or_requirement": null,
+        "affected_version": null,
+        "required_behaviours": [],
+        "iso_sha256": null,
+        "update_sha256": null,
+        "result": "OPEN",
+        "receipt_path": null,
+        "completed_at": null
+      }
+    ],
+    "no_items_reason": null,
+    "reviewed_at": null
+  },
   "recipe_commit": null,
   "component_manifest": null,
   "builder": null,
@@ -92,6 +108,16 @@
       "evidence": null
     },
     "source_delivery": {
+      "status": "pending",
+      "input_hashes": {},
+      "output_hashes": {},
+      "command": null,
+      "pid": null,
+      "exit_code": null,
+      "log": null,
+      "evidence": null
+    },
+    "prepublication_gate": {
       "status": "pending",
       "input_hashes": {},
       "output_hashes": {},
